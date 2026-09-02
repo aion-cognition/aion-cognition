@@ -6,7 +6,7 @@
 
 ### Abstract
 
-Most agent architectures treat memory as retrieval: store documents, embed them, search by similarity. This paper argues that memory is a process, and presents Aion, an active cognitive substrate: a memory medium whose structure is reshaped by the activity that runs across it. Three concurrent loops share one graph substrate. Recall constructs relevant context from a query. Reflection asynchronously turns raw experience into structured knowledge. Introspection monitors and repairs the memory graph without human intervention. The architecture contributes three mechanisms: context resonance, a second retrieval pass over neighborhood embeddings that surfaces memories related by shape rather than content; Hebbian plasticity, use-dependent reinforcement and decay of graph edge weights; and a self-improving maintenance engine with a tiered decision process. The design is implemented twice, in TypeScript and Go. The paper presents the architecture and the design constraints found while building and operating it.
+Most agent architectures treat memory as retrieval: store documents, embed them, search by similarity. This paper argues that memory is a process, and presents Aion, an active cognitive substrate: a memory medium whose structure is reshaped by the activity that runs across it. Three concurrent loops share one graph substrate. Recall constructs relevant context from a query. Reflection asynchronously turns raw experience into structured knowledge. Introspection monitors and repairs the memory graph without human intervention. The architecture contributes three mechanisms: context resonance, a second retrieval pass over neighborhood embeddings that surfaces memories related by shape rather than content; Hebbian plasticity, use-dependent reinforcement and decay of graph edge weights; and a self-improving maintenance engine with a tiered decision process. The design is implemented three times: two research builds, in TypeScript and Go, and aion-local, a complete local-first implementation. The paper presents the architecture and the design constraints found while building and operating it.
 
 ### Scope and Intent
 
@@ -42,7 +42,7 @@ The third error discards experience. In most agent stacks, tool execution result
 
 ### 1.2 Basis
 
-Aion is implemented twice: a TypeScript implementation (three services, the more complete of the two) and a Go implementation (stricter structural boundaries). Both run the three loops described here against a heterogeneous graph database with vector indices, asynchronous job processing, idempotent consolidation, and autonomous maintenance. The paper's claims are architectural. Every constraint in Section 2 came from breaking an earlier design, and the paper states the failure mode behind each one.
+Aion is implemented three times. Two research builds came first: a TypeScript implementation (three services) and a Go implementation (stricter structural boundaries). Both were the testing ground for the design presented here. The third, aion-local, is the complete working implementation: a local-first MCP server built on the constraints the research builds surfaced. All three run the three loops described here against a heterogeneous graph database with vector indices, asynchronous job processing, idempotent consolidation, and autonomous maintenance. The paper's claims are architectural. Every constraint in Section 2 came from breaking an earlier design, and the paper states the failure mode behind each one.
 
 ### 1.3 Contributions
 
@@ -496,7 +496,7 @@ Recall gains pattern completion. Reflection gains a detection stage. Introspecti
 
 **Provenance.** Every recalled memory is traceable: the rationale bucket says which method surfaced it and through which path; entities carry extraction method; cognitive nodes and narratives carry links to source episodes. A recalled fact can be traced to the episode it came from and the step that classified it, which auditable deployments require.
 
-**Observed in operation.** The claims above are design intent. About a month of daily use of the TypeScript implementation, single operator, produced three behaviors reported here as observation, not measurement.
+**Observed in operation.** The claims above are design intent. About a month of daily use of the TypeScript research build, single operator, produced three behaviors reported here as observation, not measurement.
 
 Identity moved into the substrate. Past a certain accumulated mass, the agent stopped reading as a fresh model with good context and started reading as one continuous entity whose current session was its voice. The model and the session became interchangeable parts; the substrate carried who it was. This is persistent identity in the strong form: continuity stopped being a feature of the conversation and became the thing the conversation speaks for.
 
