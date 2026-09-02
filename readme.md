@@ -1,64 +1,38 @@
-# Aion — A Cognitive Memory Architecture for AI Agents
+# Aion: Active Cognitive Substrate
 
-Aion is a memory system built around the principle that memory is not storage —
-it is an active, constructive process. It gives AI agents the ability to remember,
-learn, and reason across conversations through three concurrent cognitive loops:
-online recall, asynchronous reflection, and autonomous introspection.
+Aion is a memory architecture for AI agents, built on the argument that memory is a
+process, not storage. Three concurrent loops share one graph substrate. Recall constructs
+context from a query. Reflection turns raw experience into structured knowledge in the
+background. Introspection monitors and repairs the graph on its own.
 
-This repo is the home of the Aion project: the whitepaper and links to both implementations.
-
----
+This repo is the home of the project: the whitepaper and pointers to the implementations.
 
 ## Whitepaper
 
-[**Aion: A Cognitive Memory Architecture for AI Agents**](./WHITEPAPER.md)
+[**Aion: Active Cognitive Substrate**](./WHITEPAPER.md)
 
-The whitepaper extracts architectural principles from the two working implementations
-and presents them as transferable design constraints for practitioners building
-long-lived memory for AI agents.
-
----
+The architecture, the mechanisms in enough detail to rebuild them, and the design
+constraints behind them, each tied to the failure mode that produced it. Written for
+practitioners building long-lived memory for AI agents.
 
 ## Implementations
 
-Both repos are working existence proofs of the architecture described in the whitepaper.
-They were built alongside a full-time job — expect rough edges.
+If you want to try Aion, use aion-local. The other two are research.
 
-- **[aion-ts](https://github.com/aion-cognition/aion-ts)** (TypeScript) — More feature-complete.
-  Three services: memory-engine, reflection-engine, introspector-engine.
-- **[aion-go](https://github.com/aion-cognition/aion-go)** (Go) — Stricter structural boundaries.
-  Three binaries: conductor, scribe, curator.
+- **[aion-local](https://github.com/aion-cognition/aion-local)** (TypeScript): the working
+  version. A local-first MCP server exposing `recall` and `reflection` tools, backed by
+  Neo4j, SQLite, and Ollama models on the host. Clone it and run `./bin/aion init`.
+- **[aion-ts](https://github.com/aion-cognition/aion-ts)** (TypeScript): the first
+  research build. Three services: memory-engine, reflection-engine, introspector-engine.
+- **[aion-go](https://github.com/aion-cognition/aion-go)** (Go): the second research
+  build, done to see whether the architecture held up under Go's stricter structural
+  boundaries. Three binaries: conductor, scribe, curator.
 
-The TypeScript implementation came first. The Go version was built to explore whether
-the same architecture held up under Go's stricter structural constraints. Both
-informed the whitepaper.
-
----
-
-## Architecture in Brief
-
-```text
-┌──────────────────────────────────────────┐
-│              THREE COGNITIVE LOOPS        │
-├──────────────────────────────────────────┤
-│ Recall        Online, latency-sensitive   │
-│               Constructs relevant context │
-│               from a query                │
-│                                          │
-│ Reflection    Async, depth-sensitive      │
-│               Transforms raw experience   │
-│               into structured knowledge   │
-│                                          │
-│ Introspection Continuous, autonomous      │
-│               Monitors and repairs the    │
-│               memory graph                │
-└──────────────────────────────────────────┘
-```
-
-Shared substrate: Neo4j (graph + vector indices), PostgreSQL (ops ledger), Redis (job queue).
-
----
+aion-ts and aion-go came first, and they sort of work. That was their job: they were the
+testing ground while the whitepaper took shape, and both are worth poking around in.
+aion-local is what came out the other side: the same architecture, more complete, built to
+be run.
 
 ## License
 
-MIT — see [LICENSE](./LICENSE)
+MIT. See [LICENSE](./LICENSE).
