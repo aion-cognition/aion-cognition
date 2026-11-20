@@ -1,0 +1,2583 @@
+{
+  "kind": "synthetic_design_probe_not_benchmark",
+  "created_at": "2026-09-27T13:06:58.664552+00:00",
+  "fixture_sha256": "56e8039a4db742c468cc695fcc4af9bcb3d1171ac749301219848e454eeb160c",
+  "model": "snowflake-arctic-embed2:latest",
+  "model_digest": "5de93a84837d0ff00da872e90830df5d973f616cbf1e5c198731ab19dd7b776b",
+  "model_details": {
+    "parent_model": "/Users/administrator/.ollama/models/blobs/sha256-8c625c9569c3c799f5f9595b5a141f91d224233055608189d66746347c14e613",
+    "format": "gguf",
+    "family": "bert",
+    "families": [
+      "bert"
+    ],
+    "parameter_size": "566.70M",
+    "quantization_level": "F16",
+    "context_length": 8192,
+    "embedding_length": 1024
+  },
+  "python": "3.9.6",
+  "platform": "macOS-15.1-arm64-arm-64bit",
+  "memories": 32,
+  "queries": 13,
+  "embedded_inputs": 122,
+  "batch_seconds": [
+    0.261698625,
+    0.165463042,
+    0.15802704199999995,
+    0.15428491700000002,
+    0.15638245800000006,
+    0.16147929100000002,
+    0.16897291700000006,
+    0.17410012500000005,
+    0.19523483300000022,
+    0.17034766699999992,
+    0.1686437500000002,
+    0.18037929200000002,
+    0.17865479200000012,
+    0.1569887080000001,
+    0.15760220800000013,
+    0.05675162499999997
+  ],
+  "notes": [
+    "Exact exhaustive scoring; no ANN index.",
+    "Author-written usage views and labels; no training or independent test set.",
+    "Sign quantization is naive, not RaBitQ.",
+    "No threshold fitted; abstention queries report candidates only.",
+    "No Aion graph baseline; no temporal or provenance filter."
+  ],
+  "results": {
+    "raw/content_1024": {
+      "positive_queries": 11,
+      "hit1_count": 9,
+      "mean_recall5": 1.0,
+      "mrr": 0.9090909090909091,
+      "mean_top5_overlap_with_full": 1.0,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "source_copy",
+            "migration_decoy",
+            "counterexample",
+            "chunk_context"
+          ],
+          "top_score": 0.6314989037612879,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "source_copy",
+            "migration",
+            "closed_trigger",
+            "hypothesis"
+          ],
+          "top_score": 0.319304017802156,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "external_dependency",
+            "policy_old",
+            "policy_new",
+            "preference",
+            "role_ben"
+          ],
+          "top_score": 0.37436443734301117,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "preference",
+            "trigger",
+            "external_dependency"
+          ],
+          "top_score": 0.8344389227990855,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "external_dependency",
+            "trigger",
+            "preference"
+          ],
+          "top_score": 0.7099485853059936,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "external_dependency",
+            "policy_old",
+            "counterexample"
+          ],
+          "top_score": 0.6904304662428684,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "hypothesis",
+            "negation",
+            "external_dependency",
+            "counterexample",
+            "local_delay"
+          ],
+          "top_score": 0.7734798780096691,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "external_dependency",
+            "closed_trigger",
+            "battery",
+            "source_copy"
+          ],
+          "top_score": 0.5524746065363536,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "role_ben",
+            "trigger"
+          ],
+          "top_score": 0.6646577871292338,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "hypothesis",
+            "local_delay",
+            "role_alice"
+          ],
+          "top_score": 0.7356856705736183,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "role_alice",
+            "role_ben",
+            "chunk_context",
+            "music"
+          ],
+          "top_score": 0.7594581945557862,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "trigger",
+            "migration",
+            "migration_decoy",
+            "exact_1843",
+            "paint"
+          ],
+          "top_score": 0.2659833972504878,
+          "top5_overlap_with_full": 1.0
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "role_ben",
+            "role_alice",
+            "external_dependency",
+            "chunk_context",
+            "local_delay"
+          ],
+          "top_score": 0.4621009567485198,
+          "top5_overlap_with_full": 1.0
+        }
+      ]
+    },
+    "raw/content_256": {
+      "positive_queries": 11,
+      "hit1_count": 9,
+      "mean_recall5": 1.0,
+      "mrr": 0.9090909090909091,
+      "mean_top5_overlap_with_full": 0.8923076923076925,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "source_copy",
+            "counterexample",
+            "migration_decoy",
+            "chunk_context"
+          ],
+          "top_score": 0.6608925261983184,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "source_copy",
+            "migration",
+            "closed_trigger",
+            "exact_1843"
+          ],
+          "top_score": 0.3426659796005498,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "external_dependency",
+            "policy_old",
+            "policy_new",
+            "preference",
+            "trigger"
+          ],
+          "top_score": 0.3825561327857553,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "preference",
+            "external_dependency",
+            "trigger"
+          ],
+          "top_score": 0.8553372944172272,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "external_dependency",
+            "preference",
+            "trigger"
+          ],
+          "top_score": 0.7233162102679975,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "external_dependency",
+            "policy_old",
+            "local_delay"
+          ],
+          "top_score": 0.7016148510156053,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "hypothesis",
+            "negation",
+            "local_delay",
+            "counterexample",
+            "external_dependency"
+          ],
+          "top_score": 0.7755855015132286,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "closed_trigger",
+            "external_dependency",
+            "battery",
+            "source_copy"
+          ],
+          "top_score": 0.5815296875965043,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "closed_trigger",
+            "trigger"
+          ],
+          "top_score": 0.6731459029599859,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "hypothesis",
+            "local_delay",
+            "counterexample"
+          ],
+          "top_score": 0.7596672846744763,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "role_alice",
+            "role_ben",
+            "chunk_context",
+            "policy_old"
+          ],
+          "top_score": 0.7680404985775314,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "trigger",
+            "exact_1843",
+            "migration",
+            "bike",
+            "migration_decoy"
+          ],
+          "top_score": 0.2792895650678089,
+          "top5_overlap_with_full": 0.8
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "external_dependency",
+            "role_ben",
+            "role_alice",
+            "local_delay",
+            "chunk_context"
+          ],
+          "top_score": 0.4627941229462608,
+          "top5_overlap_with_full": 1.0
+        }
+      ]
+    },
+    "raw/content_256_int8": {
+      "positive_queries": 11,
+      "hit1_count": 9,
+      "mean_recall5": 1.0,
+      "mrr": 0.9090909090909091,
+      "mean_top5_overlap_with_full": 0.8923076923076925,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "source_copy",
+            "counterexample",
+            "migration_decoy",
+            "chunk_context"
+          ],
+          "top_score": 0.6606045835518174,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "source_copy",
+            "migration",
+            "closed_trigger",
+            "exact_1843"
+          ],
+          "top_score": 0.3430553060634795,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "external_dependency",
+            "policy_old",
+            "policy_new",
+            "preference",
+            "trigger"
+          ],
+          "top_score": 0.38298770735628823,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "preference",
+            "external_dependency",
+            "trigger"
+          ],
+          "top_score": 0.8552380250324564,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "external_dependency",
+            "preference",
+            "trigger"
+          ],
+          "top_score": 0.7235847347366404,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "external_dependency",
+            "policy_old",
+            "local_delay"
+          ],
+          "top_score": 0.7017224598782881,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "hypothesis",
+            "negation",
+            "local_delay",
+            "counterexample",
+            "external_dependency"
+          ],
+          "top_score": 0.775515498339966,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "closed_trigger",
+            "external_dependency",
+            "battery",
+            "source_copy"
+          ],
+          "top_score": 0.582226410222754,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "closed_trigger",
+            "trigger"
+          ],
+          "top_score": 0.6727605319383421,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "hypothesis",
+            "local_delay",
+            "counterexample"
+          ],
+          "top_score": 0.7598607851861108,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "role_alice",
+            "role_ben",
+            "chunk_context",
+            "policy_old"
+          ],
+          "top_score": 0.767831297322316,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "trigger",
+            "exact_1843",
+            "migration",
+            "bike",
+            "migration_decoy"
+          ],
+          "top_score": 0.27920517003293505,
+          "top5_overlap_with_full": 0.8
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "external_dependency",
+            "role_ben",
+            "role_alice",
+            "local_delay",
+            "chunk_context"
+          ],
+          "top_score": 0.46307803229952055,
+          "top5_overlap_with_full": 1.0
+        }
+      ]
+    },
+    "raw/sign256_top8_rescore1024": {
+      "positive_queries": 11,
+      "hit1_count": 9,
+      "mean_recall5": 1.0,
+      "mrr": 0.9090909090909091,
+      "mean_top5_overlap_with_full": 0.7538461538461537,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "source_copy",
+            "migration_decoy",
+            "counterexample",
+            "chunk_context"
+          ],
+          "top_score": 0.6314989037612879,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "source_copy",
+            "migration",
+            "closed_trigger",
+            "swim"
+          ],
+          "top_score": 0.319304017802156,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "external_dependency",
+            "policy_old",
+            "policy_new",
+            "closed_trigger",
+            "local_delay"
+          ],
+          "top_score": 0.37436443734301117,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "external_dependency",
+            "closed_trigger",
+            "role_alice"
+          ],
+          "top_score": 0.8344389227990855,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "external_dependency",
+            "trigger",
+            "closed_trigger"
+          ],
+          "top_score": 0.7099485853059936,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "external_dependency",
+            "counterexample",
+            "local_delay"
+          ],
+          "top_score": 0.6904304662428684,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "hypothesis",
+            "negation",
+            "external_dependency",
+            "local_delay",
+            "source_copy"
+          ],
+          "top_score": 0.7734798780096691,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "external_dependency",
+            "closed_trigger",
+            "battery",
+            "source_copy"
+          ],
+          "top_score": 0.5524746065363536,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "trigger",
+            "source_copy"
+          ],
+          "top_score": 0.6646577871292338,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "role_ben",
+            "migration",
+            "counterexample"
+          ],
+          "top_score": 0.7356856705736183,
+          "top5_overlap_with_full": 0.4,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "role_alice",
+            "chunk_context",
+            "source_copy",
+            "external_dependency"
+          ],
+          "top_score": 0.7594581945557862,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "trigger",
+            "migration",
+            "paint",
+            "bike",
+            "music"
+          ],
+          "top_score": 0.2659833972504878,
+          "top5_overlap_with_full": 0.6
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "role_ben",
+            "role_alice",
+            "external_dependency",
+            "chunk_context",
+            "local_delay"
+          ],
+          "top_score": 0.4621009567485198,
+          "top5_overlap_with_full": 1.0
+        }
+      ]
+    },
+    "raw/content_usage_rrf": {
+      "positive_queries": 11,
+      "hit1_count": 10,
+      "mean_recall5": 1.0,
+      "mrr": 0.9545454545454546,
+      "mean_top5_overlap_with_full": 0.7076923076923076,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "source_copy",
+            "chunk_context",
+            "trigger",
+            "swim"
+          ],
+          "top_score": 0.03252247488101534,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "migration",
+            "source_copy",
+            "hypothesis",
+            "closed_trigger"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "external_dependency",
+            "policy_old",
+            "policy_new",
+            "role_ben",
+            "preference"
+          ],
+          "top_score": 0.03252247488101534,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "preference",
+            "trigger",
+            "closed_trigger"
+          ],
+          "top_score": 0.03252247488101534,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "role_alice",
+            "role_ben",
+            "trigger"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "policy_old",
+            "chunk_context",
+            "external_dependency"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "negation",
+            "hypothesis",
+            "exact_1843",
+            "source_copy",
+            "counterexample"
+          ],
+          "top_score": 0.03252247488101534,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "closed_trigger",
+            "external_dependency",
+            "music",
+            "migration"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "role_ben",
+            "chunk_context"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "role_alice",
+            "role_ben",
+            "hypothesis"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "role_alice",
+            "role_ben",
+            "policy_old",
+            "policy_new"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "closed_trigger",
+            "counterexample",
+            "bike",
+            "swim",
+            "migration_decoy"
+          ],
+          "top_score": 0.030679156908665108,
+          "top5_overlap_with_full": 0.2
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "role_ben",
+            "role_alice",
+            "chunk_context",
+            "policy_old",
+            "external_dependency"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.8
+        }
+      ]
+    },
+    "raw/content_usage_concatenated": {
+      "positive_queries": 11,
+      "hit1_count": 9,
+      "mean_recall5": 1.0,
+      "mrr": 0.893939393939394,
+      "mean_top5_overlap_with_full": 0.8,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "source_copy",
+            "migration_decoy",
+            "counterexample",
+            "chunk_context"
+          ],
+          "top_score": 0.5869081062829813,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "migration",
+            "source_copy",
+            "swim",
+            "camera"
+          ],
+          "top_score": 0.37145083749139085,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "external_dependency",
+            "preference",
+            "role_ben"
+          ],
+          "top_score": 0.46073078581321864,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.3333333333333333
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "trigger",
+            "preference",
+            "external_dependency"
+          ],
+          "top_score": 0.7914475638838576,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "trigger",
+            "role_alice",
+            "external_dependency"
+          ],
+          "top_score": 0.7571867244525113,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "policy_old",
+            "chunk_context",
+            "counterexample"
+          ],
+          "top_score": 0.5801336600668514,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "negation",
+            "hypothesis",
+            "exact_1843",
+            "source_copy",
+            "local_delay"
+          ],
+          "top_score": 0.6471993970347127,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "external_dependency",
+            "closed_trigger",
+            "source_copy",
+            "policy_old"
+          ],
+          "top_score": 0.6187776151286786,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "chunk_context",
+            "trigger"
+          ],
+          "top_score": 0.6473211806358061,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "local_delay",
+            "role_alice",
+            "role_ben"
+          ],
+          "top_score": 0.7281159747889934,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "role_alice",
+            "role_ben",
+            "policy_old",
+            "chunk_context"
+          ],
+          "top_score": 0.7022109333203609,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "bike",
+            "exact_1843",
+            "swim",
+            "paint",
+            "migration"
+          ],
+          "top_score": 0.26159977098573756,
+          "top5_overlap_with_full": 0.6
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "policy_old",
+            "role_ben",
+            "role_alice",
+            "chunk_context",
+            "external_dependency"
+          ],
+          "top_score": 0.4010716482558266,
+          "top5_overlap_with_full": 0.8
+        }
+      ]
+    },
+    "query_prefix/content_1024": {
+      "positive_queries": 11,
+      "hit1_count": 9,
+      "mean_recall5": 1.0,
+      "mrr": 0.9090909090909091,
+      "mean_top5_overlap_with_full": 1.0,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "source_copy",
+            "migration_decoy",
+            "counterexample",
+            "chunk_context"
+          ],
+          "top_score": 0.6298487548079182,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "source_copy",
+            "migration",
+            "closed_trigger",
+            "role_ben"
+          ],
+          "top_score": 0.27850052483198967,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "external_dependency",
+            "policy_old",
+            "policy_new",
+            "preference",
+            "role_ben"
+          ],
+          "top_score": 0.37303628514006043,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "preference",
+            "role_alice",
+            "external_dependency"
+          ],
+          "top_score": 0.8144547864967973,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "external_dependency",
+            "preference",
+            "role_alice"
+          ],
+          "top_score": 0.6640297478272132,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "external_dependency",
+            "chunk_context",
+            "policy_old"
+          ],
+          "top_score": 0.6616796261108018,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "hypothesis",
+            "negation",
+            "external_dependency",
+            "source_copy",
+            "counterexample"
+          ],
+          "top_score": 0.6765365439540025,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "closed_trigger",
+            "external_dependency",
+            "source_copy",
+            "policy_old"
+          ],
+          "top_score": 0.4994116335634696,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "role_ben",
+            "chunk_context"
+          ],
+          "top_score": 0.5832820577415969,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "local_delay",
+            "migration",
+            "hypothesis"
+          ],
+          "top_score": 0.6943345180080998,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "role_alice",
+            "chunk_context",
+            "role_ben",
+            "policy_old"
+          ],
+          "top_score": 0.7122007988253619,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "role_alice",
+            "policy_new",
+            "migration",
+            "role_ben",
+            "trigger"
+          ],
+          "top_score": 0.17385325763720458,
+          "top5_overlap_with_full": 1.0
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "role_ben",
+            "role_alice",
+            "chunk_context",
+            "external_dependency",
+            "policy_old"
+          ],
+          "top_score": 0.4287800737156611,
+          "top5_overlap_with_full": 1.0
+        }
+      ]
+    },
+    "query_prefix/content_256": {
+      "positive_queries": 11,
+      "hit1_count": 9,
+      "mean_recall5": 1.0,
+      "mrr": 0.9090909090909091,
+      "mean_top5_overlap_with_full": 0.9384615384615385,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "source_copy",
+            "migration_decoy",
+            "counterexample",
+            "chunk_context"
+          ],
+          "top_score": 0.6581099299968929,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "migration",
+            "source_copy",
+            "closed_trigger",
+            "chunk_context"
+          ],
+          "top_score": 0.29948125628918676,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "external_dependency",
+            "policy_old",
+            "policy_new",
+            "preference",
+            "trigger"
+          ],
+          "top_score": 0.3698072804957841,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "preference",
+            "role_alice",
+            "external_dependency"
+          ],
+          "top_score": 0.8335789140021493,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "external_dependency",
+            "preference",
+            "role_alice"
+          ],
+          "top_score": 0.678410750698507,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "external_dependency",
+            "policy_old",
+            "chunk_context"
+          ],
+          "top_score": 0.6750465877753262,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "hypothesis",
+            "negation",
+            "external_dependency",
+            "counterexample",
+            "local_delay"
+          ],
+          "top_score": 0.6680965093483723,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "closed_trigger",
+            "external_dependency",
+            "policy_old",
+            "source_copy"
+          ],
+          "top_score": 0.526748521011814,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "role_ben",
+            "chunk_context"
+          ],
+          "top_score": 0.5681770035206534,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "local_delay",
+            "migration",
+            "hypothesis"
+          ],
+          "top_score": 0.7157488495009959,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "chunk_context",
+            "role_alice",
+            "role_ben",
+            "policy_old"
+          ],
+          "top_score": 0.7106633869253027,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "policy_new",
+            "role_alice",
+            "role_ben",
+            "policy_old",
+            "trigger"
+          ],
+          "top_score": 0.19525365283443744,
+          "top5_overlap_with_full": 0.8
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "role_ben",
+            "role_alice",
+            "chunk_context",
+            "external_dependency",
+            "policy_old"
+          ],
+          "top_score": 0.4219681615013104,
+          "top5_overlap_with_full": 1.0
+        }
+      ]
+    },
+    "query_prefix/content_256_int8": {
+      "positive_queries": 11,
+      "hit1_count": 9,
+      "mean_recall5": 1.0,
+      "mrr": 0.9090909090909091,
+      "mean_top5_overlap_with_full": 0.9384615384615385,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "source_copy",
+            "migration_decoy",
+            "counterexample",
+            "chunk_context"
+          ],
+          "top_score": 0.6579155228665583,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "migration",
+            "source_copy",
+            "closed_trigger",
+            "chunk_context"
+          ],
+          "top_score": 0.2998672793367875,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "external_dependency",
+            "policy_old",
+            "policy_new",
+            "preference",
+            "trigger"
+          ],
+          "top_score": 0.3698524044605752,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "preference",
+            "role_alice",
+            "external_dependency"
+          ],
+          "top_score": 0.8333902274061539,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "external_dependency",
+            "preference",
+            "role_alice"
+          ],
+          "top_score": 0.6789536095732029,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "external_dependency",
+            "policy_old",
+            "chunk_context"
+          ],
+          "top_score": 0.6749280095116851,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "hypothesis",
+            "negation",
+            "external_dependency",
+            "counterexample",
+            "local_delay"
+          ],
+          "top_score": 0.6685037639347235,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "closed_trigger",
+            "external_dependency",
+            "policy_old",
+            "source_copy"
+          ],
+          "top_score": 0.5274245449918418,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "role_ben",
+            "chunk_context"
+          ],
+          "top_score": 0.5679150383546046,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "local_delay",
+            "migration",
+            "hypothesis"
+          ],
+          "top_score": 0.7158805380963666,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "chunk_context",
+            "role_alice",
+            "role_ben",
+            "policy_old"
+          ],
+          "top_score": 0.7107417950029788,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "policy_new",
+            "role_alice",
+            "role_ben",
+            "policy_old",
+            "trigger"
+          ],
+          "top_score": 0.19534566974679368,
+          "top5_overlap_with_full": 0.8
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "role_ben",
+            "role_alice",
+            "chunk_context",
+            "external_dependency",
+            "policy_old"
+          ],
+          "top_score": 0.42166792016436594,
+          "top5_overlap_with_full": 1.0
+        }
+      ]
+    },
+    "query_prefix/sign256_top8_rescore1024": {
+      "positive_queries": 11,
+      "hit1_count": 9,
+      "mean_recall5": 1.0,
+      "mrr": 0.9090909090909091,
+      "mean_top5_overlap_with_full": 0.7692307692307693,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "source_copy",
+            "migration_decoy",
+            "counterexample",
+            "chunk_context"
+          ],
+          "top_score": 0.6298487548079182,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "migration",
+            "closed_trigger",
+            "chunk_context",
+            "exact_1842"
+          ],
+          "top_score": 0.27850052483198967,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "external_dependency",
+            "policy_old",
+            "policy_new",
+            "trigger",
+            "closed_trigger"
+          ],
+          "top_score": 0.37303628514006043,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "role_alice",
+            "external_dependency",
+            "closed_trigger"
+          ],
+          "top_score": 0.8144547864967973,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "external_dependency",
+            "preference",
+            "role_alice"
+          ],
+          "top_score": 0.6640297478272132,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "external_dependency",
+            "policy_old",
+            "counterexample"
+          ],
+          "top_score": 0.6616796261108018,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "hypothesis",
+            "negation",
+            "external_dependency",
+            "source_copy",
+            "counterexample"
+          ],
+          "top_score": 0.6765365439540025,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "closed_trigger",
+            "external_dependency",
+            "source_copy",
+            "migration"
+          ],
+          "top_score": 0.4994116335634696,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "hypothesis",
+            "source_copy"
+          ],
+          "top_score": 0.5832820577415969,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "astronomy",
+            "role_ben",
+            "source_copy"
+          ],
+          "top_score": 0.6943345180080998,
+          "top5_overlap_with_full": 0.4,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "role_alice",
+            "chunk_context",
+            "source_copy",
+            "policy_new"
+          ],
+          "top_score": 0.7122007988253619,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "role_alice",
+            "policy_new",
+            "migration",
+            "role_ben",
+            "chunk_context"
+          ],
+          "top_score": 0.17385325763720458,
+          "top5_overlap_with_full": 0.8
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "role_ben",
+            "role_alice",
+            "chunk_context",
+            "external_dependency",
+            "policy_old"
+          ],
+          "top_score": 0.4287800737156611,
+          "top5_overlap_with_full": 1.0
+        }
+      ]
+    },
+    "query_prefix/content_usage_rrf": {
+      "positive_queries": 11,
+      "hit1_count": 9,
+      "mean_recall5": 1.0,
+      "mrr": 0.9090909090909091,
+      "mean_top5_overlap_with_full": 0.8,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "source_copy",
+            "chunk_context",
+            "migration_decoy",
+            "counterexample"
+          ],
+          "top_score": 0.03252247488101534,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "migration",
+            "source_copy",
+            "hypothesis",
+            "role_ben"
+          ],
+          "top_score": 0.03252247488101534,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "policy_old",
+            "external_dependency",
+            "policy_new",
+            "role_ben",
+            "preference"
+          ],
+          "top_score": 0.03252247488101534,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "preference",
+            "closed_trigger",
+            "role_alice"
+          ],
+          "top_score": 0.03252247488101534,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "role_alice",
+            "role_ben",
+            "external_dependency"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "policy_old",
+            "chunk_context",
+            "policy_new"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "negation",
+            "hypothesis",
+            "source_copy",
+            "exact_1843",
+            "exact_1842"
+          ],
+          "top_score": 0.03252247488101534,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "closed_trigger",
+            "external_dependency",
+            "migration",
+            "source_copy"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "role_ben",
+            "chunk_context"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "role_alice",
+            "role_ben",
+            "migration"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "role_alice",
+            "policy_old",
+            "policy_new",
+            "role_ben"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "migration",
+            "role_alice",
+            "exact_1843",
+            "exact_1842",
+            "policy_new"
+          ],
+          "top_score": 0.032266458495966696,
+          "top5_overlap_with_full": 0.6
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "role_ben",
+            "role_alice",
+            "policy_old",
+            "chunk_context",
+            "policy_new"
+          ],
+          "top_score": 0.03278688524590164,
+          "top5_overlap_with_full": 0.8
+        }
+      ]
+    },
+    "query_prefix/content_usage_concatenated": {
+      "positive_queries": 11,
+      "hit1_count": 9,
+      "mean_recall5": 1.0,
+      "mrr": 0.9090909090909091,
+      "mean_top5_overlap_with_full": 0.769230769230769,
+      "queries": [
+        {
+          "query": "restore",
+          "kind": "direct",
+          "top5": [
+            "migration",
+            "migration_decoy",
+            "source_copy",
+            "counterexample",
+            "chunk_context"
+          ],
+          "top_score": 0.5969167218818385,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_recovery",
+          "kind": "analogy",
+          "top5": [
+            "counterexample",
+            "migration",
+            "source_copy",
+            "swim",
+            "camera"
+          ],
+          "top_score": 0.332104181021152,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "analogy_dependency",
+          "kind": "analogy",
+          "top5": [
+            "policy_old",
+            "external_dependency",
+            "policy_new",
+            "role_ben",
+            "role_alice"
+          ],
+          "top_score": 0.4549333044348297,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_current",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "external_dependency",
+            "trigger",
+            "role_alice"
+          ],
+          "top_score": 0.7612625319882702,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 0,
+          "recall5": 1.0,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "query": "policy_history",
+          "kind": "temporal",
+          "top5": [
+            "policy_old",
+            "policy_new",
+            "role_alice",
+            "external_dependency",
+            "role_ben"
+          ],
+          "top_score": 0.7215817043003856,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "role",
+          "kind": "role",
+          "top5": [
+            "role_alice",
+            "role_ben",
+            "policy_old",
+            "chunk_context",
+            "counterexample"
+          ],
+          "top_score": 0.5572314072591049,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "cause",
+          "kind": "epistemic",
+          "top5": [
+            "negation",
+            "hypothesis",
+            "source_copy",
+            "exact_1843",
+            "counterexample"
+          ],
+          "top_score": 0.6180003514988583,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "intention",
+          "kind": "intention",
+          "top5": [
+            "trigger",
+            "external_dependency",
+            "closed_trigger",
+            "migration",
+            "policy_old"
+          ],
+          "top_score": 0.5913893112219802,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "identifier",
+          "kind": "identifier",
+          "top5": [
+            "exact_1842",
+            "exact_1843",
+            "role_alice",
+            "chunk_context",
+            "role_ben"
+          ],
+          "top_score": 0.5898142655093205,
+          "top5_overlap_with_full": 1.0,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "reason",
+          "kind": "reason",
+          "top5": [
+            "chunk_context",
+            "external_dependency",
+            "local_delay",
+            "policy_old",
+            "role_alice"
+          ],
+          "top_score": 0.6905118114418908,
+          "top5_overlap_with_full": 0.6,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "format",
+          "kind": "preference",
+          "top5": [
+            "preference",
+            "role_alice",
+            "role_ben",
+            "chunk_context",
+            "external_dependency"
+          ],
+          "top_score": 0.6440011530675178,
+          "top5_overlap_with_full": 0.8,
+          "hit1": 1,
+          "recall5": 1.0,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "query": "unknown",
+          "kind": "abstain",
+          "top5": [
+            "migration",
+            "exact_1843",
+            "policy_old",
+            "exact_1842",
+            "counterexample"
+          ],
+          "top_score": 0.21097202490700728,
+          "top5_overlap_with_full": 0.2
+        },
+        {
+          "query": "unknown_similar",
+          "kind": "abstain",
+          "top5": [
+            "role_ben",
+            "role_alice",
+            "policy_old",
+            "chunk_context",
+            "external_dependency"
+          ],
+          "top_score": 0.3586631976936553,
+          "top5_overlap_with_full": 1.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+__pycache__/
+adapter/*.safetensors
+embedding-cache.json

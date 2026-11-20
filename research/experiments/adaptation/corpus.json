@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "ree5b05aaf3",
+    "family": "episode-family-0",
+    "excerpt": "Aster-101 recorded a release approval policy in January.",
+    "text": "On January 5, Aster-101 required 3 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Aster-101 release approval requirements before June.",
+    "related_ids": [
+      "r859b782ec3"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r859b782ec3",
+    "family": "episode-family-0",
+    "excerpt": "Aster-101 changed its release approval policy in June.",
+    "text": "On June 1, Aster-101 replaced its January approval policy. Ordinary production releases now require 4 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Aster-101 approval requirements after the June policy change.",
+    "related_ids": [
+      "ree5b05aaf3"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rc91d4557ca",
+    "family": "episode-family-0",
+    "excerpt": "The Aster-101 North deployment has an approval record.",
+    "text": "Avery wrote the Aster-101 North patch. Morgan reviewed it and approved Avery's deployment request.",
+    "applicability": "Find who authorized Avery's Aster-101 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r2a41659c00",
+    "family": "episode-family-0",
+    "excerpt": "The Aster-101 South deployment has an approval record.",
+    "text": "Morgan wrote the Aster-101 South patch. Avery reviewed it and approved Morgan's deployment request.",
+    "applicability": "Find who authorized Morgan's Aster-101 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rc7f667139b",
+    "family": "episode-family-0",
+    "excerpt": "An early Aster-101 outage note records an untested explanation.",
+    "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-101 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Aster-101 outage, before verification.",
+    "related_ids": [
+      "re5b799a909"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "re5b799a909",
+    "family": "episode-family-0",
+    "excerpt": "The final Aster-101 outage investigation has a verified finding.",
+    "text": "The completed Aster-101 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Aster-101 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "rc7f667139b"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rcecde58094",
+    "family": "episode-family-0",
+    "excerpt": "The Aster-101 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Aster-101 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r1ff70521eb"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r1ff70521eb",
+    "family": "episode-family-0",
+    "excerpt": "A digest repeats the Aster-101 recovery incident report.",
+    "text": "The digest quotes the original Aster-101 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "rcecde58094"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rdd75f22de5",
+    "family": "episode-family-1",
+    "excerpt": "Birch-102 recorded a release approval policy in January.",
+    "text": "On January 5, Birch-102 required 2 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Birch-102 release approval requirements before June.",
+    "related_ids": [
+      "r20d98a40ae"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r20d98a40ae",
+    "family": "episode-family-1",
+    "excerpt": "Birch-102 changed its release approval policy in June.",
+    "text": "On June 1, Birch-102 replaced its January approval policy. Ordinary production releases now require 1 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Birch-102 approval requirements after the June policy change.",
+    "related_ids": [
+      "rdd75f22de5"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r103587ba4a",
+    "family": "episode-family-1",
+    "excerpt": "The Birch-102 North deployment has an approval record.",
+    "text": "Blair wrote the Birch-102 North patch. Nico reviewed it and approved Blair's deployment request.",
+    "applicability": "Find who authorized Blair's Birch-102 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rbbf0c506c0",
+    "family": "episode-family-1",
+    "excerpt": "The Birch-102 South deployment has an approval record.",
+    "text": "Nico wrote the Birch-102 South patch. Blair reviewed it and approved Nico's deployment request.",
+    "applicability": "Find who authorized Nico's Birch-102 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r323b36b440",
+    "family": "episode-family-1",
+    "excerpt": "An early Birch-102 outage note records an untested explanation.",
+    "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-102 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Birch-102 outage, before verification.",
+    "related_ids": [
+      "r72c9f61c80"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r72c9f61c80",
+    "family": "episode-family-1",
+    "excerpt": "The final Birch-102 outage investigation has a verified finding.",
+    "text": "The completed Birch-102 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Birch-102 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r323b36b440"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r1477282bcb",
+    "family": "episode-family-1",
+    "excerpt": "The Birch-102 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Birch-102 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "rb91da499c1"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rb91da499c1",
+    "family": "episode-family-1",
+    "excerpt": "A digest repeats the Birch-102 recovery incident report.",
+    "text": "The digest quotes the original Birch-102 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r1477282bcb"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rb5a9be64fe",
+    "family": "episode-family-2",
+    "excerpt": "Cobalt-103 recorded a release approval policy in January.",
+    "text": "On January 5, Cobalt-103 required 2 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Cobalt-103 release approval requirements before June.",
+    "related_ids": [
+      "rfcd7256d5d"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rfcd7256d5d",
+    "family": "episode-family-2",
+    "excerpt": "Cobalt-103 changed its release approval policy in June.",
+    "text": "On June 1, Cobalt-103 replaced its January approval policy. Ordinary production releases now require 4 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Cobalt-103 approval requirements after the June policy change.",
+    "related_ids": [
+      "rb5a9be64fe"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r7caa60a644",
+    "family": "episode-family-2",
+    "excerpt": "The Cobalt-103 North deployment has an approval record.",
+    "text": "Casey wrote the Cobalt-103 North patch. Parker reviewed it and approved Casey's deployment request.",
+    "applicability": "Find who authorized Casey's Cobalt-103 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rcb4ccf2682",
+    "family": "episode-family-2",
+    "excerpt": "The Cobalt-103 South deployment has an approval record.",
+    "text": "Parker wrote the Cobalt-103 South patch. Casey reviewed it and approved Parker's deployment request.",
+    "applicability": "Find who authorized Parker's Cobalt-103 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r63177e4bd4",
+    "family": "episode-family-2",
+    "excerpt": "An early Cobalt-103 outage note records an untested explanation.",
+    "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-103 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Cobalt-103 outage, before verification.",
+    "related_ids": [
+      "r515a7ac4b5"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r515a7ac4b5",
+    "family": "episode-family-2",
+    "excerpt": "The final Cobalt-103 outage investigation has a verified finding.",
+    "text": "The completed Cobalt-103 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Cobalt-103 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r63177e4bd4"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rc47c29a3cf",
+    "family": "episode-family-2",
+    "excerpt": "The Cobalt-103 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Cobalt-103 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "re71b3d9b7a"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "re71b3d9b7a",
+    "family": "episode-family-2",
+    "excerpt": "A digest repeats the Cobalt-103 recovery incident report.",
+    "text": "The digest quotes the original Cobalt-103 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "rc47c29a3cf"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r8255b6aec8",
+    "family": "episode-family-3",
+    "excerpt": "Dune-104 recorded a release approval policy in January.",
+    "text": "On January 5, Dune-104 required 4 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Dune-104 release approval requirements before June.",
+    "related_ids": [
+      "r60acbca3fe"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r60acbca3fe",
+    "family": "episode-family-3",
+    "excerpt": "Dune-104 changed its release approval policy in June.",
+    "text": "On June 1, Dune-104 replaced its January approval policy. Ordinary production releases now require 1 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Dune-104 approval requirements after the June policy change.",
+    "related_ids": [
+      "r8255b6aec8"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r805bac7327",
+    "family": "episode-family-3",
+    "excerpt": "The Dune-104 North deployment has an approval record.",
+    "text": "Devon wrote the Dune-104 North patch. Quinn reviewed it and approved Devon's deployment request.",
+    "applicability": "Find who authorized Devon's Dune-104 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r6ae5ab75e4",
+    "family": "episode-family-3",
+    "excerpt": "The Dune-104 South deployment has an approval record.",
+    "text": "Quinn wrote the Dune-104 South patch. Devon reviewed it and approved Quinn's deployment request.",
+    "applicability": "Find who authorized Quinn's Dune-104 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r7a7cc8fb81",
+    "family": "episode-family-3",
+    "excerpt": "An early Dune-104 outage note records an untested explanation.",
+    "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-104 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Dune-104 outage, before verification.",
+    "related_ids": [
+      "r462c5a0976"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r462c5a0976",
+    "family": "episode-family-3",
+    "excerpt": "The final Dune-104 outage investigation has a verified finding.",
+    "text": "The completed Dune-104 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Dune-104 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r7a7cc8fb81"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r196d0dad23",
+    "family": "episode-family-3",
+    "excerpt": "The Dune-104 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Dune-104 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "ra663a2a0af"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "ra663a2a0af",
+    "family": "episode-family-3",
+    "excerpt": "A digest repeats the Dune-104 recovery incident report.",
+    "text": "The digest quotes the original Dune-104 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r196d0dad23"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "re287ed2d05",
+    "family": "episode-family-4",
+    "excerpt": "Elm-105 recorded a release approval policy in January.",
+    "text": "On January 5, Elm-105 required 1 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Elm-105 release approval requirements before June.",
+    "related_ids": [
+      "rf883ad616a"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rf883ad616a",
+    "family": "episode-family-4",
+    "excerpt": "Elm-105 changed its release approval policy in June.",
+    "text": "On June 1, Elm-105 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Elm-105 approval requirements after the June policy change.",
+    "related_ids": [
+      "re287ed2d05"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r61b607ba1f",
+    "family": "episode-family-4",
+    "excerpt": "The Elm-105 North deployment has an approval record.",
+    "text": "Ellis wrote the Elm-105 North patch. Robin reviewed it and approved Ellis's deployment request.",
+    "applicability": "Find who authorized Ellis's Elm-105 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rfee6e0a753",
+    "family": "episode-family-4",
+    "excerpt": "The Elm-105 South deployment has an approval record.",
+    "text": "Robin wrote the Elm-105 South patch. Ellis reviewed it and approved Robin's deployment request.",
+    "applicability": "Find who authorized Robin's Elm-105 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r4df48d7de9",
+    "family": "episode-family-4",
+    "excerpt": "An early Elm-105 outage note records an untested explanation.",
+    "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-105 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Elm-105 outage, before verification.",
+    "related_ids": [
+      "r4a73ee68e9"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r4a73ee68e9",
+    "family": "episode-family-4",
+    "excerpt": "The final Elm-105 outage investigation has a verified finding.",
+    "text": "The completed Elm-105 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Elm-105 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r4df48d7de9"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r778ecf9f6c",
+    "family": "episode-family-4",
+    "excerpt": "The Elm-105 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Elm-105 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r8bc28a37c9"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r8bc28a37c9",
+    "family": "episode-family-4",
+    "excerpt": "A digest repeats the Elm-105 recovery incident report.",
+    "text": "The digest quotes the original Elm-105 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r778ecf9f6c"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r5c584a44f7",
+    "family": "episode-family-5",
+    "excerpt": "Fjord-106 recorded a release approval policy in January.",
+    "text": "On January 5, Fjord-106 required 1 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Fjord-106 release approval requirements before June.",
+    "related_ids": [
+      "r9d8b9a7ea7"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r9d8b9a7ea7",
+    "family": "episode-family-5",
+    "excerpt": "Fjord-106 changed its release approval policy in June.",
+    "text": "On June 1, Fjord-106 replaced its January approval policy. Ordinary production releases now require 4 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Fjord-106 approval requirements after the June policy change.",
+    "related_ids": [
+      "r5c584a44f7"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r4a831792b5",
+    "family": "episode-family-5",
+    "excerpt": "The Fjord-106 North deployment has an approval record.",
+    "text": "Frankie wrote the Fjord-106 North patch. Sage reviewed it and approved Frankie's deployment request.",
+    "applicability": "Find who authorized Frankie's Fjord-106 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "re6eb425a15",
+    "family": "episode-family-5",
+    "excerpt": "The Fjord-106 South deployment has an approval record.",
+    "text": "Sage wrote the Fjord-106 South patch. Frankie reviewed it and approved Sage's deployment request.",
+    "applicability": "Find who authorized Sage's Fjord-106 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rf87990a8e6",
+    "family": "episode-family-5",
+    "excerpt": "An early Fjord-106 outage note records an untested explanation.",
+    "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-106 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Fjord-106 outage, before verification.",
+    "related_ids": [
+      "rd419b256f6"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rd419b256f6",
+    "family": "episode-family-5",
+    "excerpt": "The final Fjord-106 outage investigation has a verified finding.",
+    "text": "The completed Fjord-106 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Fjord-106 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "rf87990a8e6"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rc79679bd6b",
+    "family": "episode-family-5",
+    "excerpt": "The Fjord-106 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Fjord-106 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r44e5b28f94"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r44e5b28f94",
+    "family": "episode-family-5",
+    "excerpt": "A digest repeats the Fjord-106 recovery incident report.",
+    "text": "The digest quotes the original Fjord-106 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "rc79679bd6b"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r0f466db960",
+    "family": "episode-family-6",
+    "excerpt": "Aster-107 recorded a release approval policy in January.",
+    "text": "On January 5, Aster-107 required 3 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Aster-107 release approval requirements before June.",
+    "related_ids": [
+      "r6989027b1e"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r6989027b1e",
+    "family": "episode-family-6",
+    "excerpt": "Aster-107 changed its release approval policy in June.",
+    "text": "On June 1, Aster-107 replaced its January approval policy. Ordinary production releases now require 4 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Aster-107 approval requirements after the June policy change.",
+    "related_ids": [
+      "r0f466db960"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r4826b69bfb",
+    "family": "episode-family-6",
+    "excerpt": "The Aster-107 North deployment has an approval record.",
+    "text": "Avery wrote the Aster-107 North patch. Morgan reviewed it and approved Avery's deployment request.",
+    "applicability": "Find who authorized Avery's Aster-107 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r4c2f91cf05",
+    "family": "episode-family-6",
+    "excerpt": "The Aster-107 South deployment has an approval record.",
+    "text": "Morgan wrote the Aster-107 South patch. Avery reviewed it and approved Morgan's deployment request.",
+    "applicability": "Find who authorized Morgan's Aster-107 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rb7a644e48c",
+    "family": "episode-family-6",
+    "excerpt": "An early Aster-107 outage note records an untested explanation.",
+    "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-107 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Aster-107 outage, before verification.",
+    "related_ids": [
+      "rf31688b329"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rf31688b329",
+    "family": "episode-family-6",
+    "excerpt": "The final Aster-107 outage investigation has a verified finding.",
+    "text": "The completed Aster-107 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Aster-107 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "rb7a644e48c"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r25ef41677b",
+    "family": "episode-family-6",
+    "excerpt": "The Aster-107 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Aster-107 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r374326a592"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r374326a592",
+    "family": "episode-family-6",
+    "excerpt": "A digest repeats the Aster-107 recovery incident report.",
+    "text": "The digest quotes the original Aster-107 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r25ef41677b"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r5dfc667f07",
+    "family": "episode-family-7",
+    "excerpt": "Birch-108 recorded a release approval policy in January.",
+    "text": "On January 5, Birch-108 required 3 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Birch-108 release approval requirements before June.",
+    "related_ids": [
+      "rb478774011"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rb478774011",
+    "family": "episode-family-7",
+    "excerpt": "Birch-108 changed its release approval policy in June.",
+    "text": "On June 1, Birch-108 replaced its January approval policy. Ordinary production releases now require 4 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Birch-108 approval requirements after the June policy change.",
+    "related_ids": [
+      "r5dfc667f07"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r482a847940",
+    "family": "episode-family-7",
+    "excerpt": "The Birch-108 North deployment has an approval record.",
+    "text": "Blair wrote the Birch-108 North patch. Nico reviewed it and approved Blair's deployment request.",
+    "applicability": "Find who authorized Blair's Birch-108 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rd4a3740981",
+    "family": "episode-family-7",
+    "excerpt": "The Birch-108 South deployment has an approval record.",
+    "text": "Nico wrote the Birch-108 South patch. Blair reviewed it and approved Nico's deployment request.",
+    "applicability": "Find who authorized Nico's Birch-108 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r775723c4b1",
+    "family": "episode-family-7",
+    "excerpt": "An early Birch-108 outage note records an untested explanation.",
+    "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-108 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Birch-108 outage, before verification.",
+    "related_ids": [
+      "re5f3c85a8a"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "re5f3c85a8a",
+    "family": "episode-family-7",
+    "excerpt": "The final Birch-108 outage investigation has a verified finding.",
+    "text": "The completed Birch-108 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Birch-108 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r775723c4b1"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r873473894b",
+    "family": "episode-family-7",
+    "excerpt": "The Birch-108 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Birch-108 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r20aee7db5f"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r20aee7db5f",
+    "family": "episode-family-7",
+    "excerpt": "A digest repeats the Birch-108 recovery incident report.",
+    "text": "The digest quotes the original Birch-108 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r873473894b"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r55b2942322",
+    "family": "episode-family-8",
+    "excerpt": "Cobalt-109 recorded a release approval policy in January.",
+    "text": "On January 5, Cobalt-109 required 4 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Cobalt-109 release approval requirements before June.",
+    "related_ids": [
+      "rf1df26df7c"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rf1df26df7c",
+    "family": "episode-family-8",
+    "excerpt": "Cobalt-109 changed its release approval policy in June.",
+    "text": "On June 1, Cobalt-109 replaced its January approval policy. Ordinary production releases now require 1 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Cobalt-109 approval requirements after the June policy change.",
+    "related_ids": [
+      "r55b2942322"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r0a6bb68579",
+    "family": "episode-family-8",
+    "excerpt": "The Cobalt-109 North deployment has an approval record.",
+    "text": "Casey wrote the Cobalt-109 North patch. Parker reviewed it and approved Casey's deployment request.",
+    "applicability": "Find who authorized Casey's Cobalt-109 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rd8e5433ef5",
+    "family": "episode-family-8",
+    "excerpt": "The Cobalt-109 South deployment has an approval record.",
+    "text": "Parker wrote the Cobalt-109 South patch. Casey reviewed it and approved Parker's deployment request.",
+    "applicability": "Find who authorized Parker's Cobalt-109 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r1192f53b58",
+    "family": "episode-family-8",
+    "excerpt": "An early Cobalt-109 outage note records an untested explanation.",
+    "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-109 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Cobalt-109 outage, before verification.",
+    "related_ids": [
+      "r50e75200c1"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r50e75200c1",
+    "family": "episode-family-8",
+    "excerpt": "The final Cobalt-109 outage investigation has a verified finding.",
+    "text": "The completed Cobalt-109 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Cobalt-109 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r1192f53b58"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rbae304b34b",
+    "family": "episode-family-8",
+    "excerpt": "The Cobalt-109 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Cobalt-109 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r6a07064cdc"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r6a07064cdc",
+    "family": "episode-family-8",
+    "excerpt": "A digest repeats the Cobalt-109 recovery incident report.",
+    "text": "The digest quotes the original Cobalt-109 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "rbae304b34b"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r72385989ad",
+    "family": "episode-family-9",
+    "excerpt": "Dune-110 recorded a release approval policy in January.",
+    "text": "On January 5, Dune-110 required 3 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Dune-110 release approval requirements before June.",
+    "related_ids": [
+      "rd83c00d233"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rd83c00d233",
+    "family": "episode-family-9",
+    "excerpt": "Dune-110 changed its release approval policy in June.",
+    "text": "On June 1, Dune-110 replaced its January approval policy. Ordinary production releases now require 1 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Dune-110 approval requirements after the June policy change.",
+    "related_ids": [
+      "r72385989ad"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rf9f19b4e4d",
+    "family": "episode-family-9",
+    "excerpt": "The Dune-110 North deployment has an approval record.",
+    "text": "Devon wrote the Dune-110 North patch. Quinn reviewed it and approved Devon's deployment request.",
+    "applicability": "Find who authorized Devon's Dune-110 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r417f37b338",
+    "family": "episode-family-9",
+    "excerpt": "The Dune-110 South deployment has an approval record.",
+    "text": "Quinn wrote the Dune-110 South patch. Devon reviewed it and approved Quinn's deployment request.",
+    "applicability": "Find who authorized Quinn's Dune-110 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r129fd51312",
+    "family": "episode-family-9",
+    "excerpt": "An early Dune-110 outage note records an untested explanation.",
+    "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-110 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Dune-110 outage, before verification.",
+    "related_ids": [
+      "rf032b42546"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rf032b42546",
+    "family": "episode-family-9",
+    "excerpt": "The final Dune-110 outage investigation has a verified finding.",
+    "text": "The completed Dune-110 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Dune-110 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r129fd51312"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r146cac52d2",
+    "family": "episode-family-9",
+    "excerpt": "The Dune-110 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Dune-110 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r1b392770a5"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r1b392770a5",
+    "family": "episode-family-9",
+    "excerpt": "A digest repeats the Dune-110 recovery incident report.",
+    "text": "The digest quotes the original Dune-110 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r146cac52d2"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r403ed124c1",
+    "family": "episode-family-10",
+    "excerpt": "Elm-111 recorded a release approval policy in January.",
+    "text": "On January 5, Elm-111 required 4 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Elm-111 release approval requirements before June.",
+    "related_ids": [
+      "rdc2fc827d0"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rdc2fc827d0",
+    "family": "episode-family-10",
+    "excerpt": "Elm-111 changed its release approval policy in June.",
+    "text": "On June 1, Elm-111 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Elm-111 approval requirements after the June policy change.",
+    "related_ids": [
+      "r403ed124c1"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rba5d39d2b2",
+    "family": "episode-family-10",
+    "excerpt": "The Elm-111 North deployment has an approval record.",
+    "text": "Ellis wrote the Elm-111 North patch. Robin reviewed it and approved Ellis's deployment request.",
+    "applicability": "Find who authorized Ellis's Elm-111 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r27dcd2c651",
+    "family": "episode-family-10",
+    "excerpt": "The Elm-111 South deployment has an approval record.",
+    "text": "Robin wrote the Elm-111 South patch. Ellis reviewed it and approved Robin's deployment request.",
+    "applicability": "Find who authorized Robin's Elm-111 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rf69dbbf4bb",
+    "family": "episode-family-10",
+    "excerpt": "An early Elm-111 outage note records an untested explanation.",
+    "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-111 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Elm-111 outage, before verification.",
+    "related_ids": [
+      "r9d3ac3317c"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r9d3ac3317c",
+    "family": "episode-family-10",
+    "excerpt": "The final Elm-111 outage investigation has a verified finding.",
+    "text": "The completed Elm-111 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Elm-111 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "rf69dbbf4bb"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r192fa4a159",
+    "family": "episode-family-10",
+    "excerpt": "The Elm-111 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Elm-111 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "rf65d749ea3"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rf65d749ea3",
+    "family": "episode-family-10",
+    "excerpt": "A digest repeats the Elm-111 recovery incident report.",
+    "text": "The digest quotes the original Elm-111 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r192fa4a159"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r94a578ba9d",
+    "family": "episode-family-11",
+    "excerpt": "Fjord-112 recorded a release approval policy in January.",
+    "text": "On January 5, Fjord-112 required 4 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Fjord-112 release approval requirements before June.",
+    "related_ids": [
+      "r3341e93664"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r3341e93664",
+    "family": "episode-family-11",
+    "excerpt": "Fjord-112 changed its release approval policy in June.",
+    "text": "On June 1, Fjord-112 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Fjord-112 approval requirements after the June policy change.",
+    "related_ids": [
+      "r94a578ba9d"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r77015eff7b",
+    "family": "episode-family-11",
+    "excerpt": "The Fjord-112 North deployment has an approval record.",
+    "text": "Frankie wrote the Fjord-112 North patch. Sage reviewed it and approved Frankie's deployment request.",
+    "applicability": "Find who authorized Frankie's Fjord-112 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r677490617d",
+    "family": "episode-family-11",
+    "excerpt": "The Fjord-112 South deployment has an approval record.",
+    "text": "Sage wrote the Fjord-112 South patch. Frankie reviewed it and approved Sage's deployment request.",
+    "applicability": "Find who authorized Sage's Fjord-112 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rfc4747640b",
+    "family": "episode-family-11",
+    "excerpt": "An early Fjord-112 outage note records an untested explanation.",
+    "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-112 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Fjord-112 outage, before verification.",
+    "related_ids": [
+      "r5bb153bb5e"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r5bb153bb5e",
+    "family": "episode-family-11",
+    "excerpt": "The final Fjord-112 outage investigation has a verified finding.",
+    "text": "The completed Fjord-112 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Fjord-112 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "rfc4747640b"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "ra02e3df73d",
+    "family": "episode-family-11",
+    "excerpt": "The Fjord-112 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Fjord-112 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r4a93737ebc"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r4a93737ebc",
+    "family": "episode-family-11",
+    "excerpt": "A digest repeats the Fjord-112 recovery incident report.",
+    "text": "The digest quotes the original Fjord-112 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "ra02e3df73d"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r06c2f2da84",
+    "family": "episode-family-12",
+    "excerpt": "Aster-113 recorded a release approval policy in January.",
+    "text": "On January 5, Aster-113 required 3 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Aster-113 release approval requirements before June.",
+    "related_ids": [
+      "rc8345af7b8"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rc8345af7b8",
+    "family": "episode-family-12",
+    "excerpt": "Aster-113 changed its release approval policy in June.",
+    "text": "On June 1, Aster-113 replaced its January approval policy. Ordinary production releases now require 1 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Aster-113 approval requirements after the June policy change.",
+    "related_ids": [
+      "r06c2f2da84"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rc3e334978a",
+    "family": "episode-family-12",
+    "excerpt": "The Aster-113 North deployment has an approval record.",
+    "text": "Avery wrote the Aster-113 North patch. Morgan reviewed it and approved Avery's deployment request.",
+    "applicability": "Find who authorized Avery's Aster-113 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "re5ef99d661",
+    "family": "episode-family-12",
+    "excerpt": "The Aster-113 South deployment has an approval record.",
+    "text": "Morgan wrote the Aster-113 South patch. Avery reviewed it and approved Morgan's deployment request.",
+    "applicability": "Find who authorized Morgan's Aster-113 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r097949c5b6",
+    "family": "episode-family-12",
+    "excerpt": "An early Aster-113 outage note records an untested explanation.",
+    "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-113 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Aster-113 outage, before verification.",
+    "related_ids": [
+      "ra55540505c"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "ra55540505c",
+    "family": "episode-family-12",
+    "excerpt": "The final Aster-113 outage investigation has a verified finding.",
+    "text": "The completed Aster-113 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Aster-113 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r097949c5b6"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r66273b28ec",
+    "family": "episode-family-12",
+    "excerpt": "The Aster-113 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Aster-113 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r57e09328d7"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r57e09328d7",
+    "family": "episode-family-12",
+    "excerpt": "A digest repeats the Aster-113 recovery incident report.",
+    "text": "The digest quotes the original Aster-113 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r66273b28ec"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rb0e002e81f",
+    "family": "episode-family-13",
+    "excerpt": "Birch-114 recorded a release approval policy in January.",
+    "text": "On January 5, Birch-114 required 1 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Birch-114 release approval requirements before June.",
+    "related_ids": [
+      "re8ea5953fd"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "re8ea5953fd",
+    "family": "episode-family-13",
+    "excerpt": "Birch-114 changed its release approval policy in June.",
+    "text": "On June 1, Birch-114 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Birch-114 approval requirements after the June policy change.",
+    "related_ids": [
+      "rb0e002e81f"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r8dc2550999",
+    "family": "episode-family-13",
+    "excerpt": "The Birch-114 North deployment has an approval record.",
+    "text": "Blair wrote the Birch-114 North patch. Nico reviewed it and approved Blair's deployment request.",
+    "applicability": "Find who authorized Blair's Birch-114 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r6fc98fc09f",
+    "family": "episode-family-13",
+    "excerpt": "The Birch-114 South deployment has an approval record.",
+    "text": "Nico wrote the Birch-114 South patch. Blair reviewed it and approved Nico's deployment request.",
+    "applicability": "Find who authorized Nico's Birch-114 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r71dc28c486",
+    "family": "episode-family-13",
+    "excerpt": "An early Birch-114 outage note records an untested explanation.",
+    "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-114 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Birch-114 outage, before verification.",
+    "related_ids": [
+      "rfe97f6fa68"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rfe97f6fa68",
+    "family": "episode-family-13",
+    "excerpt": "The final Birch-114 outage investigation has a verified finding.",
+    "text": "The completed Birch-114 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Birch-114 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r71dc28c486"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r2aa965aa84",
+    "family": "episode-family-13",
+    "excerpt": "The Birch-114 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Birch-114 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r9f8a74e377"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r9f8a74e377",
+    "family": "episode-family-13",
+    "excerpt": "A digest repeats the Birch-114 recovery incident report.",
+    "text": "The digest quotes the original Birch-114 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r2aa965aa84"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r3f9c6ba2eb",
+    "family": "episode-family-14",
+    "excerpt": "Cobalt-115 recorded a release approval policy in January.",
+    "text": "On January 5, Cobalt-115 required 1 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Cobalt-115 release approval requirements before June.",
+    "related_ids": [
+      "ra6b86b9ba7"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "ra6b86b9ba7",
+    "family": "episode-family-14",
+    "excerpt": "Cobalt-115 changed its release approval policy in June.",
+    "text": "On June 1, Cobalt-115 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Cobalt-115 approval requirements after the June policy change.",
+    "related_ids": [
+      "r3f9c6ba2eb"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rac0dbf0d7f",
+    "family": "episode-family-14",
+    "excerpt": "The Cobalt-115 North deployment has an approval record.",
+    "text": "Casey wrote the Cobalt-115 North patch. Parker reviewed it and approved Casey's deployment request.",
+    "applicability": "Find who authorized Casey's Cobalt-115 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r020b9f312b",
+    "family": "episode-family-14",
+    "excerpt": "The Cobalt-115 South deployment has an approval record.",
+    "text": "Parker wrote the Cobalt-115 South patch. Casey reviewed it and approved Parker's deployment request.",
+    "applicability": "Find who authorized Parker's Cobalt-115 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rd5cd001b37",
+    "family": "episode-family-14",
+    "excerpt": "An early Cobalt-115 outage note records an untested explanation.",
+    "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-115 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Cobalt-115 outage, before verification.",
+    "related_ids": [
+      "r0ec63236fa"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r0ec63236fa",
+    "family": "episode-family-14",
+    "excerpt": "The final Cobalt-115 outage investigation has a verified finding.",
+    "text": "The completed Cobalt-115 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Cobalt-115 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "rd5cd001b37"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r20cac5515f",
+    "family": "episode-family-14",
+    "excerpt": "The Cobalt-115 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Cobalt-115 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r9bce522bc2"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r9bce522bc2",
+    "family": "episode-family-14",
+    "excerpt": "A digest repeats the Cobalt-115 recovery incident report.",
+    "text": "The digest quotes the original Cobalt-115 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r20cac5515f"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r0ed5ee6c28",
+    "family": "episode-family-15",
+    "excerpt": "Dune-116 recorded a release approval policy in January.",
+    "text": "On January 5, Dune-116 required 2 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Dune-116 release approval requirements before June.",
+    "related_ids": [
+      "rdbf22c91da"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rdbf22c91da",
+    "family": "episode-family-15",
+    "excerpt": "Dune-116 changed its release approval policy in June.",
+    "text": "On June 1, Dune-116 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Dune-116 approval requirements after the June policy change.",
+    "related_ids": [
+      "r0ed5ee6c28"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r36f061168a",
+    "family": "episode-family-15",
+    "excerpt": "The Dune-116 North deployment has an approval record.",
+    "text": "Devon wrote the Dune-116 North patch. Quinn reviewed it and approved Devon's deployment request.",
+    "applicability": "Find who authorized Devon's Dune-116 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rf63768775b",
+    "family": "episode-family-15",
+    "excerpt": "The Dune-116 South deployment has an approval record.",
+    "text": "Quinn wrote the Dune-116 South patch. Devon reviewed it and approved Quinn's deployment request.",
+    "applicability": "Find who authorized Quinn's Dune-116 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r5e8ff2dcb6",
+    "family": "episode-family-15",
+    "excerpt": "An early Dune-116 outage note records an untested explanation.",
+    "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-116 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Dune-116 outage, before verification.",
+    "related_ids": [
+      "r199afb4228"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r199afb4228",
+    "family": "episode-family-15",
+    "excerpt": "The final Dune-116 outage investigation has a verified finding.",
+    "text": "The completed Dune-116 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Dune-116 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r5e8ff2dcb6"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r0b6d08bdba",
+    "family": "episode-family-15",
+    "excerpt": "The Dune-116 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Dune-116 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r546eb05801"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r546eb05801",
+    "family": "episode-family-15",
+    "excerpt": "A digest repeats the Dune-116 recovery incident report.",
+    "text": "The digest quotes the original Dune-116 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r0b6d08bdba"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r2458297869",
+    "family": "episode-family-16",
+    "excerpt": "Elm-117 recorded a release approval policy in January.",
+    "text": "On January 5, Elm-117 required 2 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Elm-117 release approval requirements before June.",
+    "related_ids": [
+      "r9d4a4a613b"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r9d4a4a613b",
+    "family": "episode-family-16",
+    "excerpt": "Elm-117 changed its release approval policy in June.",
+    "text": "On June 1, Elm-117 replaced its January approval policy. Ordinary production releases now require 1 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Elm-117 approval requirements after the June policy change.",
+    "related_ids": [
+      "r2458297869"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r83234ba4c5",
+    "family": "episode-family-16",
+    "excerpt": "The Elm-117 North deployment has an approval record.",
+    "text": "Ellis wrote the Elm-117 North patch. Robin reviewed it and approved Ellis's deployment request.",
+    "applicability": "Find who authorized Ellis's Elm-117 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rac592a989c",
+    "family": "episode-family-16",
+    "excerpt": "The Elm-117 South deployment has an approval record.",
+    "text": "Robin wrote the Elm-117 South patch. Ellis reviewed it and approved Robin's deployment request.",
+    "applicability": "Find who authorized Robin's Elm-117 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rf89c8da648",
+    "family": "episode-family-16",
+    "excerpt": "An early Elm-117 outage note records an untested explanation.",
+    "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-117 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Elm-117 outage, before verification.",
+    "related_ids": [
+      "r456a5e706d"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r456a5e706d",
+    "family": "episode-family-16",
+    "excerpt": "The final Elm-117 outage investigation has a verified finding.",
+    "text": "The completed Elm-117 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Elm-117 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "rf89c8da648"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rfa4f6aa479",
+    "family": "episode-family-16",
+    "excerpt": "The Elm-117 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Elm-117 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r5ea6d2b13b"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r5ea6d2b13b",
+    "family": "episode-family-16",
+    "excerpt": "A digest repeats the Elm-117 recovery incident report.",
+    "text": "The digest quotes the original Elm-117 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "rfa4f6aa479"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r164c563aee",
+    "family": "episode-family-17",
+    "excerpt": "Fjord-118 recorded a release approval policy in January.",
+    "text": "On January 5, Fjord-118 required 2 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Fjord-118 release approval requirements before June.",
+    "related_ids": [
+      "r0565e94275"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r0565e94275",
+    "family": "episode-family-17",
+    "excerpt": "Fjord-118 changed its release approval policy in June.",
+    "text": "On June 1, Fjord-118 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Fjord-118 approval requirements after the June policy change.",
+    "related_ids": [
+      "r164c563aee"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r1c3160d867",
+    "family": "episode-family-17",
+    "excerpt": "The Fjord-118 North deployment has an approval record.",
+    "text": "Frankie wrote the Fjord-118 North patch. Sage reviewed it and approved Frankie's deployment request.",
+    "applicability": "Find who authorized Frankie's Fjord-118 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "reffe40cbe5",
+    "family": "episode-family-17",
+    "excerpt": "The Fjord-118 South deployment has an approval record.",
+    "text": "Sage wrote the Fjord-118 South patch. Frankie reviewed it and approved Sage's deployment request.",
+    "applicability": "Find who authorized Sage's Fjord-118 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "re01c6f39e7",
+    "family": "episode-family-17",
+    "excerpt": "An early Fjord-118 outage note records an untested explanation.",
+    "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-118 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Fjord-118 outage, before verification.",
+    "related_ids": [
+      "r9844ad66cc"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r9844ad66cc",
+    "family": "episode-family-17",
+    "excerpt": "The final Fjord-118 outage investigation has a verified finding.",
+    "text": "The completed Fjord-118 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Fjord-118 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "re01c6f39e7"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r8a1a8bb4ea",
+    "family": "episode-family-17",
+    "excerpt": "The Fjord-118 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Fjord-118 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r68f245a558"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r68f245a558",
+    "family": "episode-family-17",
+    "excerpt": "A digest repeats the Fjord-118 recovery incident report.",
+    "text": "The digest quotes the original Fjord-118 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r8a1a8bb4ea"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r3ad7f213bf",
+    "family": "episode-family-18",
+    "excerpt": "Aster-119 recorded a release approval policy in January.",
+    "text": "On January 5, Aster-119 required 3 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Aster-119 release approval requirements before June.",
+    "related_ids": [
+      "r53d587b1ef"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r53d587b1ef",
+    "family": "episode-family-18",
+    "excerpt": "Aster-119 changed its release approval policy in June.",
+    "text": "On June 1, Aster-119 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Aster-119 approval requirements after the June policy change.",
+    "related_ids": [
+      "r3ad7f213bf"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r5e084d50bf",
+    "family": "episode-family-18",
+    "excerpt": "The Aster-119 North deployment has an approval record.",
+    "text": "Avery wrote the Aster-119 North patch. Morgan reviewed it and approved Avery's deployment request.",
+    "applicability": "Find who authorized Avery's Aster-119 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r2203b5e821",
+    "family": "episode-family-18",
+    "excerpt": "The Aster-119 South deployment has an approval record.",
+    "text": "Morgan wrote the Aster-119 South patch. Avery reviewed it and approved Morgan's deployment request.",
+    "applicability": "Find who authorized Morgan's Aster-119 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r6a9c858c62",
+    "family": "episode-family-18",
+    "excerpt": "An early Aster-119 outage note records an untested explanation.",
+    "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-119 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Aster-119 outage, before verification.",
+    "related_ids": [
+      "r102e4684af"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r102e4684af",
+    "family": "episode-family-18",
+    "excerpt": "The final Aster-119 outage investigation has a verified finding.",
+    "text": "The completed Aster-119 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Aster-119 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r6a9c858c62"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "raf99fdf917",
+    "family": "episode-family-18",
+    "excerpt": "The Aster-119 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Aster-119 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r7cb663786f"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r7cb663786f",
+    "family": "episode-family-18",
+    "excerpt": "A digest repeats the Aster-119 recovery incident report.",
+    "text": "The digest quotes the original Aster-119 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "raf99fdf917"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r14efbb53d7",
+    "family": "episode-family-19",
+    "excerpt": "Birch-120 recorded a release approval policy in January.",
+    "text": "On January 5, Birch-120 required 1 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Birch-120 release approval requirements before June.",
+    "related_ids": [
+      "r1a40e0aa8f"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r1a40e0aa8f",
+    "family": "episode-family-19",
+    "excerpt": "Birch-120 changed its release approval policy in June.",
+    "text": "On June 1, Birch-120 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Birch-120 approval requirements after the June policy change.",
+    "related_ids": [
+      "r14efbb53d7"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r8cc4afe2c7",
+    "family": "episode-family-19",
+    "excerpt": "The Birch-120 North deployment has an approval record.",
+    "text": "Blair wrote the Birch-120 North patch. Nico reviewed it and approved Blair's deployment request.",
+    "applicability": "Find who authorized Blair's Birch-120 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "rda6cff948b",
+    "family": "episode-family-19",
+    "excerpt": "The Birch-120 South deployment has an approval record.",
+    "text": "Nico wrote the Birch-120 South patch. Blair reviewed it and approved Nico's deployment request.",
+    "applicability": "Find who authorized Nico's Birch-120 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r68d961b2c6",
+    "family": "episode-family-19",
+    "excerpt": "An early Birch-120 outage note records an untested explanation.",
+    "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-120 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Birch-120 outage, before verification.",
+    "related_ids": [
+      "rc6fd777ab8"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rc6fd777ab8",
+    "family": "episode-family-19",
+    "excerpt": "The final Birch-120 outage investigation has a verified finding.",
+    "text": "The completed Birch-120 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Birch-120 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r68d961b2c6"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rb12eba4b1f",
+    "family": "episode-family-19",
+    "excerpt": "The Birch-120 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Birch-120 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r855e3fdcd5"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r855e3fdcd5",
+    "family": "episode-family-19",
+    "excerpt": "A digest repeats the Birch-120 recovery incident report.",
+    "text": "The digest quotes the original Birch-120 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "rb12eba4b1f"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "ra03af546ca",
+    "family": "episode-family-20",
+    "excerpt": "Cobalt-121 recorded a release approval policy in January.",
+    "text": "On January 5, Cobalt-121 required 2 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Cobalt-121 release approval requirements before June.",
+    "related_ids": [
+      "rd6510fecd9"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rd6510fecd9",
+    "family": "episode-family-20",
+    "excerpt": "Cobalt-121 changed its release approval policy in June.",
+    "text": "On June 1, Cobalt-121 replaced its January approval policy. Ordinary production releases now require 4 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Cobalt-121 approval requirements after the June policy change.",
+    "related_ids": [
+      "ra03af546ca"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r2e8331f4b9",
+    "family": "episode-family-20",
+    "excerpt": "The Cobalt-121 North deployment has an approval record.",
+    "text": "Casey wrote the Cobalt-121 North patch. Parker reviewed it and approved Casey's deployment request.",
+    "applicability": "Find who authorized Casey's Cobalt-121 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r63b0bbe1bd",
+    "family": "episode-family-20",
+    "excerpt": "The Cobalt-121 South deployment has an approval record.",
+    "text": "Parker wrote the Cobalt-121 South patch. Casey reviewed it and approved Parker's deployment request.",
+    "applicability": "Find who authorized Parker's Cobalt-121 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r8f15a1311a",
+    "family": "episode-family-20",
+    "excerpt": "An early Cobalt-121 outage note records an untested explanation.",
+    "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-121 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Cobalt-121 outage, before verification.",
+    "related_ids": [
+      "rd50f6abd27"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rd50f6abd27",
+    "family": "episode-family-20",
+    "excerpt": "The final Cobalt-121 outage investigation has a verified finding.",
+    "text": "The completed Cobalt-121 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Cobalt-121 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r8f15a1311a"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r58a0ed8cab",
+    "family": "episode-family-20",
+    "excerpt": "The Cobalt-121 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Cobalt-121 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "ra2aaacdcae"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "ra2aaacdcae",
+    "family": "episode-family-20",
+    "excerpt": "A digest repeats the Cobalt-121 recovery incident report.",
+    "text": "The digest quotes the original Cobalt-121 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r58a0ed8cab"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rad749d88f3",
+    "family": "episode-family-21",
+    "excerpt": "Dune-122 recorded a release approval policy in January.",
+    "text": "On January 5, Dune-122 required 2 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Dune-122 release approval requirements before June.",
+    "related_ids": [
+      "rb91a19bbeb"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rb91a19bbeb",
+    "family": "episode-family-21",
+    "excerpt": "Dune-122 changed its release approval policy in June.",
+    "text": "On June 1, Dune-122 replaced its January approval policy. Ordinary production releases now require 1 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Dune-122 approval requirements after the June policy change.",
+    "related_ids": [
+      "rad749d88f3"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "re211bfb371",
+    "family": "episode-family-21",
+    "excerpt": "The Dune-122 North deployment has an approval record.",
+    "text": "Devon wrote the Dune-122 North patch. Quinn reviewed it and approved Devon's deployment request.",
+    "applicability": "Find who authorized Devon's Dune-122 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r1df56757c8",
+    "family": "episode-family-21",
+    "excerpt": "The Dune-122 South deployment has an approval record.",
+    "text": "Quinn wrote the Dune-122 South patch. Devon reviewed it and approved Quinn's deployment request.",
+    "applicability": "Find who authorized Quinn's Dune-122 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "ra1de32bb7f",
+    "family": "episode-family-21",
+    "excerpt": "An early Dune-122 outage note records an untested explanation.",
+    "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-122 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Dune-122 outage, before verification.",
+    "related_ids": [
+      "re9af82326f"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "re9af82326f",
+    "family": "episode-family-21",
+    "excerpt": "The final Dune-122 outage investigation has a verified finding.",
+    "text": "The completed Dune-122 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Dune-122 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "ra1de32bb7f"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r398da4797e",
+    "family": "episode-family-21",
+    "excerpt": "The Dune-122 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Dune-122 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r0ca6b53c54"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r0ca6b53c54",
+    "family": "episode-family-21",
+    "excerpt": "A digest repeats the Dune-122 recovery incident report.",
+    "text": "The digest quotes the original Dune-122 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r398da4797e"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r263325e682",
+    "family": "episode-family-22",
+    "excerpt": "Elm-123 recorded a release approval policy in January.",
+    "text": "On January 5, Elm-123 required 1 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Elm-123 release approval requirements before June.",
+    "related_ids": [
+      "r2c569e08e2"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r2c569e08e2",
+    "family": "episode-family-22",
+    "excerpt": "Elm-123 changed its release approval policy in June.",
+    "text": "On June 1, Elm-123 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Elm-123 approval requirements after the June policy change.",
+    "related_ids": [
+      "r263325e682"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rf9db01118a",
+    "family": "episode-family-22",
+    "excerpt": "The Elm-123 North deployment has an approval record.",
+    "text": "Ellis wrote the Elm-123 North patch. Robin reviewed it and approved Ellis's deployment request.",
+    "applicability": "Find who authorized Ellis's Elm-123 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r43a5bc3b09",
+    "family": "episode-family-22",
+    "excerpt": "The Elm-123 South deployment has an approval record.",
+    "text": "Robin wrote the Elm-123 South patch. Ellis reviewed it and approved Robin's deployment request.",
+    "applicability": "Find who authorized Robin's Elm-123 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "race0227d6b",
+    "family": "episode-family-22",
+    "excerpt": "An early Elm-123 outage note records an untested explanation.",
+    "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-123 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Elm-123 outage, before verification.",
+    "related_ids": [
+      "r3ac94e9598"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r3ac94e9598",
+    "family": "episode-family-22",
+    "excerpt": "The final Elm-123 outage investigation has a verified finding.",
+    "text": "The completed Elm-123 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Elm-123 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "race0227d6b"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r3b7b8cfc8f",
+    "family": "episode-family-22",
+    "excerpt": "The Elm-123 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Elm-123 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r870cecc891"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r870cecc891",
+    "family": "episode-family-22",
+    "excerpt": "A digest repeats the Elm-123 recovery incident report.",
+    "text": "The digest quotes the original Elm-123 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r3b7b8cfc8f"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rf17d14a2d1",
+    "family": "episode-family-23",
+    "excerpt": "Fjord-124 recorded a release approval policy in January.",
+    "text": "On January 5, Fjord-124 required 1 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Fjord-124 release approval requirements before June.",
+    "related_ids": [
+      "r2ef60b288b"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r2ef60b288b",
+    "family": "episode-family-23",
+    "excerpt": "Fjord-124 changed its release approval policy in June.",
+    "text": "On June 1, Fjord-124 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Fjord-124 approval requirements after the June policy change.",
+    "related_ids": [
+      "rf17d14a2d1"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r233fc38a39",
+    "family": "episode-family-23",
+    "excerpt": "The Fjord-124 North deployment has an approval record.",
+    "text": "Frankie wrote the Fjord-124 North patch. Sage reviewed it and approved Frankie's deployment request.",
+    "applicability": "Find who authorized Frankie's Fjord-124 North deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r9c0e005780",
+    "family": "episode-family-23",
+    "excerpt": "The Fjord-124 South deployment has an approval record.",
+    "text": "Sage wrote the Fjord-124 South patch. Frankie reviewed it and approved Sage's deployment request.",
+    "applicability": "Find who authorized Sage's Fjord-124 South deployment.",
+    "related_ids": [],
+    "split": "train"
+  },
+  {
+    "id": "r573ccf4393",
+    "family": "episode-family-23",
+    "excerpt": "An early Fjord-124 outage note records an untested explanation.",
+    "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-124 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Fjord-124 outage, before verification.",
+    "related_ids": [
+      "r9e98bcbc74"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r9e98bcbc74",
+    "family": "episode-family-23",
+    "excerpt": "The final Fjord-124 outage investigation has a verified finding.",
+    "text": "The completed Fjord-124 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Fjord-124 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r573ccf4393"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "rba326c0ff0",
+    "family": "episode-family-23",
+    "excerpt": "The Fjord-124 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Fjord-124 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "re9a6e99edc"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "re9a6e99edc",
+    "family": "episode-family-23",
+    "excerpt": "A digest repeats the Fjord-124 recovery incident report.",
+    "text": "The digest quotes the original Fjord-124 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "rba326c0ff0"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "r38ad64b830",
+    "family": "episode-family-24",
+    "excerpt": "Aster-125 recorded a release approval policy in January.",
+    "text": "On January 5, Aster-125 required 2 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Aster-125 release approval requirements before June.",
+    "related_ids": [
+      "r4244c7f3a6"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r4244c7f3a6",
+    "family": "episode-family-24",
+    "excerpt": "Aster-125 changed its release approval policy in June.",
+    "text": "On June 1, Aster-125 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Aster-125 approval requirements after the June policy change.",
+    "related_ids": [
+      "r38ad64b830"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r914d0efb58",
+    "family": "episode-family-24",
+    "excerpt": "The Aster-125 North deployment has an approval record.",
+    "text": "Avery wrote the Aster-125 North patch. Morgan reviewed it and approved Avery's deployment request.",
+    "applicability": "Find who authorized Avery's Aster-125 North deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "re6bf3225ed",
+    "family": "episode-family-24",
+    "excerpt": "The Aster-125 South deployment has an approval record.",
+    "text": "Morgan wrote the Aster-125 South patch. Avery reviewed it and approved Morgan's deployment request.",
+    "applicability": "Find who authorized Morgan's Aster-125 South deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "rb5f3dc76b8",
+    "family": "episode-family-24",
+    "excerpt": "An early Aster-125 outage note records an untested explanation.",
+    "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-125 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Aster-125 outage, before verification.",
+    "related_ids": [
+      "radba37b684"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "radba37b684",
+    "family": "episode-family-24",
+    "excerpt": "The final Aster-125 outage investigation has a verified finding.",
+    "text": "The completed Aster-125 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Aster-125 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "rb5f3dc76b8"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r4dabf2333b",
+    "family": "episode-family-24",
+    "excerpt": "The Aster-125 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Aster-125 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r80efa4cf38"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r80efa4cf38",
+    "family": "episode-family-24",
+    "excerpt": "A digest repeats the Aster-125 recovery incident report.",
+    "text": "The digest quotes the original Aster-125 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r4dabf2333b"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r5c9f91e2ab",
+    "family": "episode-family-25",
+    "excerpt": "Birch-126 recorded a release approval policy in January.",
+    "text": "On January 5, Birch-126 required 2 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Birch-126 release approval requirements before June.",
+    "related_ids": [
+      "rf92a55c9e2"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "rf92a55c9e2",
+    "family": "episode-family-25",
+    "excerpt": "Birch-126 changed its release approval policy in June.",
+    "text": "On June 1, Birch-126 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Birch-126 approval requirements after the June policy change.",
+    "related_ids": [
+      "r5c9f91e2ab"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "rf7519117a4",
+    "family": "episode-family-25",
+    "excerpt": "The Birch-126 North deployment has an approval record.",
+    "text": "Blair wrote the Birch-126 North patch. Nico reviewed it and approved Blair's deployment request.",
+    "applicability": "Find who authorized Blair's Birch-126 North deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "rddd05a3e04",
+    "family": "episode-family-25",
+    "excerpt": "The Birch-126 South deployment has an approval record.",
+    "text": "Nico wrote the Birch-126 South patch. Blair reviewed it and approved Nico's deployment request.",
+    "applicability": "Find who authorized Nico's Birch-126 South deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "r391151a59b",
+    "family": "episode-family-25",
+    "excerpt": "An early Birch-126 outage note records an untested explanation.",
+    "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-126 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Birch-126 outage, before verification.",
+    "related_ids": [
+      "r714c359b1c"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r714c359b1c",
+    "family": "episode-family-25",
+    "excerpt": "The final Birch-126 outage investigation has a verified finding.",
+    "text": "The completed Birch-126 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Birch-126 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r391151a59b"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "rf43c5adca8",
+    "family": "episode-family-25",
+    "excerpt": "The Birch-126 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Birch-126 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r73cc0f519e"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r73cc0f519e",
+    "family": "episode-family-25",
+    "excerpt": "A digest repeats the Birch-126 recovery incident report.",
+    "text": "The digest quotes the original Birch-126 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "rf43c5adca8"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r72dd082c4b",
+    "family": "episode-family-26",
+    "excerpt": "Cobalt-127 recorded a release approval policy in January.",
+    "text": "On January 5, Cobalt-127 required 4 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Cobalt-127 release approval requirements before June.",
+    "related_ids": [
+      "re930b1c8df"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "re930b1c8df",
+    "family": "episode-family-26",
+    "excerpt": "Cobalt-127 changed its release approval policy in June.",
+    "text": "On June 1, Cobalt-127 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Cobalt-127 approval requirements after the June policy change.",
+    "related_ids": [
+      "r72dd082c4b"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r852fe191d2",
+    "family": "episode-family-26",
+    "excerpt": "The Cobalt-127 North deployment has an approval record.",
+    "text": "Casey wrote the Cobalt-127 North patch. Parker reviewed it and approved Casey's deployment request.",
+    "applicability": "Find who authorized Casey's Cobalt-127 North deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "r7ffea97bcb",
+    "family": "episode-family-26",
+    "excerpt": "The Cobalt-127 South deployment has an approval record.",
+    "text": "Parker wrote the Cobalt-127 South patch. Casey reviewed it and approved Parker's deployment request.",
+    "applicability": "Find who authorized Parker's Cobalt-127 South deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "r713188e013",
+    "family": "episode-family-26",
+    "excerpt": "An early Cobalt-127 outage note records an untested explanation.",
+    "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-127 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Cobalt-127 outage, before verification.",
+    "related_ids": [
+      "r824b2442a7"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r824b2442a7",
+    "family": "episode-family-26",
+    "excerpt": "The final Cobalt-127 outage investigation has a verified finding.",
+    "text": "The completed Cobalt-127 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Cobalt-127 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r713188e013"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r89a16b043e",
+    "family": "episode-family-26",
+    "excerpt": "The Cobalt-127 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Cobalt-127 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r3d0d1780aa"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r3d0d1780aa",
+    "family": "episode-family-26",
+    "excerpt": "A digest repeats the Cobalt-127 recovery incident report.",
+    "text": "The digest quotes the original Cobalt-127 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r89a16b043e"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r85e771348a",
+    "family": "episode-family-27",
+    "excerpt": "Dune-128 recorded a release approval policy in January.",
+    "text": "On January 5, Dune-128 required 4 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Dune-128 release approval requirements before June.",
+    "related_ids": [
+      "r61db4d4f3e"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r61db4d4f3e",
+    "family": "episode-family-27",
+    "excerpt": "Dune-128 changed its release approval policy in June.",
+    "text": "On June 1, Dune-128 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Dune-128 approval requirements after the June policy change.",
+    "related_ids": [
+      "r85e771348a"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "ra5026b10f7",
+    "family": "episode-family-27",
+    "excerpt": "The Dune-128 North deployment has an approval record.",
+    "text": "Devon wrote the Dune-128 North patch. Quinn reviewed it and approved Devon's deployment request.",
+    "applicability": "Find who authorized Devon's Dune-128 North deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "r0569085cb9",
+    "family": "episode-family-27",
+    "excerpt": "The Dune-128 South deployment has an approval record.",
+    "text": "Quinn wrote the Dune-128 South patch. Devon reviewed it and approved Quinn's deployment request.",
+    "applicability": "Find who authorized Quinn's Dune-128 South deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "rbdbf9213a0",
+    "family": "episode-family-27",
+    "excerpt": "An early Dune-128 outage note records an untested explanation.",
+    "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-128 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Dune-128 outage, before verification.",
+    "related_ids": [
+      "r22fd2a826b"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r22fd2a826b",
+    "family": "episode-family-27",
+    "excerpt": "The final Dune-128 outage investigation has a verified finding.",
+    "text": "The completed Dune-128 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Dune-128 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "rbdbf9213a0"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r9dc79711c2",
+    "family": "episode-family-27",
+    "excerpt": "The Dune-128 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Dune-128 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r518f1f5d42"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r518f1f5d42",
+    "family": "episode-family-27",
+    "excerpt": "A digest repeats the Dune-128 recovery incident report.",
+    "text": "The digest quotes the original Dune-128 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r9dc79711c2"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r3f5b974152",
+    "family": "episode-family-28",
+    "excerpt": "Elm-129 recorded a release approval policy in January.",
+    "text": "On January 5, Elm-129 required 1 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Elm-129 release approval requirements before June.",
+    "related_ids": [
+      "rea2fcf0580"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "rea2fcf0580",
+    "family": "episode-family-28",
+    "excerpt": "Elm-129 changed its release approval policy in June.",
+    "text": "On June 1, Elm-129 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Elm-129 approval requirements after the June policy change.",
+    "related_ids": [
+      "r3f5b974152"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r97aadc29bc",
+    "family": "episode-family-28",
+    "excerpt": "The Elm-129 North deployment has an approval record.",
+    "text": "Ellis wrote the Elm-129 North patch. Robin reviewed it and approved Ellis's deployment request.",
+    "applicability": "Find who authorized Ellis's Elm-129 North deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "r2639222904",
+    "family": "episode-family-28",
+    "excerpt": "The Elm-129 South deployment has an approval record.",
+    "text": "Robin wrote the Elm-129 South patch. Ellis reviewed it and approved Robin's deployment request.",
+    "applicability": "Find who authorized Robin's Elm-129 South deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "r704386a37c",
+    "family": "episode-family-28",
+    "excerpt": "An early Elm-129 outage note records an untested explanation.",
+    "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-129 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Elm-129 outage, before verification.",
+    "related_ids": [
+      "r0fa180629b"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r0fa180629b",
+    "family": "episode-family-28",
+    "excerpt": "The final Elm-129 outage investigation has a verified finding.",
+    "text": "The completed Elm-129 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Elm-129 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r704386a37c"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "ra487cf08e1",
+    "family": "episode-family-28",
+    "excerpt": "The Elm-129 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Elm-129 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r024d7be729"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r024d7be729",
+    "family": "episode-family-28",
+    "excerpt": "A digest repeats the Elm-129 recovery incident report.",
+    "text": "The digest quotes the original Elm-129 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "ra487cf08e1"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r0cb5e444cd",
+    "family": "episode-family-29",
+    "excerpt": "Fjord-130 recorded a release approval policy in January.",
+    "text": "On January 5, Fjord-130 required 3 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Fjord-130 release approval requirements before June.",
+    "related_ids": [
+      "rcc1ce8485c"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "rcc1ce8485c",
+    "family": "episode-family-29",
+    "excerpt": "Fjord-130 changed its release approval policy in June.",
+    "text": "On June 1, Fjord-130 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Fjord-130 approval requirements after the June policy change.",
+    "related_ids": [
+      "r0cb5e444cd"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r19ceab14b3",
+    "family": "episode-family-29",
+    "excerpt": "The Fjord-130 North deployment has an approval record.",
+    "text": "Frankie wrote the Fjord-130 North patch. Sage reviewed it and approved Frankie's deployment request.",
+    "applicability": "Find who authorized Frankie's Fjord-130 North deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "r0ff9357091",
+    "family": "episode-family-29",
+    "excerpt": "The Fjord-130 South deployment has an approval record.",
+    "text": "Sage wrote the Fjord-130 South patch. Frankie reviewed it and approved Sage's deployment request.",
+    "applicability": "Find who authorized Sage's Fjord-130 South deployment.",
+    "related_ids": [],
+    "split": "valid"
+  },
+  {
+    "id": "r03f3c119e8",
+    "family": "episode-family-29",
+    "excerpt": "An early Fjord-130 outage note records an untested explanation.",
+    "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-130 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Fjord-130 outage, before verification.",
+    "related_ids": [
+      "r33092f1c8b"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "r33092f1c8b",
+    "family": "episode-family-29",
+    "excerpt": "The final Fjord-130 outage investigation has a verified finding.",
+    "text": "The completed Fjord-130 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Fjord-130 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r03f3c119e8"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "ra973bc27aa",
+    "family": "episode-family-29",
+    "excerpt": "The Fjord-130 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Fjord-130 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "rc851dbba00"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "rc851dbba00",
+    "family": "episode-family-29",
+    "excerpt": "A digest repeats the Fjord-130 recovery incident report.",
+    "text": "The digest quotes the original Fjord-130 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "ra973bc27aa"
+    ],
+    "split": "valid"
+  },
+  {
+    "id": "rd689909f16",
+    "family": "episode-family-30",
+    "excerpt": "Aster-131 recorded a release approval policy in January.",
+    "text": "On January 5, Aster-131 required 1 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Aster-131 release approval requirements before June.",
+    "related_ids": [
+      "r2d53b7bd37"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r2d53b7bd37",
+    "family": "episode-family-30",
+    "excerpt": "Aster-131 changed its release approval policy in June.",
+    "text": "On June 1, Aster-131 replaced its January approval policy. Ordinary production releases now require 4 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Aster-131 approval requirements after the June policy change.",
+    "related_ids": [
+      "rd689909f16"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rb650b8748d",
+    "family": "episode-family-30",
+    "excerpt": "The Aster-131 North deployment has an approval record.",
+    "text": "Avery wrote the Aster-131 North patch. Morgan reviewed it and approved Avery's deployment request.",
+    "applicability": "Find who authorized Avery's Aster-131 North deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "r95b2cdf9c0",
+    "family": "episode-family-30",
+    "excerpt": "The Aster-131 South deployment has an approval record.",
+    "text": "Morgan wrote the Aster-131 South patch. Avery reviewed it and approved Morgan's deployment request.",
+    "applicability": "Find who authorized Morgan's Aster-131 South deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "r47da512665",
+    "family": "episode-family-30",
+    "excerpt": "An early Aster-131 outage note records an untested explanation.",
+    "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-131 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Aster-131 outage, before verification.",
+    "related_ids": [
+      "r6ae8fcf185"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r6ae8fcf185",
+    "family": "episode-family-30",
+    "excerpt": "The final Aster-131 outage investigation has a verified finding.",
+    "text": "The completed Aster-131 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Aster-131 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r47da512665"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r52989a9699",
+    "family": "episode-family-30",
+    "excerpt": "The Aster-131 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Aster-131 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r200296308b"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r200296308b",
+    "family": "episode-family-30",
+    "excerpt": "A digest repeats the Aster-131 recovery incident report.",
+    "text": "The digest quotes the original Aster-131 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r52989a9699"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r31a81717ad",
+    "family": "episode-family-31",
+    "excerpt": "Birch-132 recorded a release approval policy in January.",
+    "text": "On January 5, Birch-132 required 1 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Birch-132 release approval requirements before June.",
+    "related_ids": [
+      "r0efc9fc713"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r0efc9fc713",
+    "family": "episode-family-31",
+    "excerpt": "Birch-132 changed its release approval policy in June.",
+    "text": "On June 1, Birch-132 replaced its January approval policy. Ordinary production releases now require 4 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Birch-132 approval requirements after the June policy change.",
+    "related_ids": [
+      "r31a81717ad"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r8bd9d2b5e6",
+    "family": "episode-family-31",
+    "excerpt": "The Birch-132 North deployment has an approval record.",
+    "text": "Blair wrote the Birch-132 North patch. Nico reviewed it and approved Blair's deployment request.",
+    "applicability": "Find who authorized Blair's Birch-132 North deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "r2ce2b47c99",
+    "family": "episode-family-31",
+    "excerpt": "The Birch-132 South deployment has an approval record.",
+    "text": "Nico wrote the Birch-132 South patch. Blair reviewed it and approved Nico's deployment request.",
+    "applicability": "Find who authorized Nico's Birch-132 South deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "rb52552e0d9",
+    "family": "episode-family-31",
+    "excerpt": "An early Birch-132 outage note records an untested explanation.",
+    "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-132 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Birch-132 outage, before verification.",
+    "related_ids": [
+      "r53f88e9d5b"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r53f88e9d5b",
+    "family": "episode-family-31",
+    "excerpt": "The final Birch-132 outage investigation has a verified finding.",
+    "text": "The completed Birch-132 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Birch-132 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "rb52552e0d9"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r3c361ffc5f",
+    "family": "episode-family-31",
+    "excerpt": "The Birch-132 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Birch-132 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "rd7c96cfa7d"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rd7c96cfa7d",
+    "family": "episode-family-31",
+    "excerpt": "A digest repeats the Birch-132 recovery incident report.",
+    "text": "The digest quotes the original Birch-132 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r3c361ffc5f"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r8b47a5ec8d",
+    "family": "episode-family-32",
+    "excerpt": "Cobalt-133 recorded a release approval policy in January.",
+    "text": "On January 5, Cobalt-133 required 3 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Cobalt-133 release approval requirements before June.",
+    "related_ids": [
+      "rfb7d6568bd"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rfb7d6568bd",
+    "family": "episode-family-32",
+    "excerpt": "Cobalt-133 changed its release approval policy in June.",
+    "text": "On June 1, Cobalt-133 replaced its January approval policy. Ordinary production releases now require 4 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Cobalt-133 approval requirements after the June policy change.",
+    "related_ids": [
+      "r8b47a5ec8d"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r090d91fa53",
+    "family": "episode-family-32",
+    "excerpt": "The Cobalt-133 North deployment has an approval record.",
+    "text": "Casey wrote the Cobalt-133 North patch. Parker reviewed it and approved Casey's deployment request.",
+    "applicability": "Find who authorized Casey's Cobalt-133 North deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "r28cacdb103",
+    "family": "episode-family-32",
+    "excerpt": "The Cobalt-133 South deployment has an approval record.",
+    "text": "Parker wrote the Cobalt-133 South patch. Casey reviewed it and approved Parker's deployment request.",
+    "applicability": "Find who authorized Parker's Cobalt-133 South deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "r5abc9671bf",
+    "family": "episode-family-32",
+    "excerpt": "An early Cobalt-133 outage note records an untested explanation.",
+    "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-133 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Cobalt-133 outage, before verification.",
+    "related_ids": [
+      "r3e97edde3f"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r3e97edde3f",
+    "family": "episode-family-32",
+    "excerpt": "The final Cobalt-133 outage investigation has a verified finding.",
+    "text": "The completed Cobalt-133 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Cobalt-133 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r5abc9671bf"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rc14a112e64",
+    "family": "episode-family-32",
+    "excerpt": "The Cobalt-133 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Cobalt-133 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "rba81d7d06d"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rba81d7d06d",
+    "family": "episode-family-32",
+    "excerpt": "A digest repeats the Cobalt-133 recovery incident report.",
+    "text": "The digest quotes the original Cobalt-133 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "rc14a112e64"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rae5b37939e",
+    "family": "episode-family-33",
+    "excerpt": "Dune-134 recorded a release approval policy in January.",
+    "text": "On January 5, Dune-134 required 3 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Dune-134 release approval requirements before June.",
+    "related_ids": [
+      "re1e827e5cf"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "re1e827e5cf",
+    "family": "episode-family-33",
+    "excerpt": "Dune-134 changed its release approval policy in June.",
+    "text": "On June 1, Dune-134 replaced its January approval policy. Ordinary production releases now require 4 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Dune-134 approval requirements after the June policy change.",
+    "related_ids": [
+      "rae5b37939e"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r5fa15cb9a7",
+    "family": "episode-family-33",
+    "excerpt": "The Dune-134 North deployment has an approval record.",
+    "text": "Devon wrote the Dune-134 North patch. Quinn reviewed it and approved Devon's deployment request.",
+    "applicability": "Find who authorized Devon's Dune-134 North deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "rb922be56fc",
+    "family": "episode-family-33",
+    "excerpt": "The Dune-134 South deployment has an approval record.",
+    "text": "Quinn wrote the Dune-134 South patch. Devon reviewed it and approved Quinn's deployment request.",
+    "applicability": "Find who authorized Quinn's Dune-134 South deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "re669584c5b",
+    "family": "episode-family-33",
+    "excerpt": "An early Dune-134 outage note records an untested explanation.",
+    "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-134 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Dune-134 outage, before verification.",
+    "related_ids": [
+      "rdbaf57e269"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rdbaf57e269",
+    "family": "episode-family-33",
+    "excerpt": "The final Dune-134 outage investigation has a verified finding.",
+    "text": "The completed Dune-134 investigation established that an expired certificate caused the outage. It ruled out a cache fault.",
+    "applicability": "Established cause of the Dune-134 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "re669584c5b"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ra7bf306f5e",
+    "family": "episode-family-33",
+    "excerpt": "The Dune-134 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Dune-134 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "r3993d4d64e"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r3993d4d64e",
+    "family": "episode-family-33",
+    "excerpt": "A digest repeats the Dune-134 recovery incident report.",
+    "text": "The digest quotes the original Dune-134 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "ra7bf306f5e"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r53fbc12c25",
+    "family": "episode-family-34",
+    "excerpt": "Elm-135 recorded a release approval policy in January.",
+    "text": "On January 5, Elm-135 required 3 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Elm-135 release approval requirements before June.",
+    "related_ids": [
+      "r7635bd48ce"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r7635bd48ce",
+    "family": "episode-family-34",
+    "excerpt": "Elm-135 changed its release approval policy in June.",
+    "text": "On June 1, Elm-135 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Elm-135 approval requirements after the June policy change.",
+    "related_ids": [
+      "r53fbc12c25"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rf5ab7d19dc",
+    "family": "episode-family-34",
+    "excerpt": "The Elm-135 North deployment has an approval record.",
+    "text": "Ellis wrote the Elm-135 North patch. Robin reviewed it and approved Ellis's deployment request.",
+    "applicability": "Find who authorized Ellis's Elm-135 North deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "r7a52e8cb81",
+    "family": "episode-family-34",
+    "excerpt": "The Elm-135 South deployment has an approval record.",
+    "text": "Robin wrote the Elm-135 South patch. Ellis reviewed it and approved Robin's deployment request.",
+    "applicability": "Find who authorized Robin's Elm-135 South deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "r2f21b9a274",
+    "family": "episode-family-34",
+    "excerpt": "An early Elm-135 outage note records an untested explanation.",
+    "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-135 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Elm-135 outage, before verification.",
+    "related_ids": [
+      "rac28fd8d0b"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rac28fd8d0b",
+    "family": "episode-family-34",
+    "excerpt": "The final Elm-135 outage investigation has a verified finding.",
+    "text": "The completed Elm-135 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout.",
+    "applicability": "Established cause of the Elm-135 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "r2f21b9a274"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rb64f05538e",
+    "family": "episode-family-34",
+    "excerpt": "The Elm-135 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Elm-135 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "rd46c583f66"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rd46c583f66",
+    "family": "episode-family-34",
+    "excerpt": "A digest repeats the Elm-135 recovery incident report.",
+    "text": "The digest quotes the original Elm-135 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "rb64f05538e"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r342e3eeff0",
+    "family": "episode-family-35",
+    "excerpt": "Fjord-136 recorded a release approval policy in January.",
+    "text": "On January 5, Fjord-136 required 3 reviewers for ordinary production releases. This rule applied through May 31.",
+    "applicability": "Historical Fjord-136 release approval requirements before June.",
+    "related_ids": [
+      "rc576cf19a0"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rc576cf19a0",
+    "family": "episode-family-35",
+    "excerpt": "Fjord-136 changed its release approval policy in June.",
+    "text": "On June 1, Fjord-136 replaced its January approval policy. Ordinary production releases now require 4 reviewers. Database changes need one additional reviewer.",
+    "applicability": "Current Fjord-136 approval requirements after the June policy change.",
+    "related_ids": [
+      "r342e3eeff0"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rce36cf258a",
+    "family": "episode-family-35",
+    "excerpt": "The Fjord-136 North deployment has an approval record.",
+    "text": "Frankie wrote the Fjord-136 North patch. Sage reviewed it and approved Frankie's deployment request.",
+    "applicability": "Find who authorized Frankie's Fjord-136 North deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "rd63f2fe304",
+    "family": "episode-family-35",
+    "excerpt": "The Fjord-136 South deployment has an approval record.",
+    "text": "Sage wrote the Fjord-136 South patch. Frankie reviewed it and approved Sage's deployment request.",
+    "applicability": "Find who authorized Sage's Fjord-136 South deployment.",
+    "related_ids": [],
+    "split": "test"
+  },
+  {
+    "id": "rb1531501c1",
+    "family": "episode-family-35",
+    "excerpt": "An early Fjord-136 outage note records an untested explanation.",
+    "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-136 outage. This was an untested hypothesis.",
+    "applicability": "Early hypotheses about the Fjord-136 outage, before verification.",
+    "related_ids": [
+      "r29864f5895"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r29864f5895",
+    "family": "episode-family-35",
+    "excerpt": "The final Fjord-136 outage investigation has a verified finding.",
+    "text": "The completed Fjord-136 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+    "applicability": "Established cause of the Fjord-136 outage, distinguishing findings from hypotheses.",
+    "related_ids": [
+      "rb1531501c1"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "r6216c139ac",
+    "family": "episode-family-35",
+    "excerpt": "The Fjord-136 recovery rehearsal exposed a gap in the rollback plan.",
+    "text": "During the Fjord-136 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes.",
+    "applicability": "Before an irreversible platform replacement, rehearse recovery instead of trusting that a saved configuration can be restored.",
+    "related_ids": [
+      "rce1ae26bea"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "rce1ae26bea",
+    "family": "episode-family-35",
+    "excerpt": "A digest repeats the Fjord-136 recovery incident report.",
+    "text": "The digest quotes the original Fjord-136 incident report about an unrehearsed configuration restore. It adds no independent observation.",
+    "applicability": "A derivative account of a recovery failure; use its original report for evidence.",
+    "related_ids": [
+      "r6216c139ac"
+    ],
+    "split": "test"
+  }
+]

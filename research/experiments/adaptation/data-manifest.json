@@ -1,0 +1,65 @@
+{
+  "kind": "synthetic_template_data",
+  "seed": 4100,
+  "limitations": [
+    "Same six question templates span splits; this tests source-family and entity generalization only.",
+    "Evidence and gold labels derive from the same authored templates, not independent human annotation."
+  ],
+  "files": {
+    "train": {
+      "sha256": "9049eaee59159fae6861db1b3d71d1908da24cf9634ff37ebeb1266207283b33",
+      "cases": 144,
+      "families": [
+        "episode-family-0",
+        "episode-family-1",
+        "episode-family-10",
+        "episode-family-11",
+        "episode-family-12",
+        "episode-family-13",
+        "episode-family-14",
+        "episode-family-15",
+        "episode-family-16",
+        "episode-family-17",
+        "episode-family-18",
+        "episode-family-19",
+        "episode-family-2",
+        "episode-family-20",
+        "episode-family-21",
+        "episode-family-22",
+        "episode-family-23",
+        "episode-family-3",
+        "episode-family-4",
+        "episode-family-5",
+        "episode-family-6",
+        "episode-family-7",
+        "episode-family-8",
+        "episode-family-9"
+      ]
+    },
+    "valid": {
+      "sha256": "706d6a8f73cd2269b1a6a1ad6477ec0a44f67173e2bc87d91f2f54247e1bd324",
+      "cases": 36,
+      "families": [
+        "episode-family-24",
+        "episode-family-25",
+        "episode-family-26",
+        "episode-family-27",
+        "episode-family-28",
+        "episode-family-29"
+      ]
+    },
+    "test": {
+      "sha256": "2457e9df8f936b102e8bb1c0ed7ad9b264748a0a34715c7e6686d30b31c09ed2",
+      "cases": 36,
+      "families": [
+        "episode-family-30",
+        "episode-family-31",
+        "episode-family-32",
+        "episode-family-33",
+        "episode-family-34",
+        "episode-family-35"
+      ]
+    }
+  },
+  "corpus_sha256": "cbbf4d9bcc7eb4f2c178f33486566f8bad3ff0b4e598a9d2f8ddce57622600d0"
+}

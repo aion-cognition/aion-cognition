@@ -21,7 +21,9 @@ If you want to try Aion, use aion-local. The other two are research.
 
 - **[aion-local](https://github.com/aion-cognition/aion-local)** (TypeScript): the working
   version. A local-first MCP server exposing `recall` and `reflection` tools, backed by
-  Neo4j, SQLite, and Ollama models on the host. Clone it and run `./bin/aion init`.
+  Neo4j and SQLite. Ollama produces local embeddings; the selected Anthropic or OpenAI
+  provider handles generation. One `aion` command supports native and Docker installations.
+  Follow its [setup instructions](https://github.com/aion-cognition/aion-local/blob/main/README.md).
 - **[aion-ts](https://github.com/aion-cognition/aion-ts)** (TypeScript): the first
   research build. Three services: memory-engine, reflection-engine, introspector-engine.
 - **[aion-go](https://github.com/aion-cognition/aion-go)** (Go): the second research
@@ -32,6 +34,12 @@ aion-ts and aion-go came first, and they sort of work. That was their job: they 
 testing ground while the whitepaper took shape, and both are worth poking around in.
 aion-local is what came out the other side: the same architecture, more complete, built to
 be run.
+
+## Research
+
+The [research directory](research/README.md) records alternative architectures, experiments,
+and current aion-local implementation work. Multiple vector spaces and self-editing prompts
+remain proposed directions. The research index links the active work and its verification record.
 
 ## License
 

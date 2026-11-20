@@ -1,0 +1,53 @@
+{
+  "decision": "do_not_promote_as_general_assessor",
+  "basis": "Descriptive per-skill retention check; not a statistical guarantee.",
+  "skills": {
+    "analogy": {
+      "cases": 12,
+      "base_passes": 4,
+      "adapter_passes": 7
+    },
+    "current": {
+      "cases": 12,
+      "base_passes": 5,
+      "adapter_passes": 7
+    },
+    "finding": {
+      "cases": 12,
+      "base_passes": 4,
+      "adapter_passes": 8
+    },
+    "historical": {
+      "cases": 12,
+      "base_passes": 0,
+      "adapter_passes": 9
+    },
+    "missing": {
+      "cases": 12,
+      "base_passes": 0,
+      "adapter_passes": 12
+    },
+    "role": {
+      "cases": 12,
+      "base_passes": 2,
+      "adapter_passes": 0
+    }
+  },
+  "aggregate": {
+    "base": {
+      "cases": 72,
+      "strict_passes": 15,
+      "invalid_outputs": 34
+    },
+    "adapter": {
+      "cases": 72,
+      "strict_passes": 43,
+      "invalid_outputs": 7
+    }
+  },
+  "reasons": [
+    "The adapter failed all 12 role-identification cases despite explicit source evidence.",
+    "The earlier handwritten transfer check changed from 8/26 to 9/26 strict passes, which does not establish reliable transfer.",
+    "No confidence interval or external benchmark supports promotion."
+  ]
+}

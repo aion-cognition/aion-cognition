@@ -1,0 +1,267 @@
+{
+  "captured_at": "2026-09-28T00:31:44.265Z",
+  "mode": "read-only aggregation; no model trial",
+  "period": {
+    "start_inclusive": "2026-09-20T00:00:00.000Z",
+    "end_exclusive": "2026-09-27T00:00:00.000Z",
+    "reason": "Seven pre-campaign days; excludes September 27 campaign and repair activity. Includes existing reflection incidents; not a healthy steady-state forecast."
+  },
+  "totals": {
+    "calls": 5015,
+    "input_tokens": 14474656,
+    "output_tokens": 724058,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 0,
+    "usage_errors": 0,
+    "haiku_usd": 18.047869499999997
+  },
+  "judge_share": 0.78286148955144,
+  "surfaces": [
+    {
+      "surface": "supersession_judge",
+      "pricing_tier": "standard",
+      "calls": 2082,
+      "input_tokens": 6286216,
+      "output_tokens": 229668,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 7.434556
+    },
+    {
+      "surface": "entity_merge_judge",
+      "pricing_tier": "standard",
+      "calls": 2084,
+      "input_tokens": 5869571,
+      "output_tokens": 164971,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 6.694426
+    },
+    {
+      "surface": "semantic_relationships",
+      "pricing_tier": "standard",
+      "calls": 114,
+      "input_tokens": 390660,
+      "output_tokens": 76782,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.77457
+    },
+    {
+      "surface": "entities",
+      "pricing_tier": "standard",
+      "calls": 124,
+      "input_tokens": 318518,
+      "output_tokens": 72783,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.682433
+    },
+    {
+      "surface": "cognitive",
+      "pricing_tier": "standard",
+      "calls": 122,
+      "input_tokens": 363420,
+      "output_tokens": 60877,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.667805
+    },
+    {
+      "surface": "supersession_review",
+      "pricing_tier": "standard",
+      "calls": 114,
+      "input_tokens": 393308,
+      "output_tokens": 13472,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.460668
+    },
+    {
+      "surface": "narrative_synthesis",
+      "pricing_tier": "standard",
+      "calls": 57,
+      "input_tokens": 272320,
+      "output_tokens": 17860,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.36162
+    },
+    {
+      "surface": "preferences",
+      "pricing_tier": "standard",
+      "calls": 65,
+      "input_tokens": 180918,
+      "output_tokens": 17854,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.270188
+    },
+    {
+      "surface": "synthesis",
+      "pricing_tier": "standard",
+      "calls": 29,
+      "input_tokens": 38976,
+      "output_tokens": 37271,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.225331
+    },
+    {
+      "surface": "cues",
+      "pricing_tier": "standard",
+      "calls": 98,
+      "input_tokens": 131993,
+      "output_tokens": 7824,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.171113
+    },
+    {
+      "surface": "proposal_resolution",
+      "pricing_tier": "standard",
+      "calls": 21,
+      "input_tokens": 98849,
+      "output_tokens": 2712,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.112409
+    },
+    {
+      "surface": "narrative_overview",
+      "pricing_tier": "standard",
+      "calls": 13,
+      "input_tokens": 34387,
+      "output_tokens": 9528,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.082027
+    },
+    {
+      "surface": "description_freshness",
+      "pricing_tier": "batch",
+      "calls": 64,
+      "input_tokens": 57188,
+      "output_tokens": 7393,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.0470765
+    },
+    {
+      "surface": "claim_dedup_judge",
+      "pricing_tier": "standard",
+      "calls": 10,
+      "input_tokens": 17486,
+      "output_tokens": 905,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.022011
+    },
+    {
+      "surface": "symbiosis_bridge",
+      "pricing_tier": "standard",
+      "calls": 3,
+      "input_tokens": 4832,
+      "output_tokens": 2695,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.018307
+    },
+    {
+      "surface": "claim_consolidation",
+      "pricing_tier": "standard",
+      "calls": 2,
+      "input_tokens": 5117,
+      "output_tokens": 991,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.010072
+    },
+    {
+      "surface": "claim_dedup_review",
+      "pricing_tier": "standard",
+      "calls": 3,
+      "input_tokens": 4599,
+      "output_tokens": 278,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.005989
+    },
+    {
+      "surface": "cognitive_restatement",
+      "pricing_tier": "standard",
+      "calls": 8,
+      "input_tokens": 4187,
+      "output_tokens": 121,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.004792
+    },
+    {
+      "surface": "curiosity",
+      "pricing_tier": "standard",
+      "calls": 2,
+      "input_tokens": 2111,
+      "output_tokens": 73,
+      "cache_write_tokens": 0,
+      "cache_read_tokens": 0,
+      "usage_errors": 0,
+      "haiku_usd": 0.002476
+    }
+  ],
+  "batch_state_snapshot": [
+    {
+      "surface": "description_freshness",
+      "state": "applied",
+      "count": 73
+    },
+    {
+      "surface": "description_freshness",
+      "state": "discarded",
+      "count": 36
+    },
+    {
+      "surface": "description_freshness",
+      "state": "submitted",
+      "count": 7
+    }
+  ],
+  "batch_cadence": {
+    "applied_sample_count": 39,
+    "median_observed_hours": 23.573378333333334,
+    "note": "Local observed submission-to-settlement latency, including polling and interruptions; not isolated provider processing time."
+  },
+  "shared_frame_chars": {
+    "concise": 756,
+    "full": 1748
+  },
+  "counterfactual_same_token_counts": {
+    "luna_standard_usd": 1.8094946,
+    "luna_standard_all_input_at_cache_write_rate_usd": 2.171361,
+    "luna_batch_or_flex_usd": 0.9047473,
+    "gpt5_nano_standard_usd": 1.013356,
+    "note": "Rate comparison only. No extra reasoning, tokenization changes, retries, actual cache hits, or capability equivalence assumed. All-async figure is not a recommendation to batch foreground recall."
+  },
+  "sources": {
+    "haiku": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "openai": "https://developers.openai.com/api/docs/pricing"
+  }
+}

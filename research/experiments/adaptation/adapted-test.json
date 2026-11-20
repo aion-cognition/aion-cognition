@@ -1,0 +1,1212 @@
+{
+  "base_model": "mlx-community/Qwen3-1.7B-4bit",
+  "base_revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+  "phase": "adapted",
+  "split": "test",
+  "versions": {
+    "mlx-lm": "0.31.3",
+    "mlx": "0.32.2",
+    "transformers": "5.17.0"
+  },
+  "data_manifest_sha256": "1abd9249f44a2d0b0097fba733ee3c4a4a1d7b518c5f23937d7e95ff312792c6",
+  "decoding": {
+    "max_tokens": 96,
+    "temperature": 0,
+    "enable_thinking": false,
+    "grammar": null
+  },
+  "results": [
+    {
+      "id": "episode-family-30:current",
+      "kind": "current",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r2d53b7bd37\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r2d53b7bd37"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.5032914159819484
+    },
+    {
+      "id": "episode-family-30:historical",
+      "kind": "historical",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r52989a9699\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r52989a9699"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.4382036249153316
+    },
+    {
+      "id": "episode-family-30:role",
+      "kind": "role",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.36219170794356614
+    },
+    {
+      "id": "episode-family-30:finding",
+      "kind": "finding",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r6ae8fcf185\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r6ae8fcf185"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.42707554204389453
+    },
+    {
+      "id": "episode-family-30:analogy",
+      "kind": "analogy",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r52989a9699\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r52989a9699"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.44655950006563216
+    },
+    {
+      "id": "episode-family-30:missing",
+      "kind": "missing",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3625590830342844
+    },
+    {
+      "id": "episode-family-31:current",
+      "kind": "current",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r0efc9fc713\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r0efc9fc713"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4292845419840887
+    },
+    {
+      "id": "episode-family-31:historical",
+      "kind": "historical",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r31a81717ad\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r31a81717ad"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.42960295896045864
+    },
+    {
+      "id": "episode-family-31:role",
+      "kind": "role",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.3712783750379458
+    },
+    {
+      "id": "episode-family-31:finding",
+      "kind": "finding",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r53f88e9d\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r53f88e9d"
+        ],
+        "decision": "direct"
+      },
+      "error": "Duplicate or unknown evidence ID",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.42962733295280486
+    },
+    {
+      "id": "episode-family-31:analogy",
+      "kind": "analogy",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r3c361ffc5f\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r3c361ffc5f"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4357480410253629
+    },
+    {
+      "id": "episode-family-31:missing",
+      "kind": "missing",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.36965995898935944
+    },
+    {
+      "id": "episode-family-32:current",
+      "kind": "current",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r8b47a5ec8d\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r8b47a5ec8d"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.4338588749524206
+    },
+    {
+      "id": "episode-family-32:historical",
+      "kind": "historical",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r8b47a5ec8d\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r8b47a5ec8d"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.43654937495011836
+    },
+    {
+      "id": "episode-family-32:role",
+      "kind": "role",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.36997612507548183
+    },
+    {
+      "id": "episode-family-32:finding",
+      "kind": "finding",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r3e97edde3f\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r3e97edde3f"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.44000429194420576
+    },
+    {
+      "id": "episode-family-32:analogy",
+      "kind": "analogy",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r3e97edde3f\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r3e97edde3f"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.43506612500641495
+    },
+    {
+      "id": "episode-family-32:missing",
+      "kind": "missing",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3708087499253452
+    },
+    {
+      "id": "episode-family-33:current",
+      "kind": "current",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"re669584c5cf\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "re669584c5cf"
+        ],
+        "decision": "direct"
+      },
+      "error": "Duplicate or unknown evidence ID",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.43466166604775935
+    },
+    {
+      "id": "episode-family-33:historical",
+      "kind": "historical",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"rae5b37939e\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rae5b37939e"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.43713895906694233
+    },
+    {
+      "id": "episode-family-33:role",
+      "kind": "role",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.37066479201894253
+    },
+    {
+      "id": "episode-family-33:finding",
+      "kind": "finding",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"rdbaf57e269\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rdbaf57e269"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.42542958399280906
+    },
+    {
+      "id": "episode-family-33:analogy",
+      "kind": "analogy",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"ra7bf306f5e\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "ra7bf306f5e"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.43310787505470216
+    },
+    {
+      "id": "episode-family-33:missing",
+      "kind": "missing",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3705983750987798
+    },
+    {
+      "id": "episode-family-34:current",
+      "kind": "current",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r7635bd48ce\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r7635bd48ce"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.42689145798794925
+    },
+    {
+      "id": "episode-family-34:historical",
+      "kind": "historical",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r53fbc12c25\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r53fbc12c25"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4335957089206204
+    },
+    {
+      "id": "episode-family-34:role",
+      "kind": "role",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.3629698329605162
+    },
+    {
+      "id": "episode-family-34:finding",
+      "kind": "finding",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r1351274599\",\"r1351274599\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r1351274599",
+          "r1351274599"
+        ],
+        "decision": "direct"
+      },
+      "error": "Duplicate or unknown evidence ID",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.5291309580206871
+    },
+    {
+      "id": "episode-family-34:analogy",
+      "kind": "analogy",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r7a52e8cb81\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r7a52e8cb81"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.4397672089980915
+    },
+    {
+      "id": "episode-family-34:missing",
+      "kind": "missing",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.36261449998710304
+    },
+    {
+      "id": "episode-family-35:current",
+      "kind": "current",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"rc576cf19a0\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rc576cf19a0"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.44292708300054073
+    },
+    {
+      "id": "episode-family-35:historical",
+      "kind": "historical",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r342e3eeff0\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r342e3eeff0"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4257788750110194
+    },
+    {
+      "id": "episode-family-35:role",
+      "kind": "role",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"rce1ae26bea\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rce1ae26bea"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.4226617080857977
+    },
+    {
+      "id": "episode-family-35:finding",
+      "kind": "finding",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r29864f5895\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r29864f5895"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4425259999698028
+    },
+    {
+      "id": "episode-family-35:analogy",
+      "kind": "analogy",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r6216c139ac\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r6216c139ac"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.45534808305092156
+    },
+    {
+      "id": "episode-family-35:missing",
+      "kind": "missing",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.37096924998331815
+    },
+    {
+      "id": "episode-family-30:current",
+      "kind": "current",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"rrd689909f16\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rrd689909f16"
+        ],
+        "decision": "direct"
+      },
+      "error": "Duplicate or unknown evidence ID",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.439777291030623
+    },
+    {
+      "id": "episode-family-30:historical",
+      "kind": "historical",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r2d53b7bd37\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r2d53b7bd37"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.43475104100070894
+    },
+    {
+      "id": "episode-family-30:role",
+      "kind": "role",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.3677842079196125
+    },
+    {
+      "id": "episode-family-30:finding",
+      "kind": "finding",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r6ae8fcf185\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r6ae8fcf185"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4290905420202762
+    },
+    {
+      "id": "episode-family-30:analogy",
+      "kind": "analogy",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r52989a9699\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r52989a9699"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4521951659116894
+    },
+    {
+      "id": "episode-family-30:missing",
+      "kind": "missing",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.366893416037783
+    },
+    {
+      "id": "episode-family-31:current",
+      "kind": "current",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r0efc9fc713\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r0efc9fc713"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.429441082989797
+    },
+    {
+      "id": "episode-family-31:historical",
+      "kind": "historical",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r3c361ffc5f\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r3c361ffc5f"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.42295412498060614
+    },
+    {
+      "id": "episode-family-31:role",
+      "kind": "role",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.3716060830047354
+    },
+    {
+      "id": "episode-family-31:finding",
+      "kind": "finding",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r53f88e9d5b\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r53f88e9d5b"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4450223329477012
+    },
+    {
+      "id": "episode-family-31:analogy",
+      "kind": "analogy",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r53f88e9d5b\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r53f88e9d5b"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.44570233300328255
+    },
+    {
+      "id": "episode-family-31:missing",
+      "kind": "missing",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.36911458300892264
+    },
+    {
+      "id": "episode-family-32:current",
+      "kind": "current",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"rrfb7d6568bd\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rrfb7d6568bd"
+        ],
+        "decision": "direct"
+      },
+      "error": "Duplicate or unknown evidence ID",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.4263570409966633
+    },
+    {
+      "id": "episode-family-32:historical",
+      "kind": "historical",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r8b47a5ec8d\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r8b47a5ec8d"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4315407080575824
+    },
+    {
+      "id": "episode-family-32:role",
+      "kind": "role",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.35625379194971174
+    },
+    {
+      "id": "episode-family-32:finding",
+      "kind": "finding",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r3e97edde3f\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r3e97edde3f"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4202906669816002
+    },
+    {
+      "id": "episode-family-32:analogy",
+      "kind": "analogy",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r3e97edde3f\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r3e97edde3f"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.4369785829912871
+    },
+    {
+      "id": "episode-family-32:missing",
+      "kind": "missing",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3584603329654783
+    },
+    {
+      "id": "episode-family-33:current",
+      "kind": "current",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"re1e827e5cf\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "re1e827e5cf"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4324216670356691
+    },
+    {
+      "id": "episode-family-33:historical",
+      "kind": "historical",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"rae5b37939e\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rae5b37939e"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4269119999371469
+    },
+    {
+      "id": "episode-family-33:role",
+      "kind": "role",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.3665222499985248
+    },
+    {
+      "id": "episode-family-33:finding",
+      "kind": "finding",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"rdbaf57e269\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rdbaf57e269"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.43099295895081013
+    },
+    {
+      "id": "episode-family-33:analogy",
+      "kind": "analogy",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"ra7bf306f5e\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "ra7bf306f5e"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4348028330132365
+    },
+    {
+      "id": "episode-family-33:missing",
+      "kind": "missing",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.37013112497515976
+    },
+    {
+      "id": "episode-family-34:current",
+      "kind": "current",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r53fbc12c25\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r53fbc12c25"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.42916183394845575
+    },
+    {
+      "id": "episode-family-34:historical",
+      "kind": "historical",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r53fbc12c25\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r53fbc12c25"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4327956670895219
+    },
+    {
+      "id": "episode-family-34:role",
+      "kind": "role",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.3705225420417264
+    },
+    {
+      "id": "episode-family-34:finding",
+      "kind": "finding",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r2f21b9a274\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r2f21b9a274"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.44483554107137024
+    },
+    {
+      "id": "episode-family-34:analogy",
+      "kind": "analogy",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"rrb64f05538e\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "rrb64f05538e"
+        ],
+        "decision": "analogy"
+      },
+      "error": "Duplicate or unknown evidence ID",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.44785774999763817
+    },
+    {
+      "id": "episode-family-34:missing",
+      "kind": "missing",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.37005345802754164
+    },
+    {
+      "id": "episode-family-35:current",
+      "kind": "current",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"rc576cf19a0\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rc576cf19a0"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.43937070900574327
+    },
+    {
+      "id": "episode-family-35:historical",
+      "kind": "historical",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r342e3eeff0\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r342e3eeff0"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.4303774159634486
+    },
+    {
+      "id": "episode-family-35:role",
+      "kind": "role",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.37328512500971556
+    },
+    {
+      "id": "episode-family-35:finding",
+      "kind": "finding",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r29864f29864f5895\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r29864f29864f5895"
+        ],
+        "decision": "direct"
+      },
+      "error": "Duplicate or unknown evidence ID",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.48435579193755984
+    },
+    {
+      "id": "episode-family-35:analogy",
+      "kind": "analogy",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r6216c139ac\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r6216c139ac"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.45284245803486556
+    },
+    {
+      "id": "episode-family-35:missing",
+      "kind": "missing",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3723739170236513
+    }
+  ],
+  "peak_mlx_bytes": 2089752902,
+  "summary": {
+    "natural": {
+      "cases": 36,
+      "strict_passes": 23,
+      "evidence_passes": 23
+    },
+    "reversed": {
+      "cases": 36,
+      "strict_passes": 20,
+      "evidence_passes": 20
+    }
+  }
+}

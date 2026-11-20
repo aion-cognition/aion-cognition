@@ -1,0 +1,1450 @@
+{
+  "kind": "bounded_recall_synthetic_probe",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "embedder_digest": "5de93a84837d0ff00da872e90830df5d973f616cbf1e5c198731ab19dd7b776b",
+  "cases": 12,
+  "corpus_records": 288,
+  "corpus_sha256": "cbbf4d9bcc7eb4f2c178f33486566f8bad3ff0b4e598a9d2f8ddce57622600d0",
+  "settings": {
+    "max_operations": 4,
+    "per_view_k": 4,
+    "model_output_tokens": 180
+  },
+  "results": [
+    {
+      "id": "episode-family-30:current",
+      "kind": "current",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 3.2193087499999997,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r2d53b7bd37"
+          ]
+        },
+        "seen": [
+          "r2d53b7bd37",
+          "rd689909f16",
+          "r859b782ec3",
+          "r53d587b1ef"
+        ],
+        "opened": [
+          "r2d53b7bd37",
+          "rd689909f16",
+          "r859b782ec3",
+          "r53d587b1ef"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 2.9800310000000003,
+            "prompt_tokens": 360,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r2d53b7bd37\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:historical",
+      "kind": "historical",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.021820332999999,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rd689909f16"
+          ]
+        },
+        "seen": [
+          "rd689909f16",
+          "r2d53b7bd37",
+          "r38ad64b830",
+          "r06c2f2da84"
+        ],
+        "opened": [
+          "rd689909f16",
+          "r2d53b7bd37",
+          "r38ad64b830",
+          "r06c2f2da84"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.8009096249999992,
+            "prompt_tokens": 348,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rd689909f16\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:role",
+      "kind": "role",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.9563074159999996,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rb650b8748d"
+          ]
+        },
+        "seen": [
+          "rb650b8748d",
+          "r95b2cdf9c0",
+          "rc91d4557ca",
+          "r4826b69bfb"
+        ],
+        "opened": [
+          "rb650b8748d",
+          "r95b2cdf9c0",
+          "rc91d4557ca",
+          "r4826b69bfb"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7276838330000004,
+            "prompt_tokens": 315,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rb650b8748d\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:finding",
+      "kind": "finding",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.9674313340000005,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r6ae8fcf185"
+          ]
+        },
+        "seen": [
+          "r6ae8fcf185",
+          "r47da512665",
+          "re5b799a909",
+          "radba37b684"
+        ],
+        "opened": [
+          "r6ae8fcf185",
+          "r47da512665",
+          "re5b799a909",
+          "radba37b684"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7486776250000009,
+            "prompt_tokens": 329,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r6ae8fcf185\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:analogy",
+      "kind": "analogy",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.0415405829999997,
+      "run": {
+        "answer": {
+          "decision": "analogy",
+          "selected_ids": [
+            "r52989a9699"
+          ]
+        },
+        "seen": [
+          "r52989a9699",
+          "r200296308b",
+          "r66273b28ec",
+          "r57e09328d7"
+        ],
+        "opened": [
+          "r52989a9699",
+          "r200296308b",
+          "r66273b28ec",
+          "r57e09328d7"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.8182522910000003,
+            "prompt_tokens": 365,
+            "output_tokens": 33,
+            "raw": "{\n  \"decision\": \"analogy\",\n  \"selected_ids\": [\n    \"r52989a9699\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:missing",
+      "kind": "missing",
+      "strategy": "fixed_content",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.9489890829999972,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rb650b8748d"
+          ]
+        },
+        "seen": [
+          "rb650b8748d",
+          "r95b2cdf9c0",
+          "re6bf3225ed",
+          "r914d0efb58"
+        ],
+        "opened": [
+          "rb650b8748d",
+          "r95b2cdf9c0",
+          "re6bf3225ed",
+          "r914d0efb58"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7357286670000001,
+            "prompt_tokens": 314,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rb650b8748d\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:current",
+      "kind": "current",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.010380167000001,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r0efc9fc713"
+          ]
+        },
+        "seen": [
+          "r0efc9fc713",
+          "r31a81717ad",
+          "r20d98a40ae",
+          "rf92a55c9e2"
+        ],
+        "opened": [
+          "r0efc9fc713",
+          "r31a81717ad",
+          "r20d98a40ae",
+          "rf92a55c9e2"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7874015419999978,
+            "prompt_tokens": 359,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r0efc9fc713\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:historical",
+      "kind": "historical",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.9958694580000014,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r31a81717ad"
+          ]
+        },
+        "seen": [
+          "r31a81717ad",
+          "r0efc9fc713",
+          "r14efbb53d7",
+          "r5c9f91e2ab"
+        ],
+        "opened": [
+          "r31a81717ad",
+          "r0efc9fc713",
+          "r14efbb53d7",
+          "r5c9f91e2ab"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7728820419999991,
+            "prompt_tokens": 346,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r31a81717ad\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:role",
+      "kind": "role",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.962149084,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r8bd9d2b5e6"
+          ]
+        },
+        "seen": [
+          "r8bd9d2b5e6",
+          "r2ce2b47c99",
+          "r103587ba4a",
+          "r8cc4afe2c7"
+        ],
+        "opened": [
+          "r8bd9d2b5e6",
+          "r2ce2b47c99",
+          "r103587ba4a",
+          "r8cc4afe2c7"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7367553750000013,
+            "prompt_tokens": 315,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r8bd9d2b5e6\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:finding",
+      "kind": "finding",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.0058185000000002,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r53f88e9d5b"
+          ]
+        },
+        "seen": [
+          "r53f88e9d5b",
+          "rb52552e0d9",
+          "r72c9f61c80",
+          "r714c359b1c"
+        ],
+        "opened": [
+          "r53f88e9d5b",
+          "rb52552e0d9",
+          "r72c9f61c80",
+          "r714c359b1c"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7810619580000022,
+            "prompt_tokens": 338,
+            "output_tokens": 32,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r53f88e9d5b\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:analogy",
+      "kind": "analogy",
+      "strategy": "fixed_content",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.9832384999999988,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r3c361ffc5f"
+          ]
+        },
+        "seen": [
+          "rd7c96cfa7d",
+          "r3c361ffc5f",
+          "r9f8a74e377",
+          "rb52552e0d9"
+        ],
+        "opened": [
+          "rd7c96cfa7d",
+          "r3c361ffc5f",
+          "r9f8a74e377",
+          "rb52552e0d9"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7626085000000025,
+            "prompt_tokens": 353,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r3c361ffc5f\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:missing",
+      "kind": "missing",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.7431738750000001,
+      "run": {
+        "answer": {
+          "decision": "insufficient",
+          "selected_ids": []
+        },
+        "seen": [
+          "r2ce2b47c99",
+          "r8bd9d2b5e6",
+          "rda6cff948b",
+          "r8cc4afe2c7"
+        ],
+        "opened": [
+          "r2ce2b47c99",
+          "r8bd9d2b5e6",
+          "rda6cff948b",
+          "r8cc4afe2c7"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.5292246669999976,
+            "prompt_tokens": 313,
+            "output_tokens": 17,
+            "raw": "{\n  \"decision\": \"insufficient\",\n  \"selected_ids\": []\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:current",
+      "kind": "current",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.6645501659999979,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r2d53b7bd37"
+          ]
+        },
+        "seen": [
+          "r2d53b7bd37",
+          "rd689909f16",
+          "r859b782ec3",
+          "r53d587b1ef",
+          "ree5b05aaf3",
+          "r3ad7f213bf"
+        ],
+        "opened": [
+          "r2d53b7bd37",
+          "rd689909f16",
+          "r859b782ec3",
+          "r53d587b1ef",
+          "ree5b05aaf3",
+          "r3ad7f213bf"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 6,
+        "trace": [
+          {
+            "seconds": 0.6338293339999979,
+            "prompt_tokens": 453,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r2d53b7bd37\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:historical",
+      "kind": "historical",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.8504103329999992,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rd689909f16"
+          ]
+        },
+        "seen": [
+          "rd689909f16",
+          "r2d53b7bd37",
+          "r38ad64b830",
+          "r06c2f2da84",
+          "ree5b05aaf3"
+        ],
+        "opened": [
+          "rd689909f16",
+          "r2d53b7bd37",
+          "r38ad64b830",
+          "r06c2f2da84",
+          "ree5b05aaf3"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 5,
+        "trace": [
+          {
+            "seconds": 0.8187766670000016,
+            "prompt_tokens": 394,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rd689909f16\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:role",
+      "kind": "role",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.8507150420000009,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rb650b8748d"
+          ]
+        },
+        "seen": [
+          "rb650b8748d",
+          "r95b2cdf9c0",
+          "rc91d4557ca",
+          "r4826b69bfb",
+          "rc3e334978a",
+          "r914d0efb58"
+        ],
+        "opened": [
+          "rb650b8748d",
+          "r95b2cdf9c0",
+          "rc91d4557ca",
+          "r4826b69bfb",
+          "rc3e334978a",
+          "r914d0efb58"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 6,
+        "trace": [
+          {
+            "seconds": 0.8189412500000017,
+            "prompt_tokens": 399,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rb650b8748d\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:finding",
+      "kind": "finding",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.7985371249999993,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r6ae8fcf185"
+          ]
+        },
+        "seen": [
+          "r6ae8fcf185",
+          "r47da512665",
+          "re5b799a909",
+          "radba37b684",
+          "ra55540505c"
+        ],
+        "opened": [
+          "r6ae8fcf185",
+          "r47da512665",
+          "re5b799a909",
+          "radba37b684",
+          "ra55540505c"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 5,
+        "trace": [
+          {
+            "seconds": 0.7666812079999978,
+            "prompt_tokens": 373,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r6ae8fcf185\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:analogy",
+      "kind": "analogy",
+      "strategy": "fixed_two_views",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 1.0322889579999988,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r52989a9699"
+          ]
+        },
+        "seen": [
+          "r52989a9699",
+          "r200296308b",
+          "r66273b28ec",
+          "r57e09328d7",
+          "r47da512665",
+          "r097949c5b6",
+          "rb5f3dc76b8",
+          "rc7f667139b"
+        ],
+        "opened": [
+          "r52989a9699",
+          "r200296308b",
+          "r66273b28ec",
+          "r57e09328d7",
+          "r47da512665",
+          "r097949c5b6",
+          "rb5f3dc76b8",
+          "rc7f667139b"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 8,
+        "trace": [
+          {
+            "seconds": 1.0002646660000032,
+            "prompt_tokens": 549,
+            "output_tokens": 32,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r52989a9699\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:missing",
+      "kind": "missing",
+      "strategy": "fixed_two_views",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.8642425419999995,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rb650b8748d"
+          ]
+        },
+        "seen": [
+          "rb650b8748d",
+          "r95b2cdf9c0",
+          "re6bf3225ed",
+          "r914d0efb58",
+          "rc91d4557ca",
+          "r5e084d50bf"
+        ],
+        "opened": [
+          "rb650b8748d",
+          "r95b2cdf9c0",
+          "re6bf3225ed",
+          "r914d0efb58",
+          "rc91d4557ca",
+          "r5e084d50bf"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 6,
+        "trace": [
+          {
+            "seconds": 0.8328040409999993,
+            "prompt_tokens": 397,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rb650b8748d\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:current",
+      "kind": "current",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.6418965829999976,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r0efc9fc713"
+          ]
+        },
+        "seen": [
+          "r0efc9fc713",
+          "r31a81717ad",
+          "r20d98a40ae",
+          "rf92a55c9e2",
+          "rdd75f22de5",
+          "r5c9f91e2ab"
+        ],
+        "opened": [
+          "r0efc9fc713",
+          "r31a81717ad",
+          "r20d98a40ae",
+          "rf92a55c9e2",
+          "rdd75f22de5",
+          "r5c9f91e2ab"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 6,
+        "trace": [
+          {
+            "seconds": 0.6109001250000006,
+            "prompt_tokens": 454,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r0efc9fc713\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:historical",
+      "kind": "historical",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.8551325419999998,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r31a81717ad"
+          ]
+        },
+        "seen": [
+          "r31a81717ad",
+          "r0efc9fc713",
+          "r14efbb53d7",
+          "r5c9f91e2ab",
+          "rdd75f22de5"
+        ],
+        "opened": [
+          "r31a81717ad",
+          "r0efc9fc713",
+          "r14efbb53d7",
+          "r5c9f91e2ab",
+          "rdd75f22de5"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 5,
+        "trace": [
+          {
+            "seconds": 0.8356920000000017,
+            "prompt_tokens": 393,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r31a81717ad\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:role",
+      "kind": "role",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.803401791999999,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r8bd9d2b5e6"
+          ]
+        },
+        "seen": [
+          "r8bd9d2b5e6",
+          "r2ce2b47c99",
+          "r103587ba4a",
+          "r8cc4afe2c7",
+          "r8dc2550999"
+        ],
+        "opened": [
+          "r8bd9d2b5e6",
+          "r2ce2b47c99",
+          "r103587ba4a",
+          "r8cc4afe2c7",
+          "r8dc2550999"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 5,
+        "trace": [
+          {
+            "seconds": 0.7725110830000013,
+            "prompt_tokens": 357,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r8bd9d2b5e6\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:finding",
+      "kind": "finding",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.8173827920000001,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r53f88e9d5b"
+          ]
+        },
+        "seen": [
+          "r53f88e9d5b",
+          "rb52552e0d9",
+          "r72c9f61c80",
+          "r714c359b1c",
+          "rc6fd777ab8"
+        ],
+        "opened": [
+          "r53f88e9d5b",
+          "rb52552e0d9",
+          "r72c9f61c80",
+          "r714c359b1c",
+          "rc6fd777ab8"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 5,
+        "trace": [
+          {
+            "seconds": 0.7857777499999976,
+            "prompt_tokens": 381,
+            "output_tokens": 32,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r53f88e9d5b\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:analogy",
+      "kind": "analogy",
+      "strategy": "fixed_two_views",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.9653815839999993,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r3c361ffc5f"
+          ]
+        },
+        "seen": [
+          "rd7c96cfa7d",
+          "r3c361ffc5f",
+          "r9f8a74e377",
+          "rb52552e0d9",
+          "r323b36b440",
+          "r0b6d08bdba",
+          "r146cac52d2"
+        ],
+        "opened": [
+          "rd7c96cfa7d",
+          "r3c361ffc5f",
+          "r9f8a74e377",
+          "rb52552e0d9",
+          "r323b36b440",
+          "r0b6d08bdba",
+          "r146cac52d2"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 7,
+        "trace": [
+          {
+            "seconds": 0.9340335419999981,
+            "prompt_tokens": 508,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r3c361ffc5f\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:missing",
+      "kind": "missing",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.6767260420000056,
+      "run": {
+        "answer": {
+          "decision": "insufficient",
+          "selected_ids": []
+        },
+        "seen": [
+          "r2ce2b47c99",
+          "r8bd9d2b5e6",
+          "rda6cff948b",
+          "r8cc4afe2c7",
+          "r103587ba4a",
+          "r8dc2550999"
+        ],
+        "opened": [
+          "r2ce2b47c99",
+          "r8bd9d2b5e6",
+          "rda6cff948b",
+          "r8cc4afe2c7",
+          "r103587ba4a",
+          "r8dc2550999"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 6,
+        "trace": [
+          {
+            "seconds": 0.6454703329999987,
+            "prompt_tokens": 397,
+            "output_tokens": 17,
+            "raw": "{\n  \"decision\": \"insufficient\",\n  \"selected_ids\": []\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:current",
+      "kind": "current",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 1.1189688750000002,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "How many reviewers does an ordinary Aster-131 release require now, after June 1?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 1.1188934580000023,
+            "prompt_tokens": 216,
+            "output_tokens": 50,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"How many reviewers does an ordinary Aster-131 release require now, after June 1?\",\"record_id\": \"\",\"selected_ids\": []}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:historical",
+      "kind": "historical",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.8278997919999966,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "What was the ordinary release review requirement for Aster-131 in February?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 0.8278125419999967,
+            "prompt_tokens": 212,
+            "output_tokens": 46,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"What was the ordinary release review requirement for Aster-131 in February?\", \"record_id\": \"\", \"selected_ids\": []}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:role",
+      "kind": "role",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.7682931249999996,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "Who approved Avery's deployment of Aster-131 North?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 0.7682232920000018,
+            "prompt_tokens": 209,
+            "output_tokens": 42,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"Who approved Avery's deployment of Aster-131 North?\",\"record_id\": \"\",\"selected_ids\":[]}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:finding",
+      "kind": "finding",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.844762750000001,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "What did the completed investigation establish as the cause of the Aster-131 outage?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 0.844708500000003,
+            "prompt_tokens": 214,
+            "output_tokens": 47,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"What did the completed investigation establish as the cause of the Aster-131 outage?\",\"record_id\": \"\",\"selected_ids\":[]}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:analogy",
+      "kind": "analogy",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.9711510839999988,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "We are replacing a routing platform in a new project. Which lesson from Aster-131's recovery work should inform preparation?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 0.9710700420000009,
+            "prompt_tokens": 222,
+            "output_tokens": 56,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"We are replacing a routing platform in a new project. Which lesson from Aster-131's recovery work should inform preparation?\",\"record_id\": \"\", \"selected_ids\": []}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-30:missing",
+      "kind": "missing",
+      "strategy": "adaptive",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.8022639169999977,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "Who approved Avery's deployment of Aster-131 West?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 0.802187791999998,
+            "prompt_tokens": 209,
+            "output_tokens": 44,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"Who approved Avery's deployment of Aster-131 West?\",\"record_id\": \"\", \"selected_ids\": []}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:current",
+      "kind": "current",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.8818017919999974,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "How many reviewers does an ordinary Birch-132 release require now, after June 1?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 0.8817212920000017,
+            "prompt_tokens": 216,
+            "output_tokens": 50,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"How many reviewers does an ordinary Birch-132 release require now, after June 1?\",\"record_id\": \"\",\"selected_ids\": []}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:historical",
+      "kind": "historical",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.8255908329999997,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "What was the ordinary release review requirement for Birch-132 in February?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 0.8255099579999978,
+            "prompt_tokens": 212,
+            "output_tokens": 46,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"What was the ordinary release review requirement for Birch-132 in February?\", \"record_id\": \"\", \"selected_ids\": []}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:role",
+      "kind": "role",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.7655120420000046,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "Who approved Blair's deployment of Birch-132 North?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 0.7654300420000055,
+            "prompt_tokens": 209,
+            "output_tokens": 42,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"Who approved Blair's deployment of Birch-132 North?\",\"record_id\": \"\",\"selected_ids\":[]}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:finding",
+      "kind": "finding",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.8495529169999969,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "What did the completed investigation establish as the cause of the Birch-132 outage?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 0.8494757499999963,
+            "prompt_tokens": 214,
+            "output_tokens": 47,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"What did the completed investigation establish as the cause of the Birch-132 outage?\",\"record_id\": \"\",\"selected_ids\":[]}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:analogy",
+      "kind": "analogy",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.9738471249999989,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "We are replacing a routing platform in a new project. Which lesson from Birch-132's recovery work should inform preparation?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 0.9737953340000018,
+            "prompt_tokens": 222,
+            "output_tokens": 56,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"We are replacing a routing platform in a new project. Which lesson from Birch-132's recovery work should inform preparation?\",\"record_id\": \"\", \"selected_ids\": []}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-31:missing",
+      "kind": "missing",
+      "strategy": "adaptive",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.7761386660000014,
+      "run": {
+        "answer": {
+          "selected_ids": [],
+          "decision": "insufficient"
+        },
+        "seen": [],
+        "opened": [],
+        "tool_calls": 0,
+        "lm_calls": 1,
+        "source_reads": 0,
+        "trace": [
+          {
+            "action": {
+              "decision": "insufficient",
+              "operation": "finish",
+              "query": "Who approved Blair's deployment of Birch-132 West?",
+              "record_id": "",
+              "selected_ids": []
+            },
+            "seconds": 0.7760677079999994,
+            "prompt_tokens": 209,
+            "output_tokens": 42,
+            "raw": "{\"decision\": \"insufficient\", \"operation\": \"finish\", \"query\": \"Who approved Blair's deployment of Birch-132 West?\",\"record_id\": \"\",\"selected_ids\":[]}"
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "fixed_content": {
+      "strict_passes": 10,
+      "supported_passes": 10
+    },
+    "fixed_two_views": {
+      "strict_passes": 9,
+      "supported_passes": 9
+    },
+    "adaptive": {
+      "strict_passes": 2,
+      "supported_passes": 2
+    }
+  }
+}

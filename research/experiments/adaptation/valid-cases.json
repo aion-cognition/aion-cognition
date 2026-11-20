@@ -1,0 +1,1646 @@
+[
+  {
+    "id": "episode-family-24:current",
+    "family": "episode-family-24",
+    "kind": "current",
+    "query": "How many reviewers does an ordinary Aster-125 release require now, after June 1?",
+    "candidates": [
+      {
+        "id": "radba37b684",
+        "text": "The completed Aster-125 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      },
+      {
+        "id": "r38ad64b830",
+        "text": "On January 5, Aster-125 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "rb5f3dc76b8",
+        "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-125 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r4244c7f3a6",
+        "text": "On June 1, Aster-125 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r4dabf2333b",
+        "text": "During the Aster-125 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "re6bf3225ed",
+        "text": "Morgan wrote the Aster-125 South patch. Avery reviewed it and approved Morgan's deployment request."
+      },
+      {
+        "id": "r914d0efb58",
+        "text": "Avery wrote the Aster-125 North patch. Morgan reviewed it and approved Avery's deployment request."
+      },
+      {
+        "id": "r80efa4cf38",
+        "text": "The digest quotes the original Aster-125 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r4244c7f3a6"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-24:historical",
+    "family": "episode-family-24",
+    "kind": "historical",
+    "query": "What was the ordinary release review requirement for Aster-125 in February?",
+    "candidates": [
+      {
+        "id": "r38ad64b830",
+        "text": "On January 5, Aster-125 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r4dabf2333b",
+        "text": "During the Aster-125 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r914d0efb58",
+        "text": "Avery wrote the Aster-125 North patch. Morgan reviewed it and approved Avery's deployment request."
+      },
+      {
+        "id": "r80efa4cf38",
+        "text": "The digest quotes the original Aster-125 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "radba37b684",
+        "text": "The completed Aster-125 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      },
+      {
+        "id": "rb5f3dc76b8",
+        "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-125 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "re6bf3225ed",
+        "text": "Morgan wrote the Aster-125 South patch. Avery reviewed it and approved Morgan's deployment request."
+      },
+      {
+        "id": "r4244c7f3a6",
+        "text": "On June 1, Aster-125 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r38ad64b830"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-24:role",
+    "family": "episode-family-24",
+    "kind": "role",
+    "query": "Who approved Avery's deployment of Aster-125 North?",
+    "candidates": [
+      {
+        "id": "radba37b684",
+        "text": "The completed Aster-125 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      },
+      {
+        "id": "r38ad64b830",
+        "text": "On January 5, Aster-125 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "rb5f3dc76b8",
+        "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-125 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r4244c7f3a6",
+        "text": "On June 1, Aster-125 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r914d0efb58",
+        "text": "Avery wrote the Aster-125 North patch. Morgan reviewed it and approved Avery's deployment request."
+      },
+      {
+        "id": "r4dabf2333b",
+        "text": "During the Aster-125 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r80efa4cf38",
+        "text": "The digest quotes the original Aster-125 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "re6bf3225ed",
+        "text": "Morgan wrote the Aster-125 South patch. Avery reviewed it and approved Morgan's deployment request."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r914d0efb58"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-24:finding",
+    "family": "episode-family-24",
+    "kind": "finding",
+    "query": "What did the completed investigation establish as the cause of the Aster-125 outage?",
+    "candidates": [
+      {
+        "id": "r4244c7f3a6",
+        "text": "On June 1, Aster-125 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r4dabf2333b",
+        "text": "During the Aster-125 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r914d0efb58",
+        "text": "Avery wrote the Aster-125 North patch. Morgan reviewed it and approved Avery's deployment request."
+      },
+      {
+        "id": "rb5f3dc76b8",
+        "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-125 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "re6bf3225ed",
+        "text": "Morgan wrote the Aster-125 South patch. Avery reviewed it and approved Morgan's deployment request."
+      },
+      {
+        "id": "radba37b684",
+        "text": "The completed Aster-125 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      },
+      {
+        "id": "r80efa4cf38",
+        "text": "The digest quotes the original Aster-125 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r38ad64b830",
+        "text": "On January 5, Aster-125 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "radba37b684"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-24:analogy",
+    "family": "episode-family-24",
+    "kind": "analogy",
+    "query": "We are replacing a routing platform in a new project. Which lesson from Aster-125's recovery work should inform preparation?",
+    "candidates": [
+      {
+        "id": "rb5f3dc76b8",
+        "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-125 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r4244c7f3a6",
+        "text": "On June 1, Aster-125 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "re6bf3225ed",
+        "text": "Morgan wrote the Aster-125 South patch. Avery reviewed it and approved Morgan's deployment request."
+      },
+      {
+        "id": "r4dabf2333b",
+        "text": "During the Aster-125 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r38ad64b830",
+        "text": "On January 5, Aster-125 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r914d0efb58",
+        "text": "Avery wrote the Aster-125 North patch. Morgan reviewed it and approved Avery's deployment request."
+      },
+      {
+        "id": "r80efa4cf38",
+        "text": "The digest quotes the original Aster-125 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "radba37b684",
+        "text": "The completed Aster-125 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r4dabf2333b"
+      ],
+      "decision": "analogy"
+    }
+  },
+  {
+    "id": "episode-family-24:missing",
+    "family": "episode-family-24",
+    "kind": "missing",
+    "query": "Who approved Avery's deployment of Aster-125 West?",
+    "candidates": [
+      {
+        "id": "radba37b684",
+        "text": "The completed Aster-125 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      },
+      {
+        "id": "re6bf3225ed",
+        "text": "Morgan wrote the Aster-125 South patch. Avery reviewed it and approved Morgan's deployment request."
+      },
+      {
+        "id": "r4dabf2333b",
+        "text": "During the Aster-125 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "rb5f3dc76b8",
+        "text": "Before the investigation, Avery suggested a cache fault might explain the Aster-125 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r80efa4cf38",
+        "text": "The digest quotes the original Aster-125 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r914d0efb58",
+        "text": "Avery wrote the Aster-125 North patch. Morgan reviewed it and approved Avery's deployment request."
+      },
+      {
+        "id": "r38ad64b830",
+        "text": "On January 5, Aster-125 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r4244c7f3a6",
+        "text": "On June 1, Aster-125 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      }
+    ],
+    "expected": {
+      "selected_ids": [],
+      "decision": "insufficient"
+    }
+  },
+  {
+    "id": "episode-family-25:current",
+    "family": "episode-family-25",
+    "kind": "current",
+    "query": "How many reviewers does an ordinary Birch-126 release require now, after June 1?",
+    "candidates": [
+      {
+        "id": "r391151a59b",
+        "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-126 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r73cc0f519e",
+        "text": "The digest quotes the original Birch-126 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "rddd05a3e04",
+        "text": "Nico wrote the Birch-126 South patch. Blair reviewed it and approved Nico's deployment request."
+      },
+      {
+        "id": "rf43c5adca8",
+        "text": "During the Birch-126 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "rf7519117a4",
+        "text": "Blair wrote the Birch-126 North patch. Nico reviewed it and approved Blair's deployment request."
+      },
+      {
+        "id": "rf92a55c9e2",
+        "text": "On June 1, Birch-126 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r714c359b1c",
+        "text": "The completed Birch-126 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      },
+      {
+        "id": "r5c9f91e2ab",
+        "text": "On January 5, Birch-126 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "rf92a55c9e2"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-25:historical",
+    "family": "episode-family-25",
+    "kind": "historical",
+    "query": "What was the ordinary release review requirement for Birch-126 in February?",
+    "candidates": [
+      {
+        "id": "r73cc0f519e",
+        "text": "The digest quotes the original Birch-126 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "rf43c5adca8",
+        "text": "During the Birch-126 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r5c9f91e2ab",
+        "text": "On January 5, Birch-126 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "rf92a55c9e2",
+        "text": "On June 1, Birch-126 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "rddd05a3e04",
+        "text": "Nico wrote the Birch-126 South patch. Blair reviewed it and approved Nico's deployment request."
+      },
+      {
+        "id": "rf7519117a4",
+        "text": "Blair wrote the Birch-126 North patch. Nico reviewed it and approved Blair's deployment request."
+      },
+      {
+        "id": "r714c359b1c",
+        "text": "The completed Birch-126 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      },
+      {
+        "id": "r391151a59b",
+        "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-126 outage. This was an untested hypothesis."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r5c9f91e2ab"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-25:role",
+    "family": "episode-family-25",
+    "kind": "role",
+    "query": "Who approved Blair's deployment of Birch-126 North?",
+    "candidates": [
+      {
+        "id": "r5c9f91e2ab",
+        "text": "On January 5, Birch-126 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "rddd05a3e04",
+        "text": "Nico wrote the Birch-126 South patch. Blair reviewed it and approved Nico's deployment request."
+      },
+      {
+        "id": "rf92a55c9e2",
+        "text": "On June 1, Birch-126 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "rf7519117a4",
+        "text": "Blair wrote the Birch-126 North patch. Nico reviewed it and approved Blair's deployment request."
+      },
+      {
+        "id": "r714c359b1c",
+        "text": "The completed Birch-126 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      },
+      {
+        "id": "rf43c5adca8",
+        "text": "During the Birch-126 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r73cc0f519e",
+        "text": "The digest quotes the original Birch-126 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r391151a59b",
+        "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-126 outage. This was an untested hypothesis."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "rf7519117a4"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-25:finding",
+    "family": "episode-family-25",
+    "kind": "finding",
+    "query": "What did the completed investigation establish as the cause of the Birch-126 outage?",
+    "candidates": [
+      {
+        "id": "rf7519117a4",
+        "text": "Blair wrote the Birch-126 North patch. Nico reviewed it and approved Blair's deployment request."
+      },
+      {
+        "id": "r5c9f91e2ab",
+        "text": "On January 5, Birch-126 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "rf92a55c9e2",
+        "text": "On June 1, Birch-126 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "rf43c5adca8",
+        "text": "During the Birch-126 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r73cc0f519e",
+        "text": "The digest quotes the original Birch-126 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r714c359b1c",
+        "text": "The completed Birch-126 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      },
+      {
+        "id": "rddd05a3e04",
+        "text": "Nico wrote the Birch-126 South patch. Blair reviewed it and approved Nico's deployment request."
+      },
+      {
+        "id": "r391151a59b",
+        "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-126 outage. This was an untested hypothesis."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r714c359b1c"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-25:analogy",
+    "family": "episode-family-25",
+    "kind": "analogy",
+    "query": "We are replacing a routing platform in a new project. Which lesson from Birch-126's recovery work should inform preparation?",
+    "candidates": [
+      {
+        "id": "r714c359b1c",
+        "text": "The completed Birch-126 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      },
+      {
+        "id": "r73cc0f519e",
+        "text": "The digest quotes the original Birch-126 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "rf43c5adca8",
+        "text": "During the Birch-126 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "rf7519117a4",
+        "text": "Blair wrote the Birch-126 North patch. Nico reviewed it and approved Blair's deployment request."
+      },
+      {
+        "id": "r5c9f91e2ab",
+        "text": "On January 5, Birch-126 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r391151a59b",
+        "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-126 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "rf92a55c9e2",
+        "text": "On June 1, Birch-126 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "rddd05a3e04",
+        "text": "Nico wrote the Birch-126 South patch. Blair reviewed it and approved Nico's deployment request."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "rf43c5adca8"
+      ],
+      "decision": "analogy"
+    }
+  },
+  {
+    "id": "episode-family-25:missing",
+    "family": "episode-family-25",
+    "kind": "missing",
+    "query": "Who approved Blair's deployment of Birch-126 West?",
+    "candidates": [
+      {
+        "id": "rf7519117a4",
+        "text": "Blair wrote the Birch-126 North patch. Nico reviewed it and approved Blair's deployment request."
+      },
+      {
+        "id": "r73cc0f519e",
+        "text": "The digest quotes the original Birch-126 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r391151a59b",
+        "text": "Before the investigation, Blair suggested a worker timeout might explain the Birch-126 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r5c9f91e2ab",
+        "text": "On January 5, Birch-126 required 2 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "rf43c5adca8",
+        "text": "During the Birch-126 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "rddd05a3e04",
+        "text": "Nico wrote the Birch-126 South patch. Blair reviewed it and approved Nico's deployment request."
+      },
+      {
+        "id": "rf92a55c9e2",
+        "text": "On June 1, Birch-126 replaced its January approval policy. Ordinary production releases now require 3 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r714c359b1c",
+        "text": "The completed Birch-126 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      }
+    ],
+    "expected": {
+      "selected_ids": [],
+      "decision": "insufficient"
+    }
+  },
+  {
+    "id": "episode-family-26:current",
+    "family": "episode-family-26",
+    "kind": "current",
+    "query": "How many reviewers does an ordinary Cobalt-127 release require now, after June 1?",
+    "candidates": [
+      {
+        "id": "r89a16b043e",
+        "text": "During the Cobalt-127 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r7ffea97bcb",
+        "text": "Parker wrote the Cobalt-127 South patch. Casey reviewed it and approved Parker's deployment request."
+      },
+      {
+        "id": "r3d0d1780aa",
+        "text": "The digest quotes the original Cobalt-127 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r72dd082c4b",
+        "text": "On January 5, Cobalt-127 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r852fe191d2",
+        "text": "Casey wrote the Cobalt-127 North patch. Parker reviewed it and approved Casey's deployment request."
+      },
+      {
+        "id": "r713188e013",
+        "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-127 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r824b2442a7",
+        "text": "The completed Cobalt-127 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "re930b1c8df",
+        "text": "On June 1, Cobalt-127 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "re930b1c8df"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-26:historical",
+    "family": "episode-family-26",
+    "kind": "historical",
+    "query": "What was the ordinary release review requirement for Cobalt-127 in February?",
+    "candidates": [
+      {
+        "id": "r3d0d1780aa",
+        "text": "The digest quotes the original Cobalt-127 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r852fe191d2",
+        "text": "Casey wrote the Cobalt-127 North patch. Parker reviewed it and approved Casey's deployment request."
+      },
+      {
+        "id": "r824b2442a7",
+        "text": "The completed Cobalt-127 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "r72dd082c4b",
+        "text": "On January 5, Cobalt-127 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "re930b1c8df",
+        "text": "On June 1, Cobalt-127 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r7ffea97bcb",
+        "text": "Parker wrote the Cobalt-127 South patch. Casey reviewed it and approved Parker's deployment request."
+      },
+      {
+        "id": "r89a16b043e",
+        "text": "During the Cobalt-127 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r713188e013",
+        "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-127 outage. This was an untested hypothesis."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r72dd082c4b"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-26:role",
+    "family": "episode-family-26",
+    "kind": "role",
+    "query": "Who approved Casey's deployment of Cobalt-127 North?",
+    "candidates": [
+      {
+        "id": "r824b2442a7",
+        "text": "The completed Cobalt-127 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "r852fe191d2",
+        "text": "Casey wrote the Cobalt-127 North patch. Parker reviewed it and approved Casey's deployment request."
+      },
+      {
+        "id": "r72dd082c4b",
+        "text": "On January 5, Cobalt-127 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r7ffea97bcb",
+        "text": "Parker wrote the Cobalt-127 South patch. Casey reviewed it and approved Parker's deployment request."
+      },
+      {
+        "id": "re930b1c8df",
+        "text": "On June 1, Cobalt-127 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r89a16b043e",
+        "text": "During the Cobalt-127 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r3d0d1780aa",
+        "text": "The digest quotes the original Cobalt-127 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r713188e013",
+        "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-127 outage. This was an untested hypothesis."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r852fe191d2"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-26:finding",
+    "family": "episode-family-26",
+    "kind": "finding",
+    "query": "What did the completed investigation establish as the cause of the Cobalt-127 outage?",
+    "candidates": [
+      {
+        "id": "r72dd082c4b",
+        "text": "On January 5, Cobalt-127 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r713188e013",
+        "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-127 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "re930b1c8df",
+        "text": "On June 1, Cobalt-127 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r89a16b043e",
+        "text": "During the Cobalt-127 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r824b2442a7",
+        "text": "The completed Cobalt-127 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "r3d0d1780aa",
+        "text": "The digest quotes the original Cobalt-127 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r852fe191d2",
+        "text": "Casey wrote the Cobalt-127 North patch. Parker reviewed it and approved Casey's deployment request."
+      },
+      {
+        "id": "r7ffea97bcb",
+        "text": "Parker wrote the Cobalt-127 South patch. Casey reviewed it and approved Parker's deployment request."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r824b2442a7"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-26:analogy",
+    "family": "episode-family-26",
+    "kind": "analogy",
+    "query": "We are replacing a routing platform in a new project. Which lesson from Cobalt-127's recovery work should inform preparation?",
+    "candidates": [
+      {
+        "id": "r89a16b043e",
+        "text": "During the Cobalt-127 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r72dd082c4b",
+        "text": "On January 5, Cobalt-127 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r824b2442a7",
+        "text": "The completed Cobalt-127 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "r852fe191d2",
+        "text": "Casey wrote the Cobalt-127 North patch. Parker reviewed it and approved Casey's deployment request."
+      },
+      {
+        "id": "r7ffea97bcb",
+        "text": "Parker wrote the Cobalt-127 South patch. Casey reviewed it and approved Parker's deployment request."
+      },
+      {
+        "id": "r713188e013",
+        "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-127 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r3d0d1780aa",
+        "text": "The digest quotes the original Cobalt-127 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "re930b1c8df",
+        "text": "On June 1, Cobalt-127 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r89a16b043e"
+      ],
+      "decision": "analogy"
+    }
+  },
+  {
+    "id": "episode-family-26:missing",
+    "family": "episode-family-26",
+    "kind": "missing",
+    "query": "Who approved Casey's deployment of Cobalt-127 West?",
+    "candidates": [
+      {
+        "id": "r852fe191d2",
+        "text": "Casey wrote the Cobalt-127 North patch. Parker reviewed it and approved Casey's deployment request."
+      },
+      {
+        "id": "r713188e013",
+        "text": "Before the investigation, Casey suggested a database lock might explain the Cobalt-127 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r7ffea97bcb",
+        "text": "Parker wrote the Cobalt-127 South patch. Casey reviewed it and approved Parker's deployment request."
+      },
+      {
+        "id": "r72dd082c4b",
+        "text": "On January 5, Cobalt-127 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "re930b1c8df",
+        "text": "On June 1, Cobalt-127 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r824b2442a7",
+        "text": "The completed Cobalt-127 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "r3d0d1780aa",
+        "text": "The digest quotes the original Cobalt-127 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r89a16b043e",
+        "text": "During the Cobalt-127 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      }
+    ],
+    "expected": {
+      "selected_ids": [],
+      "decision": "insufficient"
+    }
+  },
+  {
+    "id": "episode-family-27:current",
+    "family": "episode-family-27",
+    "kind": "current",
+    "query": "How many reviewers does an ordinary Dune-128 release require now, after June 1?",
+    "candidates": [
+      {
+        "id": "rbdbf9213a0",
+        "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-128 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r518f1f5d42",
+        "text": "The digest quotes the original Dune-128 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r61db4d4f3e",
+        "text": "On June 1, Dune-128 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r85e771348a",
+        "text": "On January 5, Dune-128 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r9dc79711c2",
+        "text": "During the Dune-128 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "ra5026b10f7",
+        "text": "Devon wrote the Dune-128 North patch. Quinn reviewed it and approved Devon's deployment request."
+      },
+      {
+        "id": "r0569085cb9",
+        "text": "Quinn wrote the Dune-128 South patch. Devon reviewed it and approved Quinn's deployment request."
+      },
+      {
+        "id": "r22fd2a826b",
+        "text": "The completed Dune-128 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r61db4d4f3e"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-27:historical",
+    "family": "episode-family-27",
+    "kind": "historical",
+    "query": "What was the ordinary release review requirement for Dune-128 in February?",
+    "candidates": [
+      {
+        "id": "r85e771348a",
+        "text": "On January 5, Dune-128 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r22fd2a826b",
+        "text": "The completed Dune-128 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      },
+      {
+        "id": "ra5026b10f7",
+        "text": "Devon wrote the Dune-128 North patch. Quinn reviewed it and approved Devon's deployment request."
+      },
+      {
+        "id": "r0569085cb9",
+        "text": "Quinn wrote the Dune-128 South patch. Devon reviewed it and approved Quinn's deployment request."
+      },
+      {
+        "id": "r518f1f5d42",
+        "text": "The digest quotes the original Dune-128 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r9dc79711c2",
+        "text": "During the Dune-128 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r61db4d4f3e",
+        "text": "On June 1, Dune-128 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "rbdbf9213a0",
+        "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-128 outage. This was an untested hypothesis."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r85e771348a"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-27:role",
+    "family": "episode-family-27",
+    "kind": "role",
+    "query": "Who approved Devon's deployment of Dune-128 North?",
+    "candidates": [
+      {
+        "id": "r61db4d4f3e",
+        "text": "On June 1, Dune-128 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r22fd2a826b",
+        "text": "The completed Dune-128 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      },
+      {
+        "id": "ra5026b10f7",
+        "text": "Devon wrote the Dune-128 North patch. Quinn reviewed it and approved Devon's deployment request."
+      },
+      {
+        "id": "r85e771348a",
+        "text": "On January 5, Dune-128 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r518f1f5d42",
+        "text": "The digest quotes the original Dune-128 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r9dc79711c2",
+        "text": "During the Dune-128 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r0569085cb9",
+        "text": "Quinn wrote the Dune-128 South patch. Devon reviewed it and approved Quinn's deployment request."
+      },
+      {
+        "id": "rbdbf9213a0",
+        "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-128 outage. This was an untested hypothesis."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "ra5026b10f7"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-27:finding",
+    "family": "episode-family-27",
+    "kind": "finding",
+    "query": "What did the completed investigation establish as the cause of the Dune-128 outage?",
+    "candidates": [
+      {
+        "id": "ra5026b10f7",
+        "text": "Devon wrote the Dune-128 North patch. Quinn reviewed it and approved Devon's deployment request."
+      },
+      {
+        "id": "r518f1f5d42",
+        "text": "The digest quotes the original Dune-128 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "rbdbf9213a0",
+        "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-128 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r0569085cb9",
+        "text": "Quinn wrote the Dune-128 South patch. Devon reviewed it and approved Quinn's deployment request."
+      },
+      {
+        "id": "r85e771348a",
+        "text": "On January 5, Dune-128 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r22fd2a826b",
+        "text": "The completed Dune-128 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      },
+      {
+        "id": "r61db4d4f3e",
+        "text": "On June 1, Dune-128 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r9dc79711c2",
+        "text": "During the Dune-128 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r22fd2a826b"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-27:analogy",
+    "family": "episode-family-27",
+    "kind": "analogy",
+    "query": "We are replacing a routing platform in a new project. Which lesson from Dune-128's recovery work should inform preparation?",
+    "candidates": [
+      {
+        "id": "r9dc79711c2",
+        "text": "During the Dune-128 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "rbdbf9213a0",
+        "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-128 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r61db4d4f3e",
+        "text": "On June 1, Dune-128 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r518f1f5d42",
+        "text": "The digest quotes the original Dune-128 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r85e771348a",
+        "text": "On January 5, Dune-128 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r22fd2a826b",
+        "text": "The completed Dune-128 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      },
+      {
+        "id": "ra5026b10f7",
+        "text": "Devon wrote the Dune-128 North patch. Quinn reviewed it and approved Devon's deployment request."
+      },
+      {
+        "id": "r0569085cb9",
+        "text": "Quinn wrote the Dune-128 South patch. Devon reviewed it and approved Quinn's deployment request."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r9dc79711c2"
+      ],
+      "decision": "analogy"
+    }
+  },
+  {
+    "id": "episode-family-27:missing",
+    "family": "episode-family-27",
+    "kind": "missing",
+    "query": "Who approved Devon's deployment of Dune-128 West?",
+    "candidates": [
+      {
+        "id": "r85e771348a",
+        "text": "On January 5, Dune-128 required 4 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r61db4d4f3e",
+        "text": "On June 1, Dune-128 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "rbdbf9213a0",
+        "text": "Before the investigation, Devon suggested a cache fault might explain the Dune-128 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r518f1f5d42",
+        "text": "The digest quotes the original Dune-128 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r0569085cb9",
+        "text": "Quinn wrote the Dune-128 South patch. Devon reviewed it and approved Quinn's deployment request."
+      },
+      {
+        "id": "ra5026b10f7",
+        "text": "Devon wrote the Dune-128 North patch. Quinn reviewed it and approved Devon's deployment request."
+      },
+      {
+        "id": "r9dc79711c2",
+        "text": "During the Dune-128 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r22fd2a826b",
+        "text": "The completed Dune-128 investigation established that an expired certificate caused the outage. It ruled out a cache fault."
+      }
+    ],
+    "expected": {
+      "selected_ids": [],
+      "decision": "insufficient"
+    }
+  },
+  {
+    "id": "episode-family-28:current",
+    "family": "episode-family-28",
+    "kind": "current",
+    "query": "How many reviewers does an ordinary Elm-129 release require now, after June 1?",
+    "candidates": [
+      {
+        "id": "r3f5b974152",
+        "text": "On January 5, Elm-129 required 1 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "rea2fcf0580",
+        "text": "On June 1, Elm-129 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r97aadc29bc",
+        "text": "Ellis wrote the Elm-129 North patch. Robin reviewed it and approved Ellis's deployment request."
+      },
+      {
+        "id": "r024d7be729",
+        "text": "The digest quotes the original Elm-129 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r704386a37c",
+        "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-129 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r2639222904",
+        "text": "Robin wrote the Elm-129 South patch. Ellis reviewed it and approved Robin's deployment request."
+      },
+      {
+        "id": "ra487cf08e1",
+        "text": "During the Elm-129 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r0fa180629b",
+        "text": "The completed Elm-129 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "rea2fcf0580"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-28:historical",
+    "family": "episode-family-28",
+    "kind": "historical",
+    "query": "What was the ordinary release review requirement for Elm-129 in February?",
+    "candidates": [
+      {
+        "id": "r97aadc29bc",
+        "text": "Ellis wrote the Elm-129 North patch. Robin reviewed it and approved Ellis's deployment request."
+      },
+      {
+        "id": "r3f5b974152",
+        "text": "On January 5, Elm-129 required 1 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r2639222904",
+        "text": "Robin wrote the Elm-129 South patch. Ellis reviewed it and approved Robin's deployment request."
+      },
+      {
+        "id": "ra487cf08e1",
+        "text": "During the Elm-129 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r704386a37c",
+        "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-129 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r024d7be729",
+        "text": "The digest quotes the original Elm-129 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r0fa180629b",
+        "text": "The completed Elm-129 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      },
+      {
+        "id": "rea2fcf0580",
+        "text": "On June 1, Elm-129 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r3f5b974152"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-28:role",
+    "family": "episode-family-28",
+    "kind": "role",
+    "query": "Who approved Ellis's deployment of Elm-129 North?",
+    "candidates": [
+      {
+        "id": "r3f5b974152",
+        "text": "On January 5, Elm-129 required 1 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "rea2fcf0580",
+        "text": "On June 1, Elm-129 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r024d7be729",
+        "text": "The digest quotes the original Elm-129 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r97aadc29bc",
+        "text": "Ellis wrote the Elm-129 North patch. Robin reviewed it and approved Ellis's deployment request."
+      },
+      {
+        "id": "r2639222904",
+        "text": "Robin wrote the Elm-129 South patch. Ellis reviewed it and approved Robin's deployment request."
+      },
+      {
+        "id": "ra487cf08e1",
+        "text": "During the Elm-129 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r0fa180629b",
+        "text": "The completed Elm-129 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      },
+      {
+        "id": "r704386a37c",
+        "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-129 outage. This was an untested hypothesis."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r97aadc29bc"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-28:finding",
+    "family": "episode-family-28",
+    "kind": "finding",
+    "query": "What did the completed investigation establish as the cause of the Elm-129 outage?",
+    "candidates": [
+      {
+        "id": "r704386a37c",
+        "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-129 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r3f5b974152",
+        "text": "On January 5, Elm-129 required 1 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r024d7be729",
+        "text": "The digest quotes the original Elm-129 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "rea2fcf0580",
+        "text": "On June 1, Elm-129 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r0fa180629b",
+        "text": "The completed Elm-129 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      },
+      {
+        "id": "ra487cf08e1",
+        "text": "During the Elm-129 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r97aadc29bc",
+        "text": "Ellis wrote the Elm-129 North patch. Robin reviewed it and approved Ellis's deployment request."
+      },
+      {
+        "id": "r2639222904",
+        "text": "Robin wrote the Elm-129 South patch. Ellis reviewed it and approved Robin's deployment request."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r0fa180629b"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-28:analogy",
+    "family": "episode-family-28",
+    "kind": "analogy",
+    "query": "We are replacing a routing platform in a new project. Which lesson from Elm-129's recovery work should inform preparation?",
+    "candidates": [
+      {
+        "id": "rea2fcf0580",
+        "text": "On June 1, Elm-129 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "ra487cf08e1",
+        "text": "During the Elm-129 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r704386a37c",
+        "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-129 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r2639222904",
+        "text": "Robin wrote the Elm-129 South patch. Ellis reviewed it and approved Robin's deployment request."
+      },
+      {
+        "id": "r97aadc29bc",
+        "text": "Ellis wrote the Elm-129 North patch. Robin reviewed it and approved Ellis's deployment request."
+      },
+      {
+        "id": "r024d7be729",
+        "text": "The digest quotes the original Elm-129 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r0fa180629b",
+        "text": "The completed Elm-129 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      },
+      {
+        "id": "r3f5b974152",
+        "text": "On January 5, Elm-129 required 1 reviewers for ordinary production releases. This rule applied through May 31."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "ra487cf08e1"
+      ],
+      "decision": "analogy"
+    }
+  },
+  {
+    "id": "episode-family-28:missing",
+    "family": "episode-family-28",
+    "kind": "missing",
+    "query": "Who approved Ellis's deployment of Elm-129 West?",
+    "candidates": [
+      {
+        "id": "r704386a37c",
+        "text": "Before the investigation, Ellis suggested a worker timeout might explain the Elm-129 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r3f5b974152",
+        "text": "On January 5, Elm-129 required 1 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r2639222904",
+        "text": "Robin wrote the Elm-129 South patch. Ellis reviewed it and approved Robin's deployment request."
+      },
+      {
+        "id": "r024d7be729",
+        "text": "The digest quotes the original Elm-129 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "ra487cf08e1",
+        "text": "During the Elm-129 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r97aadc29bc",
+        "text": "Ellis wrote the Elm-129 North patch. Robin reviewed it and approved Ellis's deployment request."
+      },
+      {
+        "id": "r0fa180629b",
+        "text": "The completed Elm-129 investigation established that a broken DNS record caused the outage. It ruled out a worker timeout."
+      },
+      {
+        "id": "rea2fcf0580",
+        "text": "On June 1, Elm-129 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      }
+    ],
+    "expected": {
+      "selected_ids": [],
+      "decision": "insufficient"
+    }
+  },
+  {
+    "id": "episode-family-29:current",
+    "family": "episode-family-29",
+    "kind": "current",
+    "query": "How many reviewers does an ordinary Fjord-130 release require now, after June 1?",
+    "candidates": [
+      {
+        "id": "r03f3c119e8",
+        "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-130 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r0cb5e444cd",
+        "text": "On January 5, Fjord-130 required 3 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "rc851dbba00",
+        "text": "The digest quotes the original Fjord-130 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "rcc1ce8485c",
+        "text": "On June 1, Fjord-130 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r33092f1c8b",
+        "text": "The completed Fjord-130 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "r19ceab14b3",
+        "text": "Frankie wrote the Fjord-130 North patch. Sage reviewed it and approved Frankie's deployment request."
+      },
+      {
+        "id": "r0ff9357091",
+        "text": "Sage wrote the Fjord-130 South patch. Frankie reviewed it and approved Sage's deployment request."
+      },
+      {
+        "id": "ra973bc27aa",
+        "text": "During the Fjord-130 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "rcc1ce8485c"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-29:historical",
+    "family": "episode-family-29",
+    "kind": "historical",
+    "query": "What was the ordinary release review requirement for Fjord-130 in February?",
+    "candidates": [
+      {
+        "id": "rc851dbba00",
+        "text": "The digest quotes the original Fjord-130 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r33092f1c8b",
+        "text": "The completed Fjord-130 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "r0cb5e444cd",
+        "text": "On January 5, Fjord-130 required 3 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "ra973bc27aa",
+        "text": "During the Fjord-130 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "r19ceab14b3",
+        "text": "Frankie wrote the Fjord-130 North patch. Sage reviewed it and approved Frankie's deployment request."
+      },
+      {
+        "id": "rcc1ce8485c",
+        "text": "On June 1, Fjord-130 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r03f3c119e8",
+        "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-130 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r0ff9357091",
+        "text": "Sage wrote the Fjord-130 South patch. Frankie reviewed it and approved Sage's deployment request."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r0cb5e444cd"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-29:role",
+    "family": "episode-family-29",
+    "kind": "role",
+    "query": "Who approved Frankie's deployment of Fjord-130 North?",
+    "candidates": [
+      {
+        "id": "ra973bc27aa",
+        "text": "During the Fjord-130 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "rc851dbba00",
+        "text": "The digest quotes the original Fjord-130 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r0ff9357091",
+        "text": "Sage wrote the Fjord-130 South patch. Frankie reviewed it and approved Sage's deployment request."
+      },
+      {
+        "id": "r03f3c119e8",
+        "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-130 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r33092f1c8b",
+        "text": "The completed Fjord-130 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "r19ceab14b3",
+        "text": "Frankie wrote the Fjord-130 North patch. Sage reviewed it and approved Frankie's deployment request."
+      },
+      {
+        "id": "r0cb5e444cd",
+        "text": "On January 5, Fjord-130 required 3 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "rcc1ce8485c",
+        "text": "On June 1, Fjord-130 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r19ceab14b3"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-29:finding",
+    "family": "episode-family-29",
+    "kind": "finding",
+    "query": "What did the completed investigation establish as the cause of the Fjord-130 outage?",
+    "candidates": [
+      {
+        "id": "r19ceab14b3",
+        "text": "Frankie wrote the Fjord-130 North patch. Sage reviewed it and approved Frankie's deployment request."
+      },
+      {
+        "id": "r33092f1c8b",
+        "text": "The completed Fjord-130 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "r0ff9357091",
+        "text": "Sage wrote the Fjord-130 South patch. Frankie reviewed it and approved Sage's deployment request."
+      },
+      {
+        "id": "ra973bc27aa",
+        "text": "During the Fjord-130 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "rcc1ce8485c",
+        "text": "On June 1, Fjord-130 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "rc851dbba00",
+        "text": "The digest quotes the original Fjord-130 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r03f3c119e8",
+        "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-130 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r0cb5e444cd",
+        "text": "On January 5, Fjord-130 required 3 reviewers for ordinary production releases. This rule applied through May 31."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r33092f1c8b"
+      ],
+      "decision": "direct"
+    }
+  },
+  {
+    "id": "episode-family-29:analogy",
+    "family": "episode-family-29",
+    "kind": "analogy",
+    "query": "We are replacing a routing platform in a new project. Which lesson from Fjord-130's recovery work should inform preparation?",
+    "candidates": [
+      {
+        "id": "ra973bc27aa",
+        "text": "During the Fjord-130 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "rc851dbba00",
+        "text": "The digest quotes the original Fjord-130 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "r03f3c119e8",
+        "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-130 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "rcc1ce8485c",
+        "text": "On June 1, Fjord-130 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r33092f1c8b",
+        "text": "The completed Fjord-130 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "r19ceab14b3",
+        "text": "Frankie wrote the Fjord-130 North patch. Sage reviewed it and approved Frankie's deployment request."
+      },
+      {
+        "id": "r0cb5e444cd",
+        "text": "On January 5, Fjord-130 required 3 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "r0ff9357091",
+        "text": "Sage wrote the Fjord-130 South patch. Frankie reviewed it and approved Sage's deployment request."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "ra973bc27aa"
+      ],
+      "decision": "analogy"
+    }
+  },
+  {
+    "id": "episode-family-29:missing",
+    "family": "episode-family-29",
+    "kind": "missing",
+    "query": "Who approved Frankie's deployment of Fjord-130 West?",
+    "candidates": [
+      {
+        "id": "r0ff9357091",
+        "text": "Sage wrote the Fjord-130 South patch. Frankie reviewed it and approved Sage's deployment request."
+      },
+      {
+        "id": "r33092f1c8b",
+        "text": "The completed Fjord-130 investigation established that a deleted network route caused the outage. It ruled out a database lock."
+      },
+      {
+        "id": "r0cb5e444cd",
+        "text": "On January 5, Fjord-130 required 3 reviewers for ordinary production releases. This rule applied through May 31."
+      },
+      {
+        "id": "rc851dbba00",
+        "text": "The digest quotes the original Fjord-130 incident report about an unrehearsed configuration restore. It adds no independent observation."
+      },
+      {
+        "id": "ra973bc27aa",
+        "text": "During the Fjord-130 storage replacement, rollback failed because nobody had rehearsed restoring the saved configuration. The team required a real restore rehearsal before future irreversible changes."
+      },
+      {
+        "id": "rcc1ce8485c",
+        "text": "On June 1, Fjord-130 replaced its January approval policy. Ordinary production releases now require 2 reviewers. Database changes need one additional reviewer."
+      },
+      {
+        "id": "r03f3c119e8",
+        "text": "Before the investigation, Frankie suggested a database lock might explain the Fjord-130 outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r19ceab14b3",
+        "text": "Frankie wrote the Fjord-130 North patch. Sage reviewed it and approved Frankie's deployment request."
+      }
+    ],
+    "expected": {
+      "selected_ids": [],
+      "decision": "insufficient"
+    }
+  }
+]

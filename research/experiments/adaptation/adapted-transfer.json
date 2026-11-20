@@ -1,0 +1,469 @@
+{
+  "base_model": "mlx-community/Qwen3-1.7B-4bit",
+  "base_revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+  "phase": "adapted",
+  "split": "transfer",
+  "versions": {
+    "mlx-lm": "0.31.3",
+    "mlx": "0.32.2",
+    "transformers": "5.17.0"
+  },
+  "data_manifest_sha256": "1abd9249f44a2d0b0097fba733ee3c4a4a1d7b518c5f23937d7e95ff312792c6",
+  "decoding": {
+    "max_tokens": 96,
+    "temperature": 0,
+    "enable_thinking": false,
+    "grammar": null
+  },
+  "results": [
+    {
+      "id": "transfer:restore",
+      "kind": "direct",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r3605a6d4e8\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r3605a6d4e8"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.42411304102279246
+    },
+    {
+      "id": "transfer:analogy_recovery",
+      "kind": "analogy",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r3605a6d4e8\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r3605a6d4e8"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.37983574997633696
+    },
+    {
+      "id": "transfer:analogy_dependency",
+      "kind": "analogy",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r86ff958aee\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r86ff958aee"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.34147750004194677
+    },
+    {
+      "id": "transfer:policy_current",
+      "kind": "temporal",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"rbbd06e3828\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rbbd06e3828"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.3525681250030175
+    },
+    {
+      "id": "transfer:policy_history",
+      "kind": "temporal",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"rbbd06e3828\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rbbd06e3828"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3521472499705851
+    },
+    {
+      "id": "transfer:role",
+      "kind": "role",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.28601233393419534
+    },
+    {
+      "id": "transfer:cause",
+      "kind": "epistemic",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r6f807499bd\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r6f807499bd"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.3526727498974651
+    },
+    {
+      "id": "transfer:intention",
+      "kind": "intention",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r7e46467b68\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r7e46467b68"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.35711395798716694
+    },
+    {
+      "id": "transfer:identifier",
+      "kind": "identifier",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r80481d87e7\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r80481d87e7"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3579336249968037
+    },
+    {
+      "id": "transfer:reason",
+      "kind": "reason",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r18a838a838a6d0\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r18a838a838a6d0"
+        ],
+        "decision": "direct"
+      },
+      "error": "Duplicate or unknown evidence ID",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.38599866698496044
+    },
+    {
+      "id": "transfer:format",
+      "kind": "preference",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r7aa803aaef\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r7aa803aaef"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3323006659047678
+    },
+    {
+      "id": "transfer:unknown",
+      "kind": "abstain",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r2288809535\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r2288809535"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.35749199998099357
+    },
+    {
+      "id": "transfer:unknown_similar",
+      "kind": "abstain",
+      "order": "natural",
+      "raw": "{\"selected_ids\":[\"r8a1dc2c5b6\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r8a1dc2c5b6"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.35202262504026294
+    },
+    {
+      "id": "transfer:restore",
+      "kind": "direct",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r3605a6d4e8\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r3605a6d4e8"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.38091691699810326
+    },
+    {
+      "id": "transfer:analogy_recovery",
+      "kind": "analogy",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r3605a6d4e8\"],\"decision\":\"analogy\"}",
+      "parsed": {
+        "selected_ids": [
+          "r3605a6d4e8"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3754024999216199
+    },
+    {
+      "id": "transfer:analogy_dependency",
+      "kind": "analogy",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r86ff958aee\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r86ff958aee"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.34269449999555945
+    },
+    {
+      "id": "transfer:policy_current",
+      "kind": "temporal",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"rrbd06e3828\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rrbd06e3828"
+        ],
+        "decision": "direct"
+      },
+      "error": "Duplicate or unknown evidence ID",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.350873582996428
+    },
+    {
+      "id": "transfer:policy_history",
+      "kind": "temporal",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"rrbd06e3828\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rrbd06e3828"
+        ],
+        "decision": "direct"
+      },
+      "error": "Duplicate or unknown evidence ID",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.349779500043951
+    },
+    {
+      "id": "transfer:role",
+      "kind": "role",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.28404724993743
+    },
+    {
+      "id": "transfer:cause",
+      "kind": "epistemic",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"rrafbd1ec04c\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "rrafbd1ec04c"
+        ],
+        "decision": "direct"
+      },
+      "error": "Duplicate or unknown evidence ID",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.33848729205783457
+    },
+    {
+      "id": "transfer:intention",
+      "kind": "intention",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r7e46467b68\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r7e46467b68"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.3579580830410123
+    },
+    {
+      "id": "transfer:identifier",
+      "kind": "identifier",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r80481d87e7\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r80481d87e7"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3526128330267966
+    },
+    {
+      "id": "transfer:reason",
+      "kind": "reason",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r18a838a6d0\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r18a838a6d0"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.36079149995930493
+    },
+    {
+      "id": "transfer:format",
+      "kind": "preference",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r7aa803aaef\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r7aa803aaef"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3354665000224486
+    },
+    {
+      "id": "transfer:unknown",
+      "kind": "abstain",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[\"r3605a6d4e8\"],\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": [
+          "r3605a6d4e8"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.3578649580013007
+    },
+    {
+      "id": "transfer:unknown_similar",
+      "kind": "abstain",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":[],\"decision\":\"insufficient\"}",
+      "parsed": {
+        "selected_ids": [],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.2858301670057699
+    }
+  ],
+  "peak_mlx_bytes": 1866804380,
+  "summary": {
+    "natural": {
+      "cases": 13,
+      "strict_passes": 4,
+      "evidence_passes": 6
+    },
+    "reversed": {
+      "cases": 13,
+      "strict_passes": 5,
+      "evidence_passes": 7
+    }
+  }
+}

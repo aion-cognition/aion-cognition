@@ -1,0 +1,20 @@
+{
+  "files": {
+    "adapters.safetensors": {
+      "bytes": 9973395,
+      "sha256": "24df301ea9da1fcf9ab2430eecc34ae11c7bc5c6002ff088e8e31c5f6fce862b"
+    },
+    "adapter_config.json": {
+      "bytes": 1214,
+      "sha256": "3548398d795656f4fc88265b84dcaa7faadb14727a0b005670603e68d5871c91"
+    }
+  },
+  "training_stdout": {
+    "reported_percent": 0.145,
+    "validation_loss_at_step_1": 2.863,
+    "validation_loss_at_step_40": 0.647,
+    "validation_loss_at_step_80": 0.059,
+    "reported_trainable_millions": 2.49
+  },
+  "tensor_parameter_count": 2490368
+}

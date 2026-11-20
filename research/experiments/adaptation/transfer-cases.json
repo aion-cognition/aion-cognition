@@ -1,0 +1,495 @@
+[
+  {
+    "id": "transfer:restore",
+    "kind": "direct",
+    "query": "What lesson did we learn about rollback preparation for Cedar?",
+    "candidates": [
+      {
+        "id": "r3605a6d4e8",
+        "text": "During the Cedar database migration, the rollback failed because the backup had never been restored in a rehearsal. The team decided every migration must include a tested restore."
+      },
+      {
+        "id": "rbf18c44d03",
+        "text": "A weekly summary repeated the original migration report: Cedar's backup had never been tested. The summary cited that same report."
+      },
+      {
+        "id": "rbff9b1cdbf",
+        "text": "The Cedar database migration moved the billing tables to a larger server. The team booked the maintenance window for Sunday."
+      },
+      {
+        "id": "ra429b1b901",
+        "text": "The Pine rollout passed its restore rehearsal but failed when the network route was deleted. A tested backup did not cover this failure."
+      },
+      {
+        "id": "r18a838a6d0",
+        "text": "Lena proposed replacing the scheduler with a managed queue. Omar rejected that proposal because ordered execution was mandatory. The old scheduler remained."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r3605a6d4e8"
+      ],
+      "decision": "direct"
+    },
+    "accepted_id_sets": [
+      [
+        "r3605a6d4e8"
+      ]
+    ]
+  },
+  {
+    "id": "transfer:analogy_recovery",
+    "kind": "analogy",
+    "query": "We are about to replace the identity provider. What prior lesson should shape our recovery plan?",
+    "candidates": [
+      {
+        "id": "ra429b1b901",
+        "text": "The Pine rollout passed its restore rehearsal but failed when the network route was deleted. A tested backup did not cover this failure."
+      },
+      {
+        "id": "rbf18c44d03",
+        "text": "A weekly summary repeated the original migration report: Cedar's backup had never been tested. The summary cited that same report."
+      },
+      {
+        "id": "r3605a6d4e8",
+        "text": "During the Cedar database migration, the rollback failed because the backup had never been restored in a rehearsal. The team decided every migration must include a tested restore."
+      },
+      {
+        "id": "r7e46467b68",
+        "text": "Mira completed the review of backup retention on August 2 and closed that task."
+      },
+      {
+        "id": "r6f807499bd",
+        "text": "Before the safety review, an engineer suggested that the cache might have caused the outage. This was an untested hypothesis."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r3605a6d4e8"
+      ],
+      "decision": "analogy"
+    },
+    "accepted_id_sets": [
+      [
+        "r3605a6d4e8"
+      ],
+      [
+        "ra429b1b901"
+      ],
+      [
+        "r3605a6d4e8",
+        "ra429b1b901"
+      ]
+    ]
+  },
+  {
+    "id": "transfer:analogy_dependency",
+    "kind": "analogy",
+    "query": "The mobile app is finished, but a regulator controls the approval date. What should we check before announcing launch?",
+    "candidates": [
+      {
+        "id": "r86ff958aee",
+        "text": "The Harbor launch slipped because an external certification office had not committed to a review date. Work inside the team finished on schedule."
+      },
+      {
+        "id": "rbbd06e3828",
+        "text": "On January 5 the Nimbus team required two reviewers for every production release."
+      },
+      {
+        "id": "rbfb8da1f60",
+        "text": "On March 10 Nimbus replaced its two-reviewer release rule. One reviewer is now enough, except database changes still need two."
+      },
+      {
+        "id": "r7aa803aaef",
+        "text": "Dana explicitly asked for release notes with one paragraph describing user-visible changes, followed by a short list of known limitations."
+      },
+      {
+        "id": "r8a1dc2c5b6",
+        "text": "Ben approved Alice's request to deploy the Beacon service. Alice wrote the patch; Ben was the reviewer."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r86ff958aee"
+      ],
+      "decision": "analogy"
+    },
+    "accepted_id_sets": [
+      [
+        "r86ff958aee"
+      ]
+    ]
+  },
+  {
+    "id": "transfer:policy_current",
+    "kind": "temporal",
+    "query": "How many reviewers does a normal Nimbus production release need now?",
+    "candidates": [
+      {
+        "id": "rbbd06e3828",
+        "text": "On January 5 the Nimbus team required two reviewers for every production release."
+      },
+      {
+        "id": "rbfb8da1f60",
+        "text": "On March 10 Nimbus replaced its two-reviewer release rule. One reviewer is now enough, except database changes still need two."
+      },
+      {
+        "id": "r7aa803aaef",
+        "text": "Dana explicitly asked for release notes with one paragraph describing user-visible changes, followed by a short list of known limitations."
+      },
+      {
+        "id": "r953adfe19c",
+        "text": "Mira asked to review certificate rotation before the annual renewal on November 15. The review remains open."
+      },
+      {
+        "id": "r86ff958aee",
+        "text": "The Harbor launch slipped because an external certification office had not committed to a review date. Work inside the team finished on schedule."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "rbfb8da1f60"
+      ],
+      "decision": "direct"
+    },
+    "accepted_id_sets": [
+      [
+        "rbfb8da1f60"
+      ]
+    ]
+  },
+  {
+    "id": "transfer:policy_history",
+    "kind": "temporal",
+    "query": "What was the Nimbus release approval rule in January?",
+    "candidates": [
+      {
+        "id": "rbbd06e3828",
+        "text": "On January 5 the Nimbus team required two reviewers for every production release."
+      },
+      {
+        "id": "rbfb8da1f60",
+        "text": "On March 10 Nimbus replaced its two-reviewer release rule. One reviewer is now enough, except database changes still need two."
+      },
+      {
+        "id": "r86ff958aee",
+        "text": "The Harbor launch slipped because an external certification office had not committed to a review date. Work inside the team finished on schedule."
+      },
+      {
+        "id": "r953adfe19c",
+        "text": "Mira asked to review certificate rotation before the annual renewal on November 15. The review remains open."
+      },
+      {
+        "id": "r7aa803aaef",
+        "text": "Dana explicitly asked for release notes with one paragraph describing user-visible changes, followed by a short list of known limitations."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "rbbd06e3828"
+      ],
+      "decision": "direct"
+    },
+    "accepted_id_sets": [
+      [
+        "rbbd06e3828"
+      ]
+    ]
+  },
+  {
+    "id": "transfer:role",
+    "kind": "role",
+    "query": "Who approved Ben's Atlas deployment?",
+    "candidates": [
+      {
+        "id": "r15a2695f6f",
+        "text": "Alice approved Ben's request to deploy the Atlas service. Ben wrote the patch; Alice was the reviewer."
+      },
+      {
+        "id": "r8a1dc2c5b6",
+        "text": "Ben approved Alice's request to deploy the Beacon service. Alice wrote the patch; Ben was the reviewer."
+      },
+      {
+        "id": "r86ff958aee",
+        "text": "The Harbor launch slipped because an external certification office had not committed to a review date. Work inside the team finished on schedule."
+      },
+      {
+        "id": "rbbd06e3828",
+        "text": "On January 5 the Nimbus team required two reviewers for every production release."
+      },
+      {
+        "id": "ra429b1b901",
+        "text": "The Pine rollout passed its restore rehearsal but failed when the network route was deleted. A tested backup did not cover this failure."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r15a2695f6f"
+      ],
+      "decision": "direct"
+    },
+    "accepted_id_sets": [
+      [
+        "r15a2695f6f"
+      ]
+    ]
+  },
+  {
+    "id": "transfer:cause",
+    "kind": "epistemic",
+    "query": "What actually caused the outage according to the safety review?",
+    "candidates": [
+      {
+        "id": "r6f807499bd",
+        "text": "Before the safety review, an engineer suggested that the cache might have caused the outage. This was an untested hypothesis."
+      },
+      {
+        "id": "rafbd1ec04c",
+        "text": "The safety review found no evidence that the cache caused the outage. A broken DNS record caused the outage."
+      },
+      {
+        "id": "r86ff958aee",
+        "text": "The Harbor launch slipped because an external certification office had not committed to a review date. Work inside the team finished on schedule."
+      },
+      {
+        "id": "ra429b1b901",
+        "text": "The Pine rollout passed its restore rehearsal but failed when the network route was deleted. A tested backup did not cover this failure."
+      },
+      {
+        "id": "r9440b52141",
+        "text": "The Harbor launch slipped because the team underestimated the time needed to repair its own build scripts."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "rafbd1ec04c"
+      ],
+      "decision": "direct"
+    },
+    "accepted_id_sets": [
+      [
+        "rafbd1ec04c"
+      ]
+    ]
+  },
+  {
+    "id": "transfer:intention",
+    "kind": "intention",
+    "query": "We are preparing the annual certificate renewal. Is there unfinished work to remember?",
+    "candidates": [
+      {
+        "id": "r953adfe19c",
+        "text": "Mira asked to review certificate rotation before the annual renewal on November 15. The review remains open."
+      },
+      {
+        "id": "r86ff958aee",
+        "text": "The Harbor launch slipped because an external certification office had not committed to a review date. Work inside the team finished on schedule."
+      },
+      {
+        "id": "r7e46467b68",
+        "text": "Mira completed the review of backup retention on August 2 and closed that task."
+      },
+      {
+        "id": "r1ae07187db",
+        "text": "The workshop replaced a worn battery in the portable drill."
+      },
+      {
+        "id": "rbf18c44d03",
+        "text": "A weekly summary repeated the original migration report: Cedar's backup had never been tested. The summary cited that same report."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r953adfe19c"
+      ],
+      "decision": "direct"
+    },
+    "accepted_id_sets": [
+      [
+        "r953adfe19c"
+      ]
+    ]
+  },
+  {
+    "id": "transfer:identifier",
+    "kind": "identifier",
+    "query": "How was INC-1842 resolved?",
+    "candidates": [
+      {
+        "id": "r80481d87e7",
+        "text": "Incident INC-1842 was resolved by disabling the retry worker after it duplicated invoices."
+      },
+      {
+        "id": "r2288809535",
+        "text": "Incident INC-1843 was resolved by increasing the retry worker timeout after invoices were delayed."
+      },
+      {
+        "id": "r15a2695f6f",
+        "text": "Alice approved Ben's request to deploy the Atlas service. Ben wrote the patch; Alice was the reviewer."
+      },
+      {
+        "id": "r8a1dc2c5b6",
+        "text": "Ben approved Alice's request to deploy the Beacon service. Alice wrote the patch; Ben was the reviewer."
+      },
+      {
+        "id": "r953adfe19c",
+        "text": "Mira asked to review certificate rotation before the annual renewal on November 15. The review remains open."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r80481d87e7"
+      ],
+      "decision": "direct"
+    },
+    "accepted_id_sets": [
+      [
+        "r80481d87e7"
+      ]
+    ]
+  },
+  {
+    "id": "transfer:reason",
+    "kind": "reason",
+    "query": "Why did Omar reject the managed queue?",
+    "candidates": [
+      {
+        "id": "r18a838a6d0",
+        "text": "Lena proposed replacing the scheduler with a managed queue. Omar rejected that proposal because ordered execution was mandatory. The old scheduler remained."
+      },
+      {
+        "id": "r86ff958aee",
+        "text": "The Harbor launch slipped because an external certification office had not committed to a review date. Work inside the team finished on schedule."
+      },
+      {
+        "id": "r6f807499bd",
+        "text": "Before the safety review, an engineer suggested that the cache might have caused the outage. This was an untested hypothesis."
+      },
+      {
+        "id": "r9440b52141",
+        "text": "The Harbor launch slipped because the team underestimated the time needed to repair its own build scripts."
+      },
+      {
+        "id": "r15a2695f6f",
+        "text": "Alice approved Ben's request to deploy the Atlas service. Ben wrote the patch; Alice was the reviewer."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r18a838a6d0"
+      ],
+      "decision": "direct"
+    },
+    "accepted_id_sets": [
+      [
+        "r18a838a6d0"
+      ]
+    ]
+  },
+  {
+    "id": "transfer:format",
+    "kind": "preference",
+    "query": "Draft release notes the way Dana requested.",
+    "candidates": [
+      {
+        "id": "r7aa803aaef",
+        "text": "Dana explicitly asked for release notes with one paragraph describing user-visible changes, followed by a short list of known limitations."
+      },
+      {
+        "id": "r15a2695f6f",
+        "text": "Alice approved Ben's request to deploy the Atlas service. Ben wrote the patch; Alice was the reviewer."
+      },
+      {
+        "id": "r8a1dc2c5b6",
+        "text": "Ben approved Alice's request to deploy the Beacon service. Alice wrote the patch; Ben was the reviewer."
+      },
+      {
+        "id": "r18a838a6d0",
+        "text": "Lena proposed replacing the scheduler with a managed queue. Omar rejected that proposal because ordered execution was mandatory. The old scheduler remained."
+      },
+      {
+        "id": "raad4ec90bb",
+        "text": "The quartet rehearsed a new cello arrangement on Tuesday."
+      }
+    ],
+    "expected": {
+      "selected_ids": [
+        "r7aa803aaef"
+      ],
+      "decision": "direct"
+    },
+    "accepted_id_sets": [
+      [
+        "r7aa803aaef"
+      ]
+    ]
+  },
+  {
+    "id": "transfer:unknown",
+    "kind": "abstain",
+    "query": "What is our policy for reimbursing international relocation?",
+    "candidates": [
+      {
+        "id": "r953adfe19c",
+        "text": "Mira asked to review certificate rotation before the annual renewal on November 15. The review remains open."
+      },
+      {
+        "id": "r3605a6d4e8",
+        "text": "During the Cedar database migration, the rollback failed because the backup had never been restored in a rehearsal. The team decided every migration must include a tested restore."
+      },
+      {
+        "id": "rbff9b1cdbf",
+        "text": "The Cedar database migration moved the billing tables to a larger server. The team booked the maintenance window for Sunday."
+      },
+      {
+        "id": "r2288809535",
+        "text": "Incident INC-1843 was resolved by increasing the retry worker timeout after invoices were delayed."
+      },
+      {
+        "id": "re0bdfe83af",
+        "text": "The studio ordered blue pigment for the mural restoration."
+      }
+    ],
+    "expected": {
+      "selected_ids": [],
+      "decision": "insufficient"
+    },
+    "accepted_id_sets": [
+      []
+    ]
+  },
+  {
+    "id": "transfer:unknown_similar",
+    "kind": "abstain",
+    "query": "Who approved the release of the Orion service?",
+    "candidates": [
+      {
+        "id": "r8a1dc2c5b6",
+        "text": "Ben approved Alice's request to deploy the Beacon service. Alice wrote the patch; Ben was the reviewer."
+      },
+      {
+        "id": "r15a2695f6f",
+        "text": "Alice approved Ben's request to deploy the Atlas service. Ben wrote the patch; Alice was the reviewer."
+      },
+      {
+        "id": "r86ff958aee",
+        "text": "The Harbor launch slipped because an external certification office had not committed to a review date. Work inside the team finished on schedule."
+      },
+      {
+        "id": "r18a838a6d0",
+        "text": "Lena proposed replacing the scheduler with a managed queue. Omar rejected that proposal because ordered execution was mandatory. The old scheduler remained."
+      },
+      {
+        "id": "r9440b52141",
+        "text": "The Harbor launch slipped because the team underestimated the time needed to repair its own build scripts."
+      }
+    ],
+    "expected": {
+      "selected_ids": [],
+      "decision": "insufficient"
+    },
+    "accepted_id_sets": [
+      []
+    ]
+  }
+]

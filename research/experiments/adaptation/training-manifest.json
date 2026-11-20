@@ -1,0 +1,67 @@
+{
+  "base_model": "mlx-community/Qwen3-1.7B-4bit",
+  "base_revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+  "phase": "train",
+  "split": "train",
+  "versions": {
+    "mlx-lm": "0.31.3",
+    "mlx": "0.32.2",
+    "transformers": "5.17.0"
+  },
+  "data_manifest_sha256": "1abd9249f44a2d0b0097fba733ee3c4a4a1d7b518c5f23937d7e95ff312792c6",
+  "decoding": {
+    "max_tokens": 96,
+    "temperature": 0,
+    "enable_thinking": false,
+    "grammar": null
+  },
+  "config": {
+    "model": "/Users/rhuber/.cache/huggingface/hub/models--mlx-community--Qwen3-1.7B-4bit/snapshots/3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+    "train": true,
+    "fine_tune_type": "lora",
+    "optimizer": "adam",
+    "optimizer_config": {
+      "adam": {},
+      "adamw": {},
+      "muon": {},
+      "sgd": {},
+      "adafactor": {}
+    },
+    "data": "/Users/rhuber/Documents/not-solace-code/aion_code/aion-cognition/research/experiments/adaptation",
+    "seed": 17,
+    "num_layers": 8,
+    "batch_size": 2,
+    "iters": 80,
+    "val_batches": 6,
+    "learning_rate": 0.0001,
+    "steps_per_report": 10,
+    "steps_per_eval": 40,
+    "resume_adapter_file": null,
+    "adapter_path": "/Users/rhuber/Documents/not-solace-code/aion_code/aion-cognition/research/experiments/adaptation/adapter",
+    "save_every": 40,
+    "test": false,
+    "test_batches": 500,
+    "max_seq_length": 1536,
+    "config": null,
+    "grad_checkpoint": true,
+    "grad_accumulation_steps": 1,
+    "clear_cache_threshold": 0,
+    "lr_schedule": null,
+    "lora_parameters": {
+      "rank": 8,
+      "dropout": 0.0,
+      "scale": 16.0
+    },
+    "mask_prompt": true,
+    "report_to": null,
+    "project_name": null
+  },
+  "seconds": 113.46572462492622,
+  "peak_mlx_bytes": 3295550014,
+  "training_token_range": [
+    498,
+    548
+  ],
+  "validation_split": "valid",
+  "checkpoint_selection": "Final step 80, fixed before evaluation; test data did not select the checkpoint."
+}

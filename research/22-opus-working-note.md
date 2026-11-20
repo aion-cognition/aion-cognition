@@ -1,0 +1,39 @@
+# Working note: recall assessment, GPT-6 Luna, build stamp, GDS
+
+September 27, 2026. Opus 5.5, executing [plan 18](18-aion-local-next-phase-plan.md) under [handoff 19](19-agentic-completion-plan.md).
+
+## Where the work happens
+
+The live service runs `aion-local/packages/mcp/dist/main.js` straight from the main checkout (`~/Library/LaunchAgents/com.aion.mcp.plist`). A `tsc -b` there would rewrite the code the service loads. All building and testing happens in the worktree `aion_code/aion-local-assess`, branch `recall-assessment`. Its first commit carries the seven live repair files byte-for-byte, so the branch starts from the running build rather than HEAD alone. The main checkout, its uncommitted files and its `dist/` are untouched.
+
+## Current paths (read, not inferred)
+
+- **Config to backend.** `knobs.ts` `anthropic.*` → `resolveProviderRouting` (`routing.ts:49`) puts every role on `config.anthropic.model`, and availability is simply whether the Anthropic key is present. `ProviderRouter` (`role-provider.ts:143`) builds one `AnthropicProvider` or an `UnavailableGeneration`. `RoutedProvider.route` is hard-coded to `{ provider: 'anthropic' }`.
+- **Model ID ownership.** The backend owns the model ID. Every call site sends `config.anthropic.model`, and `AnthropicProvider.generate` overwrites it (`anthropic-provider.ts:448`). The exception is the batch lane: `description-freshness-operation.ts:241` builds an Anthropic Messages body, and `batch-settlement.ts:57` submits it with the Anthropic key.
+- **Request, parse, cost.** `askAnthropic` composes the frame and task blocks (`request-blocks.ts`), holds the byte-bounded maximum against the day (`spending.ts`), retries 429/5xx up to three times, records `ApiCall` (`anthropic-usage.ts`: the input token classes do not overlap, and thinking is counted inside output), then settles the hold with `estimateApiCost`. A response that won't parse gets one constrained retry.
+- **Errors callers branch on.** Only `instanceof GenerationUnavailableError` (worker defers without spending an attempt; cues degrade to `unavailable`) and `name === 'AbortError'` (timeout). Nothing reads Anthropic status codes or class names outside the provider.
+- **Hosted sizing.** `narratives.ts:102` and `claim-consolidation.ts:141` treat hosted generation as meaning `route.provider === 'anthropic'`. A second provider would silently get the local-model narrative scale.
+- **Entry points.** `mcp/bootstrap.ts:212` (service: spend guard, usage recorder, generation counters), `cli/maintain.ts:116`, and `cli/replay.ts:312` each construct a `ProviderRouter`.
+- **Recall.** `handleRecall` (`recall.ts:125`): the input is redacted, `extractCues` makes the one model call, then embed, seeds, activation, `fuse` (the admission floors drop measured-below-floor and unmeasured candidates), resonance, intentions, `readEvidence`, and `serveFrom`. The effects are committed through `completeCheckedRead`. If the boundary declines, the answer is rebuilt under uncertified evidence without calling a model. `notifyRecalled` charges exposure against the ids actually emitted. The checkpoint is only a position; the publication guard is taken at commit, so a model call between evidence and commit holds no guard.
+
+## Edits
+
+1. **Provider selection.** Two new knobs, `AION_RECALL_PROVIDER` and `AION_REFLECT_PROVIDER` (`anthropic` | `openai`, both defaulting to `anthropic`), plus `AION_OPENAI_API_KEY`, `AION_OPENAI_MODEL` (default `gpt-6-luna`), and `AION_OPENAI_REASONING_EFFORT` (the effort used when a call asks to think; otherwise `none`). Routing is resolved per role, and `route` carries both provider and model. A missing key for the selected provider makes that role unavailable and says which key is missing. Nothing falls back to the other provider.
+2. **OpenAI adapter.** `openai-provider.ts` speaks the Responses API through the same frame/task composition, spend hold, retries, breaker, cancellation and `ApiCall` record. The schema goes in the instructions, with one `json_object` retry. `store: false`. `temperature` is sent only at effort `none`. Refusals, incomplete responses and non-JSON become errors. Usage mapping: OpenAI's `input_tokens` includes `cached_tokens` and `cache_write_tokens`, so ordinary input is the remainder and nothing is counted twice. `reasoning_tokens` is the thinking share of output. Pricing for `gpt-6-luna` is $0.10 / $0.01 cached / $0.125 write / $0.50 output, with the long-context card above 272K input tokens.
+3. **Recall modes.** `AION_RECALL_MODE`: `assess` (default), `cues` (the previous path), or `raw` (existing ranking, no model; a debugging control). In `assess`, discovery runs on the redacted query plus the summary at its existing lower weight. After the evidence reading, the assessor gets the query, summary, recent turns, and numbered candidates rendered the way the pack renders them (type, standing, time, currency, provenance). Candidates include below-floor and unmeasured finds, associations and triggered intentions, bounded by the existing pack caps. The model returns selected numbers in usefulness order and an optional note. The host maps numbers to real ids and drops unknown ones. The existing caps, token budget, fold, and dedup/own-session subtractions apply. A valid empty selection is served as empty. A technical failure serves the existing ranking and says so (`degraded: assessment`). A declined commit discards the assessment and takes the existing rebuild path. The pack metadata records what the assessor saw, omitted, and selected.
+4. **Batch lane.** When the reflect role is not on Anthropic, description refresh enqueues nothing and batch settlement submits nothing new. Both say why. Outstanding batches still settle, because their cost is already committed.
+5. **Hosted sizing, docs, and test support.** Narratives recognize any hosted route. AGENTS.md and the knob comments stop claiming that batteries select modes. Test support can pick OpenAI when told to.
+6. **Build stamp.** Replace the `dist/main.js` mtime race in `bin/aion-native` with a record that the existing build writes on success, covering the actual inputs and required outputs. A dirty tree is stamped as dirty.
+7. **GDS.** Mark 2026.08 verified, based on a procedure exercise on a disposable `neo4j:2026.08.1` container matching the brew install. Doctor then reports that evidence.
+8. **Reflection follow-up.** After recall works, reproduce one current failure from the live queue (read-only) and fix only that.
+
+## Open assumptions
+
+- Whether `gpt-6-luna` accepts `temperature` at effort `none` and `reasoning.effort: none` on the Responses API is taken from the model guide, not from a call. The first live call settles it.
+- The long-context threshold for GPT-6 Luna is taken from the Luna-family statement (272K). The GPT-6 Luna page lists the long-context rates but not the threshold.
+- `AION_CUE_BUDGET_MS` (8s) is reused as the assessment hang guard. A larger candidate set may need more time on Haiku. The first real calls will show whether it does.
+- Tier-3 multiplies model confidence by outcome weight against a 0.3 floor, so a cold item needs confidence ≥ 0.6. This is noted, not changed; it gets changed only if use shows it suppressing valid work.
+
+## Checks
+
+Unit tests: the adapter's wire shape, usage without double counting, refusal/incomplete/abort/429 handling, and model override. Routing per role with a missing key. Pricing and the bound. Assessment id mapping, unknown ids, a valid empty selection, an unexpected association, technical fallback, a declined commit, and delivery accounting. Build-stamp fixtures using real git and a real `tsc -b`. The GDS verdict. Then typecheck, lint, the unit suite, and the affected recall integration files on disposable containers. A live call is made only once Ryan's key is configured.

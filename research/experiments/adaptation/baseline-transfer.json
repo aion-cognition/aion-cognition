@@ -1,0 +1,481 @@
+{
+  "base_model": "mlx-community/Qwen3-1.7B-4bit",
+  "base_revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+  "phase": "baseline",
+  "split": "transfer",
+  "versions": {
+    "mlx-lm": "0.31.3",
+    "mlx": "0.32.2",
+    "transformers": "5.17.0"
+  },
+  "data_manifest_sha256": "1abd9249f44a2d0b0097fba733ee3c4a4a1d7b518c5f23937d7e95ff312792c6",
+  "decoding": {
+    "max_tokens": 96,
+    "temperature": 0,
+    "enable_thinking": false,
+    "grammar": null
+  },
+  "results": [
+    {
+      "id": "transfer:restore",
+      "kind": "direct",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"r3605a6d4e8\", \"rbf18c44d03\", \"ra429b1b901\"],\n  \"decision\": \"analogy\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r3605a6d4e8",
+          "rbf18c44d03",
+          "ra429b1b901"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.5281427080044523
+    },
+    {
+      "id": "transfer:analogy_recovery",
+      "kind": "analogy",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"r3605a6d4e8\"],\n  \"decision\": \"analogy\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r3605a6d4e8"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.36940387496724725
+    },
+    {
+      "id": "transfer:analogy_dependency",
+      "kind": "analogy",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"r86ff958aee\", \"rbbd06e3828\", \"rbfb8da1f60\", \"r7aa803aaef\", \"r8a1dc2c5b6\"]\n}",
+      "parsed": {
+        "selected_ids": [
+          "r86ff958aee",
+          "rbbd06e3828",
+          "rbfb8da1f60",
+          "r7aa803aaef",
+          "r8a1dc2c5b6"
+        ]
+      },
+      "error": "Unexpected response fields",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.526657082955353
+    },
+    {
+      "id": "transfer:policy_current",
+      "kind": "temporal",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"rbbd06e3828\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "rbbd06e3828"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.34265591693110764
+    },
+    {
+      "id": "transfer:policy_history",
+      "kind": "temporal",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"rbbd06e3828\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "rbbd06e3828"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3432923329528421
+    },
+    {
+      "id": "transfer:role",
+      "kind": "role",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"r15a2695f6f\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r15a2695f6f"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3456527499947697
+    },
+    {
+      "id": "transfer:cause",
+      "kind": "epistemic",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"rafbd1ec04c\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "rafbd1ec04c"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.32749016606248915
+    },
+    {
+      "id": "transfer:intention",
+      "kind": "intention",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"r7e46467b68\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r7e46467b68"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.3482720829779282
+    },
+    {
+      "id": "transfer:identifier",
+      "kind": "identifier",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"r80481d87e7\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r80481d87e7"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3471967501100153
+    },
+    {
+      "id": "transfer:reason",
+      "kind": "reason",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"r18a838a6d0\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r18a838a6d0"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.3481510420097038
+    },
+    {
+      "id": "transfer:format",
+      "kind": "preference",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"r7aa803aaef\"]\n}",
+      "parsed": {
+        "selected_ids": [
+          "r7aa803aaef"
+        ]
+      },
+      "error": "Unexpected response fields",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.2949802919756621
+    },
+    {
+      "id": "transfer:unknown",
+      "kind": "abstain",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"r2288809535\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r2288809535"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.3470447500003502
+    },
+    {
+      "id": "transfer:unknown_similar",
+      "kind": "abstain",
+      "order": "natural",
+      "raw": "{\n  \"selected_ids\": [\"r8a1dc2c5b6\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r8a1dc2c5b6"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.34416166704613715
+    },
+    {
+      "id": "transfer:restore",
+      "kind": "direct",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"r3605a6d4e8\"],\n  \"decision\": \"analogy\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r3605a6d4e8"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.36567283293697983
+    },
+    {
+      "id": "transfer:analogy_recovery",
+      "kind": "analogy",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"r3605a6d4e8\", \"r7e46467b68\", \"ra429b1b901\"],\n  \"decision\": \"analogy\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r3605a6d4e8",
+          "r7e46467b68",
+          "ra429b1b901"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.4947035829536617
+    },
+    {
+      "id": "transfer:analogy_dependency",
+      "kind": "analogy",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"rbbd06e3828\"],\n  \"decision\": \"insufficient\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "rbbd06e3828"
+        ],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.34860466606914997
+    },
+    {
+      "id": "transfer:policy_current",
+      "kind": "temporal",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"rbbd06e3828\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "rbbd06e3828"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.3433147920295596
+    },
+    {
+      "id": "transfer:policy_history",
+      "kind": "temporal",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"rbbd06e3828\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "rbbd06e3828"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.34367612504865974
+    },
+    {
+      "id": "transfer:role",
+      "kind": "role",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"r15a2695f6f\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r15a2695f6f"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": true,
+      "strict_pass": true,
+      "seconds": 0.34728162502869964
+    },
+    {
+      "id": "transfer:cause",
+      "kind": "epistemic",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"r6f807499bd\"],\n  \"decision\": \"insufficient\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r6f807499bd"
+        ],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.3471355829387903
+    },
+    {
+      "id": "transfer:intention",
+      "kind": "intention",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"r7e46467b68\", \"r953adfe19c\"],\n  \"decision\": \"insufficient\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r7e46467b68",
+          "r953adfe19c"
+        ],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.4100627079606056
+    },
+    {
+      "id": "transfer:identifier",
+      "kind": "identifier",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"r2288809535\"],\n  \"decision\": \"direct\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r2288809535"
+        ],
+        "decision": "direct"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.3443847500020638
+    },
+    {
+      "id": "transfer:reason",
+      "kind": "reason",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"r18a838a6d0\"],\n  \"decision\": \"analogy\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r18a838a6d0"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": true,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.35727895807940513
+    },
+    {
+      "id": "transfer:format",
+      "kind": "preference",
+      "order": "reversed",
+      "raw": "{\"selected_ids\":\"r7aa803aaef\",\"decision\":\"direct\"}",
+      "parsed": {
+        "selected_ids": "r7aa803aaef",
+        "decision": "direct"
+      },
+      "error": "Invalid selected_ids",
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.29480629099998623
+    },
+    {
+      "id": "transfer:unknown",
+      "kind": "abstain",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"r3605a6d4e8\"],\n  \"decision\": \"insufficient\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r3605a6d4e8"
+        ],
+        "decision": "insufficient"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": true,
+      "strict_pass": false,
+      "seconds": 0.34949220798444003
+    },
+    {
+      "id": "transfer:unknown_similar",
+      "kind": "abstain",
+      "order": "reversed",
+      "raw": "{\n  \"selected_ids\": [\"r15a2695f6f\", \"r8a1dc2c5b6\"],\n  \"decision\": \"analogy\"\n}",
+      "parsed": {
+        "selected_ids": [
+          "r15a2695f6f",
+          "r8a1dc2c5b6"
+        ],
+        "decision": "analogy"
+      },
+      "error": null,
+      "evidence_pass": false,
+      "decision_pass": false,
+      "strict_pass": false,
+      "seconds": 0.4161868341034278
+    }
+  ],
+  "peak_mlx_bytes": 1600459090,
+  "summary": {
+    "natural": {
+      "cases": 13,
+      "strict_passes": 6,
+      "evidence_passes": 6
+    },
+    "reversed": {
+      "cases": 13,
+      "strict_passes": 2,
+      "evidence_passes": 4
+    }
+  }
+}

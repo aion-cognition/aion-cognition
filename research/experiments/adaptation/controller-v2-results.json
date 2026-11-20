@@ -1,0 +1,2262 @@
+{
+  "kind": "bounded_recall_synthetic_probe",
+  "protocol": "separate_planner_and_assessor_v2",
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "embedder_digest": "5de93a84837d0ff00da872e90830df5d973f616cbf1e5c198731ab19dd7b776b",
+  "cases": 12,
+  "corpus_records": 288,
+  "corpus_sha256": "cbbf4d9bcc7eb4f2c178f33486566f8bad3ff0b4e598a9d2f8ddce57622600d0",
+  "script_sha256": "b66aa6a7617a5c21acafef74ff0cf48e6bc1e2177e5e74528c13f9f4c3ed1538",
+  "settings": {
+    "max_operations": 4,
+    "per_view_k": 4,
+    "model_output_tokens": 180
+  },
+  "results": [
+    {
+      "id": "episode-family-32:current",
+      "kind": "current",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.159974917,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rfb7d6568bd"
+          ]
+        },
+        "seen": [
+          "rfb7d6568bd",
+          "r8b47a5ec8d",
+          "rfcd7256d5d",
+          "rd6510fecd9"
+        ],
+        "opened": [
+          "rfb7d6568bd",
+          "r8b47a5ec8d",
+          "rfcd7256d5d",
+          "rd6510fecd9"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.8765624999999999,
+            "prompt_tokens": 361,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rfb7d6568bd\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:historical",
+      "kind": "historical",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.0349284580000002,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r8b47a5ec8d"
+          ]
+        },
+        "seen": [
+          "r8b47a5ec8d",
+          "rfb7d6568bd",
+          "rb5a9be64fe",
+          "r72dd082c4b"
+        ],
+        "opened": [
+          "r8b47a5ec8d",
+          "rfb7d6568bd",
+          "rb5a9be64fe",
+          "r72dd082c4b"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7952474999999999,
+            "prompt_tokens": 350,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r8b47a5ec8d\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:role",
+      "kind": "role",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.995916625,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r090d91fa53"
+          ]
+        },
+        "seen": [
+          "r090d91fa53",
+          "r7caa60a644",
+          "r28cacdb103",
+          "r852fe191d2"
+        ],
+        "opened": [
+          "r090d91fa53",
+          "r7caa60a644",
+          "r28cacdb103",
+          "r852fe191d2"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7621099579999999,
+            "prompt_tokens": 319,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r090d91fa53\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:finding",
+      "kind": "finding",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.9924612079999995,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r3e97edde3f"
+          ]
+        },
+        "seen": [
+          "r3e97edde3f",
+          "r5abc9671bf",
+          "r515a7ac4b5",
+          "r63177e4bd4"
+        ],
+        "opened": [
+          "r3e97edde3f",
+          "r5abc9671bf",
+          "r515a7ac4b5",
+          "r63177e4bd4"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7519197499999999,
+            "prompt_tokens": 338,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r3e97edde3f\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:analogy",
+      "kind": "analogy",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.0522754999999995,
+      "run": {
+        "answer": {
+          "decision": "analogy",
+          "selected_ids": [
+            "rc14a112e64"
+          ]
+        },
+        "seen": [
+          "rc14a112e64",
+          "rba81d7d06d",
+          "rc47c29a3cf",
+          "re71b3d9b7a"
+        ],
+        "opened": [
+          "rc14a112e64",
+          "rba81d7d06d",
+          "rc47c29a3cf",
+          "re71b3d9b7a"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.8192362080000004,
+            "prompt_tokens": 366,
+            "output_tokens": 32,
+            "raw": "{\n  \"decision\": \"analogy\",\n  \"selected_ids\": [\n    \"rc14a112e64\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:missing",
+      "kind": "missing",
+      "strategy": "fixed_content",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.9796270829999996,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r090d91fa53"
+          ]
+        },
+        "seen": [
+          "r090d91fa53",
+          "r28cacdb103",
+          "rcb4ccf2682",
+          "r7caa60a644"
+        ],
+        "opened": [
+          "r090d91fa53",
+          "r28cacdb103",
+          "rcb4ccf2682",
+          "r7caa60a644"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7507409999999997,
+            "prompt_tokens": 318,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r090d91fa53\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:current",
+      "kind": "current",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.0226559579999996,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "re1e827e5cf"
+          ]
+        },
+        "seen": [
+          "re1e827e5cf",
+          "rae5b37939e",
+          "r60acbca3fe",
+          "r61db4d4f3e"
+        ],
+        "opened": [
+          "re1e827e5cf",
+          "rae5b37939e",
+          "r60acbca3fe",
+          "r61db4d4f3e"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.799202084,
+            "prompt_tokens": 361,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"re1e827e5cf\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:historical",
+      "kind": "historical",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.017527499999999,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rae5b37939e"
+          ]
+        },
+        "seen": [
+          "rae5b37939e",
+          "re1e827e5cf",
+          "r8255b6aec8",
+          "r85e771348a"
+        ],
+        "opened": [
+          "rae5b37939e",
+          "re1e827e5cf",
+          "r8255b6aec8",
+          "r85e771348a"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7768969999999991,
+            "prompt_tokens": 352,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rae5b37939e\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:role",
+      "kind": "role",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.9366518750000008,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r5fa15cb9a7"
+          ]
+        },
+        "seen": [
+          "r5fa15cb9a7",
+          "rb922be56fc",
+          "r805bac7327",
+          "ra5026b10f7"
+        ],
+        "opened": [
+          "r5fa15cb9a7",
+          "rb922be56fc",
+          "r805bac7327",
+          "ra5026b10f7"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7126392500000005,
+            "prompt_tokens": 318,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r5fa15cb9a7\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:finding",
+      "kind": "finding",
+      "strategy": "fixed_content",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.0010474160000005,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rdbaf57e269"
+          ]
+        },
+        "seen": [
+          "rdbaf57e269",
+          "re669584c5b",
+          "r462c5a0976",
+          "r7a7cc8fb81"
+        ],
+        "opened": [
+          "rdbaf57e269",
+          "re669584c5b",
+          "r462c5a0976",
+          "r7a7cc8fb81"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7793986249999989,
+            "prompt_tokens": 338,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rdbaf57e269\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:analogy",
+      "kind": "analogy",
+      "strategy": "fixed_content",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 1.034471,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "ra7bf306f5e"
+          ]
+        },
+        "seen": [
+          "ra7bf306f5e",
+          "r3993d4d64e",
+          "r9dc79711c2",
+          "r196d0dad23"
+        ],
+        "opened": [
+          "ra7bf306f5e",
+          "r3993d4d64e",
+          "r9dc79711c2",
+          "r196d0dad23"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.802568625000001,
+            "prompt_tokens": 374,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"ra7bf306f5e\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:missing",
+      "kind": "missing",
+      "strategy": "fixed_content",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.9373481659999996,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r5fa15cb9a7"
+          ]
+        },
+        "seen": [
+          "r5fa15cb9a7",
+          "rb922be56fc",
+          "r805bac7327",
+          "r6ae5ab75e4"
+        ],
+        "opened": [
+          "r5fa15cb9a7",
+          "rb922be56fc",
+          "r805bac7327",
+          "r6ae5ab75e4"
+        ],
+        "tool_calls": 1,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.716434542,
+            "prompt_tokens": 317,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r5fa15cb9a7\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:current",
+      "kind": "current",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.6468567079999996,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rfb7d6568bd"
+          ]
+        },
+        "seen": [
+          "rfb7d6568bd",
+          "r8b47a5ec8d",
+          "rfcd7256d5d",
+          "rd6510fecd9",
+          "rb5a9be64fe",
+          "r72dd082c4b"
+        ],
+        "opened": [
+          "rfb7d6568bd",
+          "r8b47a5ec8d",
+          "rfcd7256d5d",
+          "rd6510fecd9",
+          "rb5a9be64fe",
+          "r72dd082c4b"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 6,
+        "trace": [
+          {
+            "seconds": 0.6154629160000002,
+            "prompt_tokens": 457,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rfb7d6568bd\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:historical",
+      "kind": "historical",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.7756561249999994,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r8b47a5ec8d"
+          ]
+        },
+        "seen": [
+          "r8b47a5ec8d",
+          "rfb7d6568bd",
+          "rb5a9be64fe",
+          "r72dd082c4b"
+        ],
+        "opened": [
+          "r8b47a5ec8d",
+          "rfb7d6568bd",
+          "rb5a9be64fe",
+          "r72dd082c4b"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.7438424159999997,
+            "prompt_tokens": 350,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r8b47a5ec8d\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:role",
+      "kind": "role",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.836017708,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r090d91fa53"
+          ]
+        },
+        "seen": [
+          "r090d91fa53",
+          "r7caa60a644",
+          "r28cacdb103",
+          "r852fe191d2",
+          "r2e8331f4b9"
+        ],
+        "opened": [
+          "r090d91fa53",
+          "r7caa60a644",
+          "r28cacdb103",
+          "r852fe191d2",
+          "r2e8331f4b9"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 5,
+        "trace": [
+          {
+            "seconds": 0.8055323330000004,
+            "prompt_tokens": 363,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r090d91fa53\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:finding",
+      "kind": "finding",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.7974874589999992,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r3e97edde3f"
+          ]
+        },
+        "seen": [
+          "r3e97edde3f",
+          "r5abc9671bf",
+          "r515a7ac4b5",
+          "r63177e4bd4",
+          "r824b2442a7"
+        ],
+        "opened": [
+          "r3e97edde3f",
+          "r5abc9671bf",
+          "r515a7ac4b5",
+          "r63177e4bd4",
+          "r824b2442a7"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 5,
+        "trace": [
+          {
+            "seconds": 0.7658237499999991,
+            "prompt_tokens": 385,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r3e97edde3f\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:analogy",
+      "kind": "analogy",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.0668131250000012,
+      "run": {
+        "answer": {
+          "decision": "analogy",
+          "selected_ids": [
+            "rc14a112e64"
+          ]
+        },
+        "seen": [
+          "rc14a112e64",
+          "rba81d7d06d",
+          "rc47c29a3cf",
+          "re71b3d9b7a",
+          "r5abc9671bf",
+          "r63177e4bd4",
+          "r0b6d08bdba",
+          "r146cac52d2"
+        ],
+        "opened": [
+          "rc14a112e64",
+          "rba81d7d06d",
+          "rc47c29a3cf",
+          "re71b3d9b7a",
+          "r5abc9671bf",
+          "r63177e4bd4",
+          "r0b6d08bdba",
+          "r146cac52d2"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 8,
+        "trace": [
+          {
+            "seconds": 1.0350461249999992,
+            "prompt_tokens": 566,
+            "output_tokens": 32,
+            "raw": "{\n  \"decision\": \"analogy\",\n  \"selected_ids\": [\n    \"rc14a112e64\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:missing",
+      "kind": "missing",
+      "strategy": "fixed_two_views",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 0.8463337499999994,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r090d91fa53"
+          ]
+        },
+        "seen": [
+          "r090d91fa53",
+          "r28cacdb103",
+          "rcb4ccf2682",
+          "r7caa60a644",
+          "r852fe191d2",
+          "r2e8331f4b9"
+        ],
+        "opened": [
+          "r090d91fa53",
+          "r28cacdb103",
+          "rcb4ccf2682",
+          "r7caa60a644",
+          "r852fe191d2",
+          "r2e8331f4b9"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 6,
+        "trace": [
+          {
+            "seconds": 0.8157216660000017,
+            "prompt_tokens": 405,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r090d91fa53\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:current",
+      "kind": "current",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.6312560000000005,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "re1e827e5cf"
+          ]
+        },
+        "seen": [
+          "re1e827e5cf",
+          "rae5b37939e",
+          "r60acbca3fe",
+          "r61db4d4f3e",
+          "r8255b6aec8",
+          "r85e771348a"
+        ],
+        "opened": [
+          "re1e827e5cf",
+          "rae5b37939e",
+          "r60acbca3fe",
+          "r61db4d4f3e",
+          "r8255b6aec8",
+          "r85e771348a"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 6,
+        "trace": [
+          {
+            "seconds": 0.6086294579999993,
+            "prompt_tokens": 459,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"re1e827e5cf\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:historical",
+      "kind": "historical",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.4931716669999986,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rae5b37939e"
+          ]
+        },
+        "seen": [
+          "rae5b37939e",
+          "re1e827e5cf",
+          "r8255b6aec8",
+          "r85e771348a"
+        ],
+        "opened": [
+          "rae5b37939e",
+          "re1e827e5cf",
+          "r8255b6aec8",
+          "r85e771348a"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 4,
+        "trace": [
+          {
+            "seconds": 0.4622045419999985,
+            "prompt_tokens": 352,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rae5b37939e\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:role",
+      "kind": "role",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.7962117499999977,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r5fa15cb9a7"
+          ]
+        },
+        "seen": [
+          "r5fa15cb9a7",
+          "rb922be56fc",
+          "r805bac7327",
+          "ra5026b10f7",
+          "re211bfb371"
+        ],
+        "opened": [
+          "r5fa15cb9a7",
+          "rb922be56fc",
+          "r805bac7327",
+          "ra5026b10f7",
+          "re211bfb371"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 5,
+        "trace": [
+          {
+            "seconds": 0.7653192909999973,
+            "prompt_tokens": 360,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r5fa15cb9a7\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:finding",
+      "kind": "finding",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.561591791999998,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rdbaf57e269"
+          ]
+        },
+        "seen": [
+          "rdbaf57e269",
+          "re669584c5b",
+          "r462c5a0976",
+          "r7a7cc8fb81",
+          "r22fd2a826b"
+        ],
+        "opened": [
+          "rdbaf57e269",
+          "re669584c5b",
+          "r462c5a0976",
+          "r7a7cc8fb81",
+          "r22fd2a826b"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 5,
+        "trace": [
+          {
+            "seconds": 0.5317125830000009,
+            "prompt_tokens": 383,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rdbaf57e269\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:analogy",
+      "kind": "analogy",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 1.048688000000002,
+      "run": {
+        "answer": {
+          "decision": "analogy",
+          "selected_ids": [
+            "ra7bf306f5e"
+          ]
+        },
+        "seen": [
+          "ra7bf306f5e",
+          "r3993d4d64e",
+          "r9dc79711c2",
+          "r196d0dad23",
+          "re669584c5b",
+          "rbdbf9213a0",
+          "r7a7cc8fb81",
+          "r0b6d08bdba"
+        ],
+        "opened": [
+          "ra7bf306f5e",
+          "r3993d4d64e",
+          "r9dc79711c2",
+          "r196d0dad23",
+          "re669584c5b",
+          "rbdbf9213a0",
+          "r7a7cc8fb81",
+          "r0b6d08bdba"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 8,
+        "trace": [
+          {
+            "seconds": 1.0182106660000017,
+            "prompt_tokens": 567,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"analogy\",\n  \"selected_ids\": [\n    \"ra7bf306f5e\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:missing",
+      "kind": "missing",
+      "strategy": "fixed_two_views",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 0.6748186250000003,
+      "run": {
+        "answer": {
+          "decision": "insufficient",
+          "selected_ids": []
+        },
+        "seen": [
+          "r5fa15cb9a7",
+          "rb922be56fc",
+          "r805bac7327",
+          "r6ae5ab75e4",
+          "ra5026b10f7",
+          "re211bfb371"
+        ],
+        "opened": [
+          "r5fa15cb9a7",
+          "rb922be56fc",
+          "r805bac7327",
+          "r6ae5ab75e4",
+          "ra5026b10f7",
+          "re211bfb371"
+        ],
+        "tool_calls": 2,
+        "lm_calls": 1,
+        "source_reads": 6,
+        "trace": [
+          {
+            "seconds": 0.6439289170000002,
+            "prompt_tokens": 402,
+            "output_tokens": 17,
+            "raw": "{\n  \"decision\": \"insufficient\",\n  \"selected_ids\": []\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:current",
+      "kind": "current",
+      "strategy": "adaptive",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 6.571668249999998,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rfb7d6568bd"
+          ]
+        },
+        "seen": [
+          "r8b47a5ec8d",
+          "rfb7d6568bd",
+          "rb5a9be64fe",
+          "r72dd082c4b",
+          "rfcd7256d5d",
+          "re930b1c8df"
+        ],
+        "opened": [
+          "rfb7d6568bd"
+        ],
+        "tool_calls": 4,
+        "lm_calls": 6,
+        "source_reads": 1,
+        "trace": [
+          {
+            "action": {
+              "operation": "search_applicability",
+              "query": "Cobalt-133 release reviewer requirements after June 1",
+              "record_id": ""
+            },
+            "seconds": 0.9332302500000011,
+            "prompt_tokens": 226,
+            "output_tokens": 37,
+            "raw": "{\"operation\": \"search_applicability\", \"query\": \"Cobalt-133 release reviewer requirements after June 1\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "r8b47a5ec8d",
+              "rfb7d6568bd",
+              "rb5a9be64fe",
+              "r72dd082c4b"
+            ]
+          },
+          {
+            "action": {
+              "operation": "search_content",
+              "query": "Cobalt-133 release approval policy change in June",
+              "record_id": "rfb7d6568bd"
+            },
+            "seconds": 0.9284027080000001,
+            "prompt_tokens": 443,
+            "output_tokens": 41,
+            "raw": "{\"operation\": \"search_content\", \"query\": \"Cobalt-133 release approval policy change in June\", \"record_id\": \"rfb7d6568bd\"}",
+            "returned_ids": [
+              "rfb7d6568bd",
+              "rfcd7256d5d",
+              "r8b47a5ec8d",
+              "re930b1c8df"
+            ]
+          },
+          {
+            "action": {
+              "operation": "open_source",
+              "query": "Cobalt-133 release approval policy change in June",
+              "record_id": "rfb7d6568bd"
+            },
+            "seconds": 1.1406047080000015,
+            "prompt_tokens": 575,
+            "output_tokens": 41,
+            "raw": "{\"operation\": \"open_source\", \"query\": \"Cobalt-133 release approval policy change in June\", \"record_id\": \"rfb7d6568bd\"}",
+            "returned_ids": [
+              "rfb7d6568bd"
+            ]
+          },
+          {
+            "action": {
+              "operation": "follow_related",
+              "query": "Cobalt-133 release approval policy change in June",
+              "record_id": "rfb7d6568bd"
+            },
+            "seconds": 1.1777024170000026,
+            "prompt_tokens": 633,
+            "output_tokens": 41,
+            "raw": "{\"operation\": \"follow_related\", \"query\": \"Cobalt-133 release approval policy change in June\", \"record_id\": \"rfb7d6568bd\"}",
+            "returned_ids": [
+              "r8b47a5ec8d"
+            ]
+          },
+          {
+            "action": {
+              "operation": "finish",
+              "query": "How many reviewers does an ordinary Cobalt-133 release require now, after June 1?",
+              "record_id": "rfb7d6568bd"
+            },
+            "seconds": 1.3288369170000003,
+            "prompt_tokens": 673,
+            "output_tokens": 47,
+            "raw": "{\"operation\": \"finish\", \"query\": \"How many reviewers does an ordinary Cobalt-133 release require now, after June 1?\", \"record_id\": \"rfb7d6568bd\"}"
+          },
+          {
+            "stage": "assessment",
+            "seconds": 0.6184871250000015,
+            "prompt_tokens": 209,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rfb7d6568bd\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:historical",
+      "kind": "historical",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 5.447223540999996,
+      "run": {
+        "answer": {
+          "decision": "insufficient",
+          "selected_ids": []
+        },
+        "seen": [
+          "r8b47a5ec8d",
+          "rb5a9be64fe",
+          "rfb7d6568bd",
+          "r72dd082c4b"
+        ],
+        "opened": [
+          "r8b47a5ec8d"
+        ],
+        "tool_calls": 4,
+        "lm_calls": 6,
+        "source_reads": 1,
+        "trace": [
+          {
+            "action": {
+              "operation": "search_applicability",
+              "query": "ordinary release review requirement for Cobalt-133 in February",
+              "record_id": ""
+            },
+            "seconds": 0.7137589999999996,
+            "prompt_tokens": 222,
+            "output_tokens": 36,
+            "raw": "{\"operation\": \"search_applicability\", \"query\": \"ordinary release review requirement for Cobalt-133 in February\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "r8b47a5ec8d",
+              "rb5a9be64fe",
+              "rfb7d6568bd",
+              "r72dd082c4b"
+            ]
+          },
+          {
+            "action": {
+              "operation": "search_content",
+              "query": "ordinary release review requirement for Cobalt-133 in February",
+              "record_id": "r8b47a5ec8d"
+            },
+            "seconds": 0.9275390829999992,
+            "prompt_tokens": 438,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"search_content\", \"query\": \"ordinary release review requirement for Cobalt-133 in February\", \"record_id\": \"r8b47a5ec8d\"}",
+            "returned_ids": [
+              "r8b47a5ec8d",
+              "rfb7d6568bd",
+              "rb5a9be64fe",
+              "r72dd082c4b"
+            ]
+          },
+          {
+            "action": {
+              "operation": "open_source",
+              "query": "ordinary release review requirement for Cobalt-133 in February",
+              "record_id": "r8b47a5ec8d"
+            },
+            "seconds": 0.9916593330000012,
+            "prompt_tokens": 479,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"open_source\", \"query\": \"ordinary release review requirement for Cobalt-133 in February\", \"record_id\": \"r8b47a5ec8d\"}",
+            "returned_ids": [
+              "r8b47a5ec8d"
+            ]
+          },
+          {
+            "action": {
+              "operation": "follow_related",
+              "query": "ordinary release review requirement for Cobalt-133 in February",
+              "record_id": "r8b47a5ec8d"
+            },
+            "seconds": 1.0726685419999988,
+            "prompt_tokens": 534,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"follow_related\", \"query\": \"ordinary release review requirement for Cobalt-133 in February\", \"record_id\": \"r8b47a5ec8d\"}",
+            "returned_ids": [
+              "rfb7d6568bd"
+            ]
+          },
+          {
+            "action": {
+              "operation": "finish",
+              "query": "What was the ordinary release review requirement for Cobalt-133 in February?",
+              "record_id": "r8b47a5ec8d"
+            },
+            "seconds": 1.1530466250000018,
+            "prompt_tokens": 575,
+            "output_tokens": 44,
+            "raw": "{\"operation\": \"finish\", \"query\": \"What was the ordinary release review requirement for Cobalt-133 in February?\", \"record_id\": \"r8b47a5ec8d\"}"
+          },
+          {
+            "stage": "assessment",
+            "seconds": 0.34728375000000256,
+            "prompt_tokens": 202,
+            "output_tokens": 17,
+            "raw": "{\n  \"decision\": \"insufficient\",\n  \"selected_ids\": []\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:role",
+      "kind": "role",
+      "strategy": "adaptive",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 6.071754875000003,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r090d91fa53"
+          ]
+        },
+        "seen": [
+          "r090d91fa53",
+          "r7caa60a644",
+          "r852fe191d2",
+          "r2e8331f4b9",
+          "r28cacdb103"
+        ],
+        "opened": [
+          "r090d91fa53"
+        ],
+        "tool_calls": 4,
+        "lm_calls": 6,
+        "source_reads": 1,
+        "trace": [
+          {
+            "action": {
+              "operation": "search_applicability",
+              "query": "Casey's deployment of Cobalt-133 North approval authority",
+              "record_id": ""
+            },
+            "seconds": 0.7458006250000011,
+            "prompt_tokens": 219,
+            "output_tokens": 37,
+            "raw": "{\"operation\": \"search_applicability\", \"query\": \"Casey's deployment of Cobalt-133 North approval authority\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "r090d91fa53",
+              "r7caa60a644",
+              "r852fe191d2",
+              "r2e8331f4b9"
+            ]
+          },
+          {
+            "action": {
+              "operation": "search_content",
+              "query": "Casey's deployment of Cobalt-133 North approval",
+              "record_id": "r090d91fa53"
+            },
+            "seconds": 0.9810965420000031,
+            "prompt_tokens": 435,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"search_content\", \"query\": \"Casey's deployment of Cobalt-133 North approval\", \"record_id\": \"r090d91fa53\"}",
+            "returned_ids": [
+              "r090d91fa53",
+              "r7caa60a644",
+              "r28cacdb103",
+              "r852fe191d2"
+            ]
+          },
+          {
+            "action": {
+              "operation": "open_source",
+              "query": "Casey's deployment of Cobalt-133 North approval",
+              "record_id": "r090d91fa53"
+            },
+            "seconds": 1.0423991669999992,
+            "prompt_tokens": 520,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"open_source\", \"query\": \"Casey's deployment of Cobalt-133 North approval\", \"record_id\": \"r090d91fa53\"}",
+            "returned_ids": [
+              "r090d91fa53"
+            ]
+          },
+          {
+            "action": {
+              "operation": "follow_related",
+              "query": "Casey's deployment of Cobalt-133 North approval",
+              "record_id": "r090d91fa53"
+            },
+            "seconds": 1.1057959169999947,
+            "prompt_tokens": 570,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"follow_related\", \"query\": \"Casey's deployment of Cobalt-133 North approval\", \"record_id\": \"r090d91fa53\"}",
+            "returned_ids": []
+          },
+          {
+            "action": {
+              "operation": "finish",
+              "query": "Who approved Casey's deployment of Cobalt-133 North?",
+              "record_id": "r090d91fa53"
+            },
+            "seconds": 1.1887920420000029,
+            "prompt_tokens": 611,
+            "output_tokens": 41,
+            "raw": "{\"operation\": \"finish\", \"query\": \"Who approved Casey's deployment of Cobalt-133 North?\", \"record_id\": \"r090d91fa53\"}"
+          },
+          {
+            "stage": "assessment",
+            "seconds": 0.5539870839999992,
+            "prompt_tokens": 193,
+            "output_tokens": 31,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r090d91fa53\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:finding",
+      "kind": "finding",
+      "strategy": "adaptive",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 5.604087542000002,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r3e97edde3f"
+          ]
+        },
+        "seen": [
+          "r3e97edde3f",
+          "r5abc9671bf",
+          "r515a7ac4b5",
+          "r824b2442a7",
+          "r63177e4bd4"
+        ],
+        "opened": [
+          "r3e97edde3f"
+        ],
+        "tool_calls": 4,
+        "lm_calls": 6,
+        "source_reads": 1,
+        "trace": [
+          {
+            "action": {
+              "operation": "search_applicability",
+              "query": "Cobalt-133 outage cause investigation",
+              "record_id": ""
+            },
+            "seconds": 0.6633672920000038,
+            "prompt_tokens": 224,
+            "output_tokens": 34,
+            "raw": "{\"operation\": \"search_applicability\", \"query\": \"Cobalt-133 outage cause investigation\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "r3e97edde3f",
+              "r5abc9671bf",
+              "r515a7ac4b5",
+              "r824b2442a7"
+            ]
+          },
+          {
+            "action": {
+              "operation": "search_content",
+              "query": "Cobalt-133 outage cause investigation",
+              "record_id": "r3e97edde3f"
+            },
+            "seconds": 0.8970245830000039,
+            "prompt_tokens": 439,
+            "output_tokens": 38,
+            "raw": "{\"operation\": \"search_content\", \"query\": \"Cobalt-133 outage cause investigation\", \"record_id\": \"r3e97edde3f\"}",
+            "returned_ids": [
+              "r5abc9671bf",
+              "r3e97edde3f",
+              "r63177e4bd4",
+              "r515a7ac4b5"
+            ]
+          },
+          {
+            "action": {
+              "operation": "open_source",
+              "query": "Cobalt-133 outage cause investigation",
+              "record_id": "r3e97edde3f"
+            },
+            "seconds": 0.9675348749999984,
+            "prompt_tokens": 524,
+            "output_tokens": 38,
+            "raw": "{\"operation\": \"open_source\", \"query\": \"Cobalt-133 outage cause investigation\", \"record_id\": \"r3e97edde3f\"}",
+            "returned_ids": [
+              "r3e97edde3f"
+            ]
+          },
+          {
+            "action": {
+              "operation": "follow_related",
+              "query": "Cobalt-133 outage cause investigation",
+              "record_id": "r3e97edde3f"
+            },
+            "seconds": 1.0453607500000004,
+            "prompt_tokens": 572,
+            "output_tokens": 38,
+            "raw": "{\"operation\": \"follow_related\", \"query\": \"Cobalt-133 outage cause investigation\", \"record_id\": \"r3e97edde3f\"}",
+            "returned_ids": [
+              "r5abc9671bf"
+            ]
+          },
+          {
+            "action": {
+              "operation": "finish",
+              "query": "What did the completed investigation establish as the cause of the Cobalt-133 outage?",
+              "record_id": "r3e97edde3f"
+            },
+            "seconds": 1.2539417499999956,
+            "prompt_tokens": 609,
+            "output_tokens": 45,
+            "raw": "{\"operation\": \"finish\", \"query\": \"What did the completed investigation establish as the cause of the Cobalt-133 outage?\", \"record_id\": \"r3e97edde3f\"}"
+          },
+          {
+            "stage": "assessment",
+            "seconds": 0.5242390829999977,
+            "prompt_tokens": 200,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r3e97edde3f\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:analogy",
+      "kind": "analogy",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 6.652299667000001,
+      "run": {
+        "answer": {
+          "decision": "analogy",
+          "selected_ids": [
+            "r3e97edde3f"
+          ]
+        },
+        "seen": [
+          "r5abc9671bf",
+          "r63177e4bd4",
+          "r3e97edde3f",
+          "r515a7ac4b5",
+          "rc14a112e64",
+          "rc47c29a3cf",
+          "rba81d7d06d"
+        ],
+        "opened": [
+          "r3e97edde3f"
+        ],
+        "tool_calls": 4,
+        "lm_calls": 6,
+        "source_reads": 1,
+        "trace": [
+          {
+            "action": {
+              "operation": "search_applicability",
+              "query": "lessons from Cobalt-133's recovery work related to routing platform replacement",
+              "record_id": ""
+            },
+            "seconds": 0.7451336250000011,
+            "prompt_tokens": 232,
+            "output_tokens": 40,
+            "raw": "{\"operation\": \"search_applicability\", \"query\": \"lessons from Cobalt-133's recovery work related to routing platform replacement\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "r5abc9671bf",
+              "r63177e4bd4",
+              "r3e97edde3f",
+              "r515a7ac4b5"
+            ]
+          },
+          {
+            "action": {
+              "operation": "search_content",
+              "query": "lessons from Cobalt-133's recovery work related to routing platform replacement",
+              "record_id": "r3e97edde3f"
+            },
+            "seconds": 0.9776641249999969,
+            "prompt_tokens": 453,
+            "output_tokens": 44,
+            "raw": "{\"operation\": \"search_content\", \"query\": \"lessons from Cobalt-133's recovery work related to routing platform replacement\", \"record_id\": \"r3e97edde3f\"}",
+            "returned_ids": [
+              "rc14a112e64",
+              "r5abc9671bf",
+              "rc47c29a3cf",
+              "rba81d7d06d"
+            ]
+          },
+          {
+            "action": {
+              "operation": "open_source",
+              "query": "The final Cobalt-133 outage investigation has a verified finding.",
+              "record_id": "r3e97edde3f"
+            },
+            "seconds": 1.1695433749999964,
+            "prompt_tokens": 639,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"open_source\", \"query\": \"The final Cobalt-133 outage investigation has a verified finding.\", \"record_id\": \"r3e97edde3f\"}",
+            "returned_ids": [
+              "r3e97edde3f"
+            ]
+          },
+          {
+            "action": {
+              "operation": "follow_related",
+              "query": "The completed Cobalt-133 investigation established that a deleted network route caused the outage. It ruled out a database lock.",
+              "record_id": "r3e97edde3f"
+            },
+            "seconds": 1.3916766250000023,
+            "prompt_tokens": 691,
+            "output_tokens": 53,
+            "raw": "{\"operation\": \"follow_related\", \"query\": \"The completed Cobalt-133 investigation established that a deleted network route caused the outage. It ruled out a database lock.\", \"record_id\": \"r3e97edde3f\"}",
+            "returned_ids": [
+              "r5abc9671bf"
+            ]
+          },
+          {
+            "action": {
+              "operation": "finish",
+              "query": "We are replacing a routing platform in a new project. Which lesson from Cobalt-133's recovery work should inform preparation?",
+              "record_id": "r3e97edde3f"
+            },
+            "seconds": 1.6405082500000034,
+            "prompt_tokens": 743,
+            "output_tokens": 55,
+            "raw": "{\"operation\": \"finish\", \"query\": \"We are replacing a routing platform in a new project. Which lesson from Cobalt-133's recovery work should inform preparation?\", \"record_id\": \"r3e97edde3f\"}"
+          },
+          {
+            "stage": "assessment",
+            "seconds": 0.48496983300000096,
+            "prompt_tokens": 208,
+            "output_tokens": 27,
+            "raw": "{\n  \"decision\": \"analogy\",\n  \"selected_ids\": [\"r3e97edde3f\"]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-32:missing",
+      "kind": "missing",
+      "strategy": "adaptive",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 5.862924874999997,
+      "run": {
+        "answer": {
+          "decision": "insufficient",
+          "selected_ids": []
+        },
+        "seen": [
+          "r090d91fa53",
+          "r7caa60a644",
+          "r852fe191d2",
+          "r2e8331f4b9",
+          "r28cacdb103",
+          "rcb4ccf2682"
+        ],
+        "opened": [
+          "r090d91fa53"
+        ],
+        "tool_calls": 4,
+        "lm_calls": 6,
+        "source_reads": 1,
+        "trace": [
+          {
+            "action": {
+              "operation": "search_applicability",
+              "query": "Casey's deployment of Cobalt-133 West approval authority",
+              "record_id": ""
+            },
+            "seconds": 0.7097057080000013,
+            "prompt_tokens": 219,
+            "output_tokens": 37,
+            "raw": "{\"operation\": \"search_applicability\", \"query\": \"Casey's deployment of Cobalt-133 West approval authority\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "r090d91fa53",
+              "r7caa60a644",
+              "r852fe191d2",
+              "r2e8331f4b9"
+            ]
+          },
+          {
+            "action": {
+              "operation": "search_content",
+              "query": "Casey's deployment of Cobalt-133 West approval",
+              "record_id": ""
+            },
+            "seconds": 0.8290075410000028,
+            "prompt_tokens": 435,
+            "output_tokens": 32,
+            "raw": "{\"operation\": \"search_content\", \"query\": \"Casey's deployment of Cobalt-133 West approval\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "r090d91fa53",
+              "r28cacdb103",
+              "rcb4ccf2682",
+              "r7caa60a644"
+            ]
+          },
+          {
+            "action": {
+              "operation": "open_source",
+              "query": "Casey's deployment of Cobalt-133 West approval",
+              "record_id": "r090d91fa53"
+            },
+            "seconds": 1.0876713339999995,
+            "prompt_tokens": 555,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"open_source\", \"query\": \"Casey's deployment of Cobalt-133 West approval\", \"record_id\": \"r090d91fa53\"}",
+            "returned_ids": [
+              "r090d91fa53"
+            ]
+          },
+          {
+            "action": {
+              "operation": "follow_related",
+              "query": "Casey's deployment of Cobalt-133 West approval",
+              "record_id": "r090d91fa53"
+            },
+            "seconds": 1.1482827080000035,
+            "prompt_tokens": 605,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"follow_related\", \"query\": \"Casey's deployment of Cobalt-133 West approval\", \"record_id\": \"r090d91fa53\"}",
+            "returned_ids": []
+          },
+          {
+            "action": {
+              "operation": "finish",
+              "query": "Who approved Casey's deployment of Cobalt-133 West?",
+              "record_id": "r090d91fa53"
+            },
+            "seconds": 1.2438845,
+            "prompt_tokens": 646,
+            "output_tokens": 41,
+            "raw": "{\"operation\": \"finish\", \"query\": \"Who approved Casey's deployment of Cobalt-133 West?\", \"record_id\": \"r090d91fa53\"}"
+          },
+          {
+            "stage": "assessment",
+            "seconds": 0.3626160000000027,
+            "prompt_tokens": 193,
+            "output_tokens": 17,
+            "raw": "{\n  \"decision\": \"insufficient\",\n  \"selected_ids\": []\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:current",
+      "kind": "current",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": "Repeated identical operation",
+      "seconds": 4.38819625,
+      "run": null
+    },
+    {
+      "id": "episode-family-33:historical",
+      "kind": "historical",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 5.547423875,
+      "run": {
+        "answer": {
+          "decision": "insufficient",
+          "selected_ids": []
+        },
+        "seen": [
+          "rae5b37939e",
+          "re1e827e5cf",
+          "r85e771348a",
+          "r8255b6aec8"
+        ],
+        "opened": [
+          "rae5b37939e"
+        ],
+        "tool_calls": 4,
+        "lm_calls": 6,
+        "source_reads": 1,
+        "trace": [
+          {
+            "action": {
+              "operation": "search_applicability",
+              "query": "ordinary release review requirement for Dune-134 in February",
+              "record_id": ""
+            },
+            "seconds": 0.6799817500000032,
+            "prompt_tokens": 222,
+            "output_tokens": 36,
+            "raw": "{\"operation\": \"search_applicability\", \"query\": \"ordinary release review requirement for Dune-134 in February\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "rae5b37939e",
+              "re1e827e5cf",
+              "r85e771348a",
+              "r8255b6aec8"
+            ]
+          },
+          {
+            "action": {
+              "operation": "search_content",
+              "query": "ordinary release review requirement for Dune-134 in February",
+              "record_id": "rae5b37939e"
+            },
+            "seconds": 0.9552227909999971,
+            "prompt_tokens": 436,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"search_content\", \"query\": \"ordinary release review requirement for Dune-134 in February\", \"record_id\": \"rae5b37939e\"}",
+            "returned_ids": [
+              "rae5b37939e",
+              "re1e827e5cf",
+              "r8255b6aec8",
+              "r85e771348a"
+            ]
+          },
+          {
+            "action": {
+              "operation": "open_source",
+              "query": "ordinary release review requirement for Dune-134 in February",
+              "record_id": "rae5b37939e"
+            },
+            "seconds": 1.003841124999994,
+            "prompt_tokens": 477,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"open_source\", \"query\": \"ordinary release review requirement for Dune-134 in February\", \"record_id\": \"rae5b37939e\"}",
+            "returned_ids": [
+              "rae5b37939e"
+            ]
+          },
+          {
+            "action": {
+              "operation": "follow_related",
+              "query": "ordinary release review requirement for Dune-134 in February",
+              "record_id": "rae5b37939e"
+            },
+            "seconds": 1.097922208,
+            "prompt_tokens": 533,
+            "output_tokens": 42,
+            "raw": "{\"operation\": \"follow_related\", \"query\": \"ordinary release review requirement for Dune-134 in February\", \"record_id\": \"rae5b37939e\"}",
+            "returned_ids": [
+              "re1e827e5cf"
+            ]
+          },
+          {
+            "action": {
+              "operation": "finish",
+              "query": "What was the ordinary release review requirement for Dune-134 in February?",
+              "record_id": "rae5b37939e"
+            },
+            "seconds": 1.1877994580000006,
+            "prompt_tokens": 574,
+            "output_tokens": 44,
+            "raw": "{\"operation\": \"finish\", \"query\": \"What was the ordinary release review requirement for Dune-134 in February?\", \"record_id\": \"rae5b37939e\"}"
+          },
+          {
+            "stage": "assessment",
+            "seconds": 0.3476575420000074,
+            "prompt_tokens": 202,
+            "output_tokens": 17,
+            "raw": "{\n  \"decision\": \"insufficient\",\n  \"selected_ids\": []\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:role",
+      "kind": "role",
+      "strategy": "adaptive",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 6.144731457999995,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "r5fa15cb9a7"
+          ]
+        },
+        "seen": [
+          "r5fa15cb9a7",
+          "r805bac7327",
+          "ra5026b10f7",
+          "re211bfb371",
+          "rb922be56fc"
+        ],
+        "opened": [
+          "r5fa15cb9a7"
+        ],
+        "tool_calls": 4,
+        "lm_calls": 6,
+        "source_reads": 1,
+        "trace": [
+          {
+            "action": {
+              "operation": "search_applicability",
+              "query": "Devon's deployment of Dune-134 North approval process",
+              "record_id": ""
+            },
+            "seconds": 0.7140671249999997,
+            "prompt_tokens": 219,
+            "output_tokens": 37,
+            "raw": "{\"operation\": \"search_applicability\", \"query\": \"Devon's deployment of Dune-134 North approval process\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "r5fa15cb9a7",
+              "r805bac7327",
+              "ra5026b10f7",
+              "re211bfb371"
+            ]
+          },
+          {
+            "action": {
+              "operation": "search_content",
+              "query": "Devon's deployment of Dune-134 North approval",
+              "record_id": "r5fa15cb9a7"
+            },
+            "seconds": 0.9711304580000046,
+            "prompt_tokens": 432,
+            "output_tokens": 41,
+            "raw": "{\"operation\": \"search_content\", \"query\": \"Devon's deployment of Dune-134 North approval\", \"record_id\": \"r5fa15cb9a7\"}",
+            "returned_ids": [
+              "r5fa15cb9a7",
+              "rb922be56fc",
+              "r805bac7327",
+              "ra5026b10f7"
+            ]
+          },
+          {
+            "action": {
+              "operation": "open_source",
+              "query": "Devon's deployment of Dune-134 North approval",
+              "record_id": "r5fa15cb9a7"
+            },
+            "seconds": 1.0399597090000015,
+            "prompt_tokens": 516,
+            "output_tokens": 41,
+            "raw": "{\"operation\": \"open_source\", \"query\": \"Devon's deployment of Dune-134 North approval\", \"record_id\": \"r5fa15cb9a7\"}",
+            "returned_ids": [
+              "r5fa15cb9a7"
+            ]
+          },
+          {
+            "action": {
+              "operation": "follow_related",
+              "query": "Devon's deployment of Dune-134 North approval",
+              "record_id": "r5fa15cb9a7"
+            },
+            "seconds": 1.1375070419999957,
+            "prompt_tokens": 565,
+            "output_tokens": 41,
+            "raw": "{\"operation\": \"follow_related\", \"query\": \"Devon's deployment of Dune-134 North approval\", \"record_id\": \"r5fa15cb9a7\"}",
+            "returned_ids": []
+          },
+          {
+            "action": {
+              "operation": "finish",
+              "query": "Who approved Devon's deployment of Dune-134 North?",
+              "record_id": "r5fa15cb9a7"
+            },
+            "seconds": 1.2001940420000068,
+            "prompt_tokens": 605,
+            "output_tokens": 40,
+            "raw": "{\"operation\": \"finish\", \"query\": \"Who approved Devon's deployment of Dune-134 North?\", \"record_id\": \"r5fa15cb9a7\"}"
+          },
+          {
+            "stage": "assessment",
+            "seconds": 0.5567861669999985,
+            "prompt_tokens": 192,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"r5fa15cb9a7\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:finding",
+      "kind": "finding",
+      "strategy": "adaptive",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 5.662031249999998,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "rdbaf57e269"
+          ]
+        },
+        "seen": [
+          "rdbaf57e269",
+          "re669584c5b",
+          "r462c5a0976",
+          "r7a7cc8fb81",
+          "rbdbf9213a0"
+        ],
+        "opened": [
+          "rdbaf57e269"
+        ],
+        "tool_calls": 4,
+        "lm_calls": 6,
+        "source_reads": 1,
+        "trace": [
+          {
+            "action": {
+              "operation": "search_applicability",
+              "query": "Dune-134 outage cause investigation",
+              "record_id": ""
+            },
+            "seconds": 0.6577125419999987,
+            "prompt_tokens": 224,
+            "output_tokens": 33,
+            "raw": "{\"operation\": \"search_applicability\", \"query\": \"Dune-134 outage cause investigation\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "rdbaf57e269",
+              "re669584c5b",
+              "r462c5a0976",
+              "r7a7cc8fb81"
+            ]
+          },
+          {
+            "action": {
+              "operation": "search_content",
+              "query": "Dune-134 outage cause investigation",
+              "record_id": "rdbaf57e269"
+            },
+            "seconds": 0.894044000000008,
+            "prompt_tokens": 440,
+            "output_tokens": 37,
+            "raw": "{\"operation\": \"search_content\", \"query\": \"Dune-134 outage cause investigation\", \"record_id\": \"rdbaf57e269\"}",
+            "returned_ids": [
+              "re669584c5b",
+              "rdbaf57e269",
+              "r7a7cc8fb81",
+              "rbdbf9213a0"
+            ]
+          },
+          {
+            "action": {
+              "operation": "follow_related",
+              "query": "Dune-134 outage cause investigation",
+              "record_id": "rdbaf57e269"
+            },
+            "seconds": 0.9930592080000054,
+            "prompt_tokens": 523,
+            "output_tokens": 37,
+            "raw": "{\"operation\": \"follow_related\", \"query\": \"Dune-134 outage cause investigation\", \"record_id\": \"rdbaf57e269\"}",
+            "returned_ids": [
+              "re669584c5b"
+            ]
+          },
+          {
+            "action": {
+              "operation": "open_source",
+              "query": "Dune-134 outage cause investigation",
+              "record_id": "rdbaf57e269"
+            },
+            "seconds": 1.0250128750000016,
+            "prompt_tokens": 559,
+            "output_tokens": 37,
+            "raw": "{\"operation\": \"open_source\", \"query\": \"Dune-134 outage cause investigation\", \"record_id\": \"rdbaf57e269\"}",
+            "returned_ids": [
+              "rdbaf57e269"
+            ]
+          },
+          {
+            "action": {
+              "operation": "finish",
+              "query": "What did the completed investigation establish as the cause of the Dune-134 outage?",
+              "record_id": "rdbaf57e269"
+            },
+            "seconds": 1.27786325000001,
+            "prompt_tokens": 605,
+            "output_tokens": 45,
+            "raw": "{\"operation\": \"finish\", \"query\": \"What did the completed investigation establish as the cause of the Dune-134 outage?\", \"record_id\": \"rdbaf57e269\"}"
+          },
+          {
+            "stage": "assessment",
+            "seconds": 0.5123066250000079,
+            "prompt_tokens": 199,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"rdbaf57e269\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:analogy",
+      "kind": "analogy",
+      "strategy": "adaptive",
+      "strict_pass": false,
+      "supported_pass": false,
+      "error": null,
+      "seconds": 6.596194083,
+      "run": {
+        "answer": {
+          "decision": "direct",
+          "selected_ids": [
+            "ra7bf306f5e"
+          ]
+        },
+        "seen": [
+          "re669584c5b",
+          "rdbaf57e269",
+          "rbdbf9213a0",
+          "r7a7cc8fb81",
+          "r3993d4d64e",
+          "ra7bf306f5e"
+        ],
+        "opened": [
+          "ra7bf306f5e"
+        ],
+        "tool_calls": 4,
+        "lm_calls": 6,
+        "source_reads": 1,
+        "trace": [
+          {
+            "action": {
+              "operation": "search_applicability",
+              "query": "lessons from Dune-134's recovery work related to routing platform replacement",
+              "record_id": ""
+            },
+            "seconds": 0.7590373750000055,
+            "prompt_tokens": 232,
+            "output_tokens": 40,
+            "raw": "{\"operation\": \"search_applicability\", \"query\": \"lessons from Dune-134's recovery work related to routing platform replacement\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "re669584c5b",
+              "rdbaf57e269",
+              "rbdbf9213a0",
+              "r7a7cc8fb81"
+            ]
+          },
+          {
+            "action": {
+              "operation": "search_content",
+              "query": "Dune-134 recovery work lessons related to routing platform replacement",
+              "record_id": "re669584c5b"
+            },
+            "seconds": 0.9757366250000103,
+            "prompt_tokens": 454,
+            "output_tokens": 43,
+            "raw": "{\"operation\": \"search_content\", \"query\": \"Dune-134 recovery work lessons related to routing platform replacement\", \"record_id\": \"re669584c5b\"}",
+            "returned_ids": [
+              "r3993d4d64e",
+              "ra7bf306f5e",
+              "re669584c5b",
+              "rdbaf57e269"
+            ]
+          },
+          {
+            "action": {
+              "operation": "open_source",
+              "query": "ra7bf306f5e",
+              "record_id": "ra7bf306f5e"
+            },
+            "seconds": 1.1052905829999986,
+            "prompt_tokens": 591,
+            "output_tokens": 37,
+            "raw": "{\"operation\": \"open_source\", \"query\": \"ra7bf306f5e\", \"record_id\": \"ra7bf306f5e\"}",
+            "returned_ids": [
+              "ra7bf306f5e"
+            ]
+          },
+          {
+            "action": {
+              "operation": "follow_related",
+              "query": "ra7bf306f5e",
+              "record_id": "ra7bf306f5e"
+            },
+            "seconds": 1.2100080419999983,
+            "prompt_tokens": 645,
+            "output_tokens": 37,
+            "raw": "{\"operation\": \"follow_related\", \"query\": \"ra7bf306f5e\", \"record_id\": \"ra7bf306f5e\"}",
+            "returned_ids": [
+              "r3993d4d64e"
+            ]
+          },
+          {
+            "action": {
+              "operation": "finish",
+              "query": "We are replacing a routing platform in a new project. Which lesson from Dune-134's recovery work should inform preparation?",
+              "record_id": "ra7bf306f5e"
+            },
+            "seconds": 1.4864210420000035,
+            "prompt_tokens": 681,
+            "output_tokens": 53,
+            "raw": "{\"operation\": \"finish\", \"query\": \"We are replacing a routing platform in a new project. Which lesson from Dune-134's recovery work should inform preparation?\", \"record_id\": \"ra7bf306f5e\"}"
+          },
+          {
+            "stage": "assessment",
+            "seconds": 0.5361362500000126,
+            "prompt_tokens": 217,
+            "output_tokens": 30,
+            "raw": "{\n  \"decision\": \"direct\",\n  \"selected_ids\": [\n    \"ra7bf306f5e\"\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "episode-family-33:missing",
+      "kind": "missing",
+      "strategy": "adaptive",
+      "strict_pass": true,
+      "supported_pass": true,
+      "error": null,
+      "seconds": 5.613801999999993,
+      "run": {
+        "answer": {
+          "decision": "insufficient",
+          "selected_ids": []
+        },
+        "seen": [
+          "r5fa15cb9a7",
+          "rb922be56fc",
+          "r805bac7327",
+          "re1e827e5cf",
+          "rae5b37939e",
+          "ra5026b10f7"
+        ],
+        "opened": [
+          "re1e827e5cf"
+        ],
+        "tool_calls": 4,
+        "lm_calls": 6,
+        "source_reads": 1,
+        "trace": [
+          {
+            "action": {
+              "operation": "search_applicability",
+              "query": "deployment of Dune-134 West approval process",
+              "record_id": ""
+            },
+            "seconds": 0.6833945409999984,
+            "prompt_tokens": 219,
+            "output_tokens": 34,
+            "raw": "{\"operation\": \"search_applicability\", \"query\": \"deployment of Dune-134 West approval process\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "r5fa15cb9a7",
+              "rb922be56fc",
+              "r805bac7327",
+              "re1e827e5cf"
+            ]
+          },
+          {
+            "action": {
+              "operation": "open_source",
+              "query": "Dune-134 changed its release approval policy in June.",
+              "record_id": "re1e827e5cf"
+            },
+            "seconds": 0.9297646670000006,
+            "prompt_tokens": 427,
+            "output_tokens": 41,
+            "raw": "{\"operation\": \"open_source\", \"query\": \"Dune-134 changed its release approval policy in June.\", \"record_id\": \"re1e827e5cf\"}",
+            "returned_ids": [
+              "re1e827e5cf"
+            ]
+          },
+          {
+            "action": {
+              "operation": "follow_related",
+              "query": "re1e827e5cf",
+              "record_id": "re1e827e5cf"
+            },
+            "seconds": 0.9956169579999994,
+            "prompt_tokens": 486,
+            "output_tokens": 37,
+            "raw": "{\"operation\": \"follow_related\", \"query\": \"re1e827e5cf\", \"record_id\": \"re1e827e5cf\"}",
+            "returned_ids": [
+              "rae5b37939e"
+            ]
+          },
+          {
+            "action": {
+              "operation": "search_content",
+              "query": "Dune-134 West deployment approval",
+              "record_id": ""
+            },
+            "seconds": 0.9667844159999959,
+            "prompt_tokens": 568,
+            "output_tokens": 28,
+            "raw": "{\"operation\": \"search_content\", \"query\": \"Dune-134 West deployment approval\", \"record_id\": \"\"}",
+            "returned_ids": [
+              "r5fa15cb9a7",
+              "rb922be56fc",
+              "r805bac7327",
+              "ra5026b10f7"
+            ]
+          },
+          {
+            "action": {
+              "operation": "finish",
+              "query": "Who approved Devon's deployment of Dune-134 West?",
+              "record_id": ""
+            },
+            "seconds": 1.1512611659999976,
+            "prompt_tokens": 641,
+            "output_tokens": 33,
+            "raw": "{\"operation\": \"finish\", \"query\": \"Who approved Devon's deployment of Dune-134 West?\", \"record_id\": \"\"}"
+          },
+          {
+            "stage": "assessment",
+            "seconds": 0.3623328749999928,
+            "prompt_tokens": 202,
+            "output_tokens": 17,
+            "raw": "{\n  \"decision\": \"insufficient\",\n  \"selected_ids\": []\n}"
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "fixed_content": {
+      "strict_passes": 9,
+      "supported_passes": 9
+    },
+    "fixed_two_views": {
+      "strict_passes": 11,
+      "supported_passes": 11
+    },
+    "adaptive": {
+      "strict_passes": 7,
+      "supported_passes": 7
+    }
+  }
+}
